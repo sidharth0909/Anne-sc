@@ -19,10 +19,4 @@ scratch/
 .chatgpt/
 .openai/
 
-Explore.html
-Subtypes.html
-Studies.html
-Biology.html
-Annotate.html
-Advisor.html
-Visualize.html
+/web/dist/

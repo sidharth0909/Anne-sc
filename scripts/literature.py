@@ -2,8 +2,8 @@
 import urllib.request as net, urllib.parse as url, json, time, csv, sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
-root=Path('../validation/search06')
-root.mkdir(exist_ok=True)
+PROJECT = Path(__file__).resolve().parents[1]
+root = PROJECT / 'validation' / 'search06'
 base='https://www.ebi.ac.uk/europepmc/webservices/rest/'
 def fetch(pair):
     name,path=pair
@@ -37,9 +37,11 @@ def ref(s):
     if s['id']=='F1':return 'EXT_ID:34031030'
     if s['id']=='E04':return 'DOI:10.1084/jem.20242353'
     return 'DOI:10.'+u.split('/10.')[-1].replace('/full','')
-old={s['id']:ref(s) for s in csv.DictReader(open('bibliography.csv',encoding='utf8')) if s['kind']=='article' and not s['id'].startswith(('R','C','A8'))}
+with (PROJECT / 'data' / 'exports' / 'bibliography.csv').open(encoding='utf8', newline='') as bibliography:
+    old={s['id']:ref(s) for s in csv.DictReader(bibliography) if s['kind']=='article' and not s['id'].startswith(('R','C','A8'))}
 queries.extend('('+' OR '.join(list(old.values())[i:i+15])+')' for i in range(0,len(old),15))
 if __name__=='__main__':
+    root.mkdir(parents=True, exist_ok=True)
     if len(sys.argv)==1:
         jobs=[(('q' if i<9 else 'ids')+str(i)+'.json','search?'+url.urlencode(dict(query=q+(' AND SRC:MED NOT PUB_TYPE:Review sort_cited:y' if i<9 else ' AND SRC:MED'),format='json',pageSize=100))) for i,q in enumerate(queries)]
     elif sys.argv[1]=='pmc':

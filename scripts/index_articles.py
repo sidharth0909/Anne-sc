@@ -1,9 +1,9 @@
 """Reindex public Europe PMC search results by stable identifier, never by rank."""
-from literature import root,queries,old
+from literature import PROJECT,root,queries,old
 import csv,json,hashlib,re,html,sys
-from pathlib import Path
+SOURCES = PROJECT / 'data' / 'sources'
 def output(path,data,sep=','):
-    with open(path,'w',newline='',encoding='utf8') as out:
+    with (SOURCES / path).open('w',newline='',encoding='utf8') as out:
         csv.writer(out,delimiter=sep,lineterminator='\n').writerows(data)
 def load(i):
     f=root/(('q' if i<9 else 'ids')+str(i)+'.json')
@@ -26,7 +26,9 @@ def citation(k,r):
     return [k,r['id'],r.get('pmcid'),r['doi'],r['journalTitle'],r['authorString'].split(',')[0],r['pubYear'],r['citedByCount'],date,clean(r['title']),'https://europepmc.org/article/MED/'+r['id']]
 refs=[['id','pmid','pmcid','doi','journal','first_author','indexed_year','cited_by','retrieved','indexed_title','citation_url']]+[citation(k,match(v)) for k,v in old.items()]
 studies=[]
-for k,p,context,method,acc,decision,note in list(csv.reader(open('selection.psv',encoding='utf8'),delimiter='|'))[1:]:
+with (SOURCES / 'selection.psv').open(encoding='utf8', newline='') as selections:
+    source_rows = list(csv.reader(selections,delimiter='|'))[1:]
+for k,p,context,method,acc,decision,note in source_rows:
     r=results[p]
     refs.append(citation(k,r))
     studies.append([k,r['pubYear'],clean(r['title']),'https://pmc.ncbi.nlm.nih.gov/articles/'+r['pmcid']+'/',context,method,acc,decision,note])

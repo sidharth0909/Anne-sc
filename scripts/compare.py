@@ -1,7 +1,5 @@
 import csv,gzip,hashlib
-from pathlib import Path
-path=Path('../validation/panglao.gz')
-def compare(events,write):
+def compare(events,write,path):
     crosswalk={'B cell':'B cells','T cell':'T cells','NK cell':'NK cells','Mast':'Mast cells','Plasma cell':'Plasma cells','Fibroblast':'Fibroblasts','Keratinocyte':'Keratinocytes','Melanocyte':'Melanocytes','Schwann':'Schwann cells','Endothelial':'Endothelial cells','Myeloid':'Macrophages;Dendritic cells;Monocytes','Mural':'Smooth muscle cells;Pericytes;Vascular smooth muscle cells'}
     with gzip.open(path,'rt',encoding='utf8') as f:
         allrows=list(csv.DictReader(f,delimiter='\t'))

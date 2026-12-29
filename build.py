@@ -1,9 +1,16 @@
 """Run with Python 3.10+. No external libraries needed."""
-import csv,hashlib,re,sqlite3,os,sys
+import csv,hashlib,re,sqlite3,sys
+from contextlib import closing
 from pathlib import Path
-os.chdir(Path(__file__).resolve().parent)
+from tempfile import TemporaryDirectory
+
+ROOT = Path(__file__).resolve().parent
+SOURCES = ROOT / 'data' / 'sources'
+EXPORTS = ROOT / 'data' / 'exports'
+VALIDATION = ROOT / 'validation'
+
 def read(f,sep='|'):
-    with open(f,encoding='utf-8-sig',newline='') as stream:
+    with (SOURCES / f).open(encoding='utf-8-sig',newline='') as stream:
         yield from csv.reader(stream,delimiter=sep)
 def write(f,rows):
     with open(f,'w',encoding='utf-8',newline='') as stream:
@@ -53,18 +60,22 @@ assert {p for p,_,_ in notes}==set(parents)
 assert {x for _,refs,_ in notes for x in refs.split()}=={p[0] for p in paths}
 assert {s for p in paths for s in p[-1].split() if s.startswith('C')}==set(idx)-{'C24','C25','C26'}
 if '--refresh' in sys.argv:
-    from compare import compare
-    compare([e[:9] for e in events],write)
-    h=Path('../validation/hgnc.tsv')
-    c=Path('../validation/cl.obo')
+    from scripts.compare import compare
+
+    def write_source(name, rows):
+        write(SOURCES / name, rows)
+
+    compare([e[:9] for e in events],write_source,VALIDATION / 'panglao.gz')
+    h=VALIDATION / 'hgnc.tsv'
+    c=VALIDATION / 'cl.obo'
     fields='symbol hgnc_id ensembl_gene_id name locus_group alias_symbol prev_symbol date_modified'.split()
     with h.open(encoding='utf8') as f:
         genes=sorted([[row[k] for k in fields] for row in csv.DictReader(f,delimiter='\t') if row['status']=='Approved' and row['symbol'] in symbols])
     assert {g[0] for g in genes}==symbols,symbols-{g[0] for g in genes}
-    write('gene_snapshot.csv',[fields,*genes])
+    write_source('gene_snapshot.csv',[fields,*genes])
     ont=dict(re.findall(r'id: (CL:\d+)\nname: (.+)',c.read_text(encoding='utf8')))
-    write('ontology_snapshot.csv',[['cl_id','term']]+[[i,ont[i]] for _,_,i in cells[1:] if i])
-    write('references.csv',[['reference','url','sha256','retrieved'],['HGNC','https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt',sha(h),'2026-12-12'],['CL 2026-11-13','https://purl.obolibrary.org/obo/cl/cl-basic.obo',sha(c),'2026-12-12']])
+    write_source('ontology_snapshot.csv',[['cl_id','term']]+[[i,ont[i]] for _,_,i in cells[1:] if i])
+    write_source('references.csv',[['reference','url','sha256','retrieved'],['HGNC','https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt',sha(h),'2026-12-12'],['CL 2026-11-13','https://purl.obolibrary.org/obo/cl/cl-basic.obo',sha(c),'2026-12-12']])
     if '--snapshots-only' in sys.argv: sys.exit(0)
 schema="""
 CREATE TABLE studies(id TEXT PRIMARY KEY,year INTEGER,title TEXT NOT NULL,url TEXT NOT NULL,context TEXT,method TEXT,dataset TEXT,decision TEXT,interpretation TEXT);
@@ -115,7 +126,7 @@ CREATE VIEW markers AS SELECT label,symbol,count(DISTINCT source_id) AS papers,c
 CREATE VIEW without_gse173706 AS SELECT * FROM audit WHERE role='identity' AND NOT EXISTS (SELECT 1 FROM accessions x WHERE x.source_id=audit.source_id AND accession='GSE173706');
 """
 import json
-ledger=json.loads(Path('research.json').read_text(encoding='utf8'))
+ledger=json.loads((SOURCES / 'research.json').read_text(encoding='utf8'))
 additional=[]
 for r in ledger:
     key=r.get('key') or 'PM'+r['pmid']
@@ -137,7 +148,8 @@ for table,rows in [('studies',sources[1:]),('citations',list(read('citation_snap
         db.execute('INSERT INTO '+table+' VALUES ('+','.join('?' for v in values)+')',values)
         sql.append('INSERT INTO '+table+' VALUES ('+','.join(map(quote,values))+');')
 sql.append('COMMIT;')
-Path('postgres.sql').write_text('\n'.join(sql)+'\n',encoding='utf8',newline='\n')
+EXPORTS.mkdir(parents=True, exist_ok=True)
+(EXPORTS / 'postgres.sql').write_text('\n'.join(sql)+'\n',encoding='utf8',newline='\n')
 db.commit()
 assert db.execute('pragma integrity_check').fetchone()==('ok',)
 assert not db.execute('select label,symbol from markers except select label,symbol from panglao').fetchall()
@@ -160,9 +172,13 @@ assert db.execute('select count(*) from review_08').fetchone()[0]==22
 assert not db.execute("select * from evidence where source_id LIKE 'A8%'").fetchall()
 for name in ['advisor_methods','advisor_benchmarks','advisor_context','method_evidence','review_08','pathways','pathway_sources','panel_notes','panel_paths','review_07','review_06','panel_review','bibliography','subtype_evidence','subtype_summary','figures','without_project_sources','audit','markers','without_gse173706','studies','cells','subtype_panels']:
     cur=db.execute('SELECT * FROM '+name+' ORDER BY 1,2')
-    write(name+'.csv',[[v[0] for v in cur.description],*cur])
-with sqlite3.connect('anne_v14.sqlite') as out:
-    db.backup(out)
+    write(EXPORTS / (name+'.csv'),[[v[0] for v in cur.description],*cur])
+# Build a fresh SQLite file so reruns reproduce the same database bytes.
+with TemporaryDirectory(dir=EXPORTS) as folder:
+    database = Path(folder) / 'anne_v14.sqlite'
+    with closing(sqlite3.connect(database)) as out:
+        db.backup(out)
+    database.replace(EXPORTS / database.name)
 for query in ['select role,count(*) from audit group by role','select count(*),count(distinct symbol),count(distinct label) from markers','select count(*) from genes','select count(*) from without_gse173706']:
     print(db.execute(query).fetchall())
 overview=[['label','population','papers','markers_multiple_papers','markers_one_paper','per_source','article_ids','preprint_ids','project_ids']]
@@ -178,9 +194,9 @@ for label,population,total in db.execute('SELECT label,population,sources FROM s
         if local:project.add(source)
     assert len(srcs)==total
     overview.append([label,population,total,' '.join(g for g in sorted(rec) if len(rec[g])>1),' '.join(g for g in sorted(rec) if len(rec[g])==1),' | '.join(k+' '+' '.join(v) for k,v in srcs.items()),' '.join(k for k in srcs if kinds[k]=='article'),' '.join(k for k in srcs if kinds[k]=='preprint'),' '.join(sorted(project))])
-write('subtype_guide.csv',overview)
+write(EXPORTS / 'subtype_guide.csv',overview)
 
 if '--data-only' not in sys.argv:
-    from browse import render
+    from scripts.browse import render
 
-    render(db)
+    render(db, ROOT / 'web' / 'src', ROOT / 'web' / 'dist')

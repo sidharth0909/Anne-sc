@@ -2,7 +2,6 @@
 
 import json
 import sqlite3
-from pathlib import Path
 
 
 ATLAS_TABLES = (
@@ -19,7 +18,7 @@ ENTRY_POINTS = {
 }
 
 
-def render(db):
+def render(db, source, output):
     db.row_factory = sqlite3.Row
     data = {
         table: [dict(row) for row in db.execute('SELECT * FROM ' + table)]
@@ -27,13 +26,14 @@ def render(db):
     }
     # Prevent text from the database from closing the inline script element.
     embedded_data = json.dumps(data, ensure_ascii=False).replace('<', r'\u003c')
-    styles = '\n'.join(Path(name).read_text(encoding='utf-8') for name in (
+    styles = '\n'.join((source / name).read_text(encoding='utf-8') for name in (
         'style.css', 'biology.css',
     ))
-    scripts = '\n;\n'.join(Path(name).read_text(encoding='utf-8') for name in (
+    scripts = '\n;\n'.join((source / name).read_text(encoding='utf-8') for name in (
         'art.js', 'biology.js', 'subtypes.js', 'app.js',
     ))
-    template = Path('template.html').read_text(encoding='utf-8')
+    template = (source / 'template.html').read_text(encoding='utf-8')
+    output.mkdir(parents=True, exist_ok=True)
 
     for filename, (title, section) in ENTRY_POINTS.items():
         page = (template.replace('/*CSS*/', styles)
@@ -41,4 +41,4 @@ def render(db):
                 .replace('/*STARTUP*/', f'go({section}); art();')
                 .replace('/*DATA*/', embedded_data)
                 .replace('ANNE-sc · Skin atlas</title>', f'ANNE-sc · {title}</title>'))
-        Path(filename).write_text(page, encoding='utf-8', newline='\n')
+        (output / filename).write_text(page, encoding='utf-8', newline='\n')
