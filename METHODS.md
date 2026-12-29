@@ -2,7 +2,7 @@
 
 This guide covers evidence scoring and study selection.
 
-This file documents the inherited marker scoring and 0.6 literature selection. The biological context guide accompanies the offline atlas.
+This file documents the inherited marker scoring and 0.6 literature selection. Open the atlas's Cell connections section for biological context and study diagrams.
 
 ## Research question
 

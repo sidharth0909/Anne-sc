@@ -179,3 +179,8 @@ for label,population,total in db.execute('SELECT label,population,sources FROM s
     assert len(srcs)==total
     overview.append([label,population,total,' '.join(g for g in sorted(rec) if len(rec[g])>1),' '.join(g for g in sorted(rec) if len(rec[g])==1),' | '.join(k+' '+' '.join(v) for k,v in srcs.items()),' '.join(k for k in srcs if kinds[k]=='article'),' '.join(k for k in srcs if kinds[k]=='preprint'),' '.join(sorted(project))])
 write('subtype_guide.csv',overview)
+
+if '--data-only' not in sys.argv:
+    from browse import render
+
+    render(db)

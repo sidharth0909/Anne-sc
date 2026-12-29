@@ -9,4 +9,6 @@
 | Queries | Expose marker rankings, source-linked evidence, bibliographies, and views that exclude known project studies. |
 | Exports | Generate SQLite for local queries, PostgreSQL SQL for import, and CSV for inspection and analysis. |
 
-The web atlas will render its offline pages from the same curated database. Local annotation will pass inputs to the R worker and Python classifiers, while chat and the advisor will use separately installed model weights. Browser visualization will export plots and coordinates from the analysis results. Each layer will be introduced in its own verified release phase.
+`browse.py` reads atlas tables from the same SQLite connection used to produce the data exports. It embeds those rows, CSS, and JavaScript into four standalone HTML entry points. Each starts on a different section of the same atlas. Browser filters operate on the embedded rows and retain links to the original studies. Rebuild after changing the template or atlas sources.
+
+Local annotation will pass inputs to the R worker and Python classifiers, while chat and the advisor will use separately installed model weights. Browser visualization will export plots and coordinates from the analysis results.
