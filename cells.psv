@@ -1,0 +1,21 @@
+label|compartment|cl_id
+Keratinocyte|Epithelial|CL:0000312
+Fibroblast|Stromal|CL:0000057
+Mural|Stromal|CL:0008034
+Endothelial|Vascular|CL:0000115
+Erythroid|Blood|CL:0000232
+T cell|Immune|CL:0000084
+B cell|Immune|CL:0000236
+NK cell|Immune|CL:0000623
+Plasma cell|Immune|CL:0000786
+Myeloid|Immune|CL:0000763
+Mast|Immune|CL:0000097
+Melanocyte|Melanocytic|CL:0000148
+Schwann|Neural|CL:0002573
+Nerve-associated|Neural|
+Sweat gland|Epithelial|CL:1000448
+Eccrine gland|Epithelial|
+Glandular|Epithelial|
+Lymphoid|Immune|
+Muscle|Stromal|CL:0000187
+Sebocyte|Epithelial|CL:0000317

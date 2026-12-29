@@ -1,0 +1,98 @@
+L1|identity|Fig 1b,d epidermis|Keratinocyte|Keratinocytes|KRT14 KRT1
+L1|identity|Fig 1b,d epidermis|T cell|T cells|CD3D CD3G
+L1|identity|Fig 1b,d epidermis|Myeloid|Macrophages and DCs|LYZ AIF1
+L1|identity|Fig 1b,d epidermis|Melanocyte|Melanocytes|PMEL MLANA
+L1|identity|Fig 1b,d epidermis|NK cell|NK cells|XCL2 NKG7
+L1|identity|Fig 1b,d epidermis|B cell|B cells|CD79A MS4A1
+L1|identity|Fig 1c,e dermis|Fibroblast|Fibroblasts|COL1A1 COL3A1
+L1|identity|Fig 1c,e dermis|Endothelial|Endothelial cells|CDH5 VWF
+L1|identity|Fig 1c,e dermis|Mast|Mast cells|TPSAB1 TPSB2
+L1|identity|Fig 1c,e dermis|Schwann|Schwann cells|CDH19 MPZ
+L1|state|Abstract, expanded subsets|Keratinocyte|CCL20 positive|CCL20
+L1|state|Abstract, expanded subsets|Fibroblast|CXCL1 positive|CXCL1
+L2|identity|Fig 1d reference|Keratinocyte|Keratinocytes|KRT10 KRT1
+L2|identity|Fig 1d reference|Melanocyte|Melanocytes|MLANA DCT
+L2|identity|Fig 1d reference|Schwann|Schwann cells|CDH19 MPZ
+L2|identity|Fig 1d reference|Sweat gland|Sweat gland cells|DCD SCGB2A2
+L2|identity|Fig 1d reference|Fibroblast|Fibroblasts|DCN COL1A1
+L2|identity|Fig 1d reference|Endothelial|Endothelial cells|PECAM1 CLDN5
+L2|identity|Fig 1d reference|Mural|Smooth muscle cells|TAGLN MYL9
+L2|identity|Fig 1d reference|T cell|T cells|CD3D CD3E
+L2|identity|Fig 1d reference|NK cell|NK cells|NKG7 GNLY
+L2|identity|Fig 1d reference|B cell|B cells|MS4A1 CD79A
+L2|identity|Fig 1d reference|Plasma cell|Plasma cells|JCHAIN MZB1
+L2|identity|Fig 1d reference|Myeloid|Macrophages and DCs|LYZ AIF1
+L2|identity|Fig 1d reference|Mast|Mast cells|TPSAB1 TPSB2
+F1|identity|Supplement Fig 1D|Myeloid|Macrophages|AIF1
+F1|identity|Supplement Fig 1D|Endothelial|Endothelial cells|VWF
+F1|identity|Supplement Fig 1D|Mast|Mast cells|TPSAB1
+F1|identity|Supplement Fig 1D|Glandular|Secretory gland cells|SCGB1B2P
+F1|identity|Supplement Fig 1D|Mural|Pericytes|RGS5
+F1|identity|Supplement Fig 1D|Melanocyte|Melanocytes|PMEL
+F1|identity|Supplement Fig 1D|B cell|B cells|MS4A1
+F1|identity|Supplement Fig 1D|Keratinocyte|Keratinocytes|KRT1
+F1|identity|Supplement Fig 1D|Mural|Smooth muscle cells|DES
+F1|identity|Supplement Fig 1D|Fibroblast|Fibroblasts|COL1A1
+F1|identity|Supplement Fig 1D|T cell|T lymphocytes|CD3D
+F1|identity|Supplement Fig 1D|Myeloid|Dendritic cells|CD1C
+F2|caution|Supplement Fig 1 H-J|Endothelial|Fibrotic endothelial subsets|ACTA2 COL1A1 TAGLN
+F2|state|Supplement Fig 4F|Fibroblast|Branch 2 sustained expression|CXCL12 APOE
+V1|state|Discussion, CXCR3 signaling|Keratinocyte|Stress keratinocytes|CXCL9 CXCL10
+T1|state|Abstract, subset abundance|Fibroblast|Inflammatory fibroblasts|WNT5A IL24
+H1|atlas|Protein expression summary|Eccrine gland|Secretory cells|DCD
+H2|atlas|Single cell RNA specificity|Schwann|Schwann cells|MPZ
+H3|atlas|Single cell RNA specificity|Mast|Mast cells|TPSAB1
+A1|identity|Fig 1A-C|Keratinocyte|Keratinocytes|KRT1 KRT5 KRT10 KRT14
+A1|identity|Fig 1A-C|Melanocyte|Melanocytes|TYRP1 PMEL DCT MLANA
+A1|identity|Fig 1A-C|Schwann|Schwann cells|NCAM1 MPZ NRXN1 CDH19
+A1|identity|Fig 1A-C|Fibroblast|Fibroblasts|COL1A1 COL3A1 DCN CFD
+A1|identity|Fig 1A-C|Muscle|Muscle cells|RERGL MYH11 RGS5 TAGLN
+A1|identity|Fig 1A-C|Endothelial|Vascular endothelium|SELE FLT1 PECAM1 TM4SF1
+A1|identity|Fig 1A-C|Endothelial|Lymphatic endothelium|PECAM1 CLDN5 PROX1 CCL21
+A1|identity|Fig 1A-C|Mast|Mast cells|MS4A2 TPSB2 TPSAB1 CPA3
+A1|identity|Fig 1A-C|Lymphoid|Lymphoid cells|CD3D CD3E TRAC IL7R
+A1|identity|Fig 1A-C|Myeloid|Myeloid cells|CD68 IL1B LYZ HLA-DPB1
+A1|identity|Fig 1A-C|B cell|B cells|MZB1 MS4A1 CD79A IGKC
+D1|identity|Methods, human skin data processing and annotation|Mast|Mast cells|MS4A2
+D1|identity|Methods, human skin data processing and annotation|Plasma cell|Plasma cells|MZB1 JCHAIN
+D1|identity|Methods, human skin data processing and annotation|Keratinocyte|Keratinocytes|KRT10 KRT14 KRT1 KRT5 KRT6A
+D1|identity|Methods, human skin data processing and annotation|Fibroblast|Fibroblasts|COL1A2 DCN
+D1|identity|Methods, human skin data processing and annotation|Sweat gland|Sweat gland cells|AQP5 SNORC
+D1|identity|Methods, human skin data processing and annotation|Nerve-associated|Neurons|CDH19 MPZ
+D1|identity|Methods, human skin data processing and annotation|Endothelial|Endothelial cells|PECAM1
+D1|identity|Methods, human skin data processing and annotation|Melanocyte|Melanocytes|MLANA
+D1|identity|Methods, human skin data processing and annotation|Mural|Smooth muscle cells|ACTA2
+S2|subtype|Fig 6a-b, Supplementary Data 15|Myeloid|Langerhans cells|CD207 CD1A
+S2|subtype|Fig 6a-b, Supplementary Data 15|Myeloid|cDC1|CLEC9A IRF8
+S2|subtype|Fig 6a-b, Supplementary Data 15|Myeloid|cDC2A|LAMP3 CD1B
+S2|subtype|Fig 6a-b, Supplementary Data 15|Myeloid|cDC2B|CLEC10A IL1B
+S2|subtype|Fig 6a-b, Supplementary Data 15|Myeloid|CD16+ dendritic cells|FCGR3A HES1
+S2|subtype|Fig 6a-b, Supplementary Data 15|Myeloid|Perivascular macrophages|CD163 SELENOP
+L1|subtype|Fig 7c-d,h-i, Supplementary Data 11|Myeloid|Plasmacytoid DC|JCHAIN MZB1
+LP1|subtype|Fig 3A-B|Myeloid|Plasmacytoid DC|JCHAIN IGKC
+LP1|subtype|Fig 3A-B|Myeloid|Langerhans cells|CD1A CD207
+LP1|subtype|Fig 3A-B|Myeloid|cDC1|XCR1 CLEC9A
+LP1|subtype|Fig 3A-B|Myeloid|cDC2A|LAMP3 CCR7
+LP1|subtype|Fig 3A-B|Myeloid|cDC2B|CD1C CLEC10A
+LP1|subtype|Fig 3A-B|Myeloid|MRC1+ macrophages|MRC1 CD209
+LP1|subtype|Fig 3A-B|Myeloid|Lipid-associated macrophages|APOE CTSD
+LP1|subtype|Fig 3A-B|Myeloid|Perivascular macrophages|SELENOP F13A1
+LP1|state|Fig 3A-B|Myeloid|IRF7+ cells|IRF7 S100A9
+LP1|state|Fig 3A-B|Myeloid|Cycling cells|TOP2A MKI67
+LP1|state|Results, T cell subclustering|T cell|IFN T cells|IFI44L IFI6 STAT1
+LP1|subtype|Results, T cell subclustering|T cell|Regulatory T cells|FOXP3 CTLA4 IL2RA
+LP1|subtype|Results, T cell subclustering|T cell|CXCL13+ CD8 T cells|CXCL13 IFNG GZMB CD8A
+LP1|subtype|Results, T cell subclustering|T cell|GZMK+ CD8 T cells|GZMK GZMA CCL5 CD8A
+LP1|subtype|Results, T cell subclustering|T cell|Effector memory T cells|RGCC LMNA FOSB
+LP1|subtype|Results, T cell subclustering|T cell|Central memory T cells|IL7R TCF7 CD40LG
+LP1|identity|Results, T cell subclustering|NK cell|NK cells|KLRD1 KLRC3 NCAM1 NKG7 GNLY
+AD2|caution|Supplementary Fig 3a-e|Fibroblast|Schwann-like fibroblasts|NGFR CDH19
+AD2|subtype|Supplementary Fig 3a-e|Fibroblast|CPE+ fibroblasts|CPE
+AD2|subtype|Supplementary Fig 3a-e|Myeloid|MMP12+ dendritic cells|MMP12
+SK1|subtype|Extended Data Fig 4c-e|Fibroblast|Perineural fibroblasts|ANGPTL7 ITGA6 KLF5
+SK1|subtype|Extended Data Fig 4c-e|Fibroblast|Reticular fibroblasts II|ANGPTL7 PRG4 COMP
+SK2|subtype|Fig 5b, preprint|T cell|CD4 T cells|CD4 IL7R CCR7
+SK2|subtype|Fig 5b, preprint|T cell|CD8 T cells|CD8A CD8B GZMA GNLY
+SK2|subtype|Fig 5b, preprint|T cell|Naive T cells|CCR7 SELL TCF7
+SK2|subtype|Fig 5b, preprint|T cell|Tissue-resident memory T cells|CD69 CXCR6 ITGAE
+SK2|subtype|Fig 5b, preprint|T cell|Regulatory T cells|FOXP3 CTLA4 IL2RA

@@ -1,0 +1,125 @@
+label,population,sources,genes,other_article_sources
+B cell,Activated and memory B cells,1,4,1
+B cell,Follicular B signature,1,2,1
+B cell,Memory B cells,1,1,1
+B cell,Naive B cells,2,4,2
+Eccrine gland,Clear cells,2,2,2
+Eccrine gland,Luminal duct,3,3,3
+Eccrine gland,Myoepithelial,1,1,1
+Eccrine gland,Peripheral duct,1,1,1
+Eccrine gland,Secretory cells,1,2,1
+Endothelial,Arterial capillary,1,2,1
+Endothelial,Arteriole,5,10,4
+Endothelial,Blood vascular,3,8,3
+Endothelial,Capillary C1,3,3,3
+Endothelial,Capillary C2,3,4,3
+Endothelial,Lymphatic,9,11,8
+Endothelial,Lymphatic / capillary,1,2,1
+Endothelial,Lymphatic / collector,1,1,1
+Endothelial,Lymphatic / precollector,1,2,1
+Endothelial,Lymphatic / valve,1,2,1
+Endothelial,Postcapillary venule,3,3,3
+Endothelial,Postcapillary venule / SOD2 positive,1,2,1
+Endothelial,Prevenular capillary,1,2,1
+Endothelial,Venous,2,5,2
+Endothelial,Venous / endo2,1,7,1
+Endothelial,Venule,2,5,2
+Fibroblast,CCL19 positive,4,6,3
+Fibroblast,CLDN1 positive,1,4,0
+Fibroblast,COL11A1 positive,3,1,1
+Fibroblast,CPE+ fibroblasts,1,1,1
+Fibroblast,CRABP1 / ASPN positive,1,2,1
+Fibroblast,FMO1 positive,3,5,2
+Fibroblast,FMO2 positive,1,5,0
+Fibroblast,FRC-like,1,4,1
+Fibroblast,Hair follicle / TNN positive,1,6,1
+Fibroblast,Hair follicle / dermal papilla,4,11,4
+Fibroblast,Hair follicle / dermal sheath,5,7,5
+Fibroblast,Lesional COL6A5 positive,2,5,2
+Fibroblast,Mesenchymal,6,13,5
+Fibroblast,Myofibroblast,5,7,4
+Fibroblast,Papillary,8,17,7
+Fibroblast,Papillary / FAP positive,1,3,1
+Fibroblast,Perineural fibroblasts,1,3,1
+Fibroblast,Perivascular,2,4,2
+Fibroblast,Pro-inflammatory,3,8,2
+Fibroblast,RAMP1 positive,3,2,0
+Fibroblast,Reticular,5,10,5
+Fibroblast,Reticular / CD90 positive,1,3,1
+Fibroblast,Reticular fibroblasts II,1,3,1
+Fibroblast,SFRP2 / PCOLCE2 positive,1,3,1
+Fibroblast,SFRP2 / WIF1 positive,2,2,2
+Fibroblast,SFRP2 positive,9,7,5
+Fibroblast,SFRP4 positive,6,5,3
+Fibroblast,Schwann-like / NGFR positive,1,3,1
+Fibroblast,Schwann-like / RAMP1 positive,1,4,1
+Fibroblast,TNN positive,1,4,0
+Glandular,CA6 secretory,1,2,1
+Glandular,SCGB1B2P secretory,1,2,1
+Keratinocyte,Basal,14,8,12
+Keratinocyte,Basal / BAS-I,1,2,1
+Keratinocyte,Basal / BAS-II,1,4,1
+Keratinocyte,Basal / BAS-III,1,2,1
+Keratinocyte,Channel,3,4,3
+Keratinocyte,Cornified / KC1,1,2,1
+Keratinocyte,Cornified / KC2,1,3,1
+Keratinocyte,Follicular,2,3,1
+Keratinocyte,Follicular / bulge,2,9,2
+Keratinocyte,Follicular / inner bulb,1,1,1
+Keratinocyte,Follicular / inner bulge-like,1,5,1
+Keratinocyte,Follicular / inner root sheath,3,4,3
+Keratinocyte,Follicular / matrix and cortex,1,4,1
+Keratinocyte,Follicular / outer bulb,1,2,1
+Keratinocyte,Follicular / outer bulge,1,2,1
+Keratinocyte,Follicular / outer root sheath,2,5,2
+Keratinocyte,Follicular / sebaceous interface,1,2,1
+Keratinocyte,Follicular / upper,1,3,1
+Keratinocyte,Granular,10,14,10
+Keratinocyte,Palmoplantar suprabasal,2,1,2
+Keratinocyte,Spinous,13,9,11
+Keratinocyte,Supraspinous,3,7,1
+Keratinocyte,Terminally differentiating / L1,1,2,1
+Lymphoid,Type 2 innate lymphoid cells,1,3,1
+Melanocyte,Mature melanocytes,1,3,1
+Mural,Pericyte,7,8,7
+Mural,Pericyte / RERGL positive,1,4,1
+Mural,Pericyte / STEAP4 positive,1,3,1
+Mural,Smooth muscle,2,3,2
+Mural,Vascular smooth muscle,2,5,2
+Myeloid,C1QA-high macrophages,1,5,1
+Myeloid,CD14+ DC3,1,2,1
+Myeloid,CD16+ dendritic cells,1,2,0
+Myeloid,Classical monocytes,1,2,1
+Myeloid,Langerhans cells,7,5,6
+Myeloid,Lipid-associated macrophages,4,8,4
+Myeloid,MARCO+ macrophages,2,5,2
+Myeloid,MMP12+ dendritic cells,1,3,1
+Myeloid,MRC1+ macrophages,2,4,2
+Myeloid,Monocyte-derived dendritic cells,1,5,1
+Myeloid,Perivascular macrophages,2,3,1
+Myeloid,Plasmacytoid DC,4,7,4
+Myeloid,cDC1,4,3,3
+Myeloid,cDC2A,2,3,1
+Myeloid,cDC2B,2,3,1
+Plasma cell,IgA expressing,1,1,0
+Plasma cell,IgG expressing,3,2,2
+Schwann,Follicle-associated precursor,1,5,1
+Schwann,Myelin-associated Schwann cells,1,4,1
+Sebocyte,Central differentiated / Sebocyte 3,1,5,1
+Sebocyte,Differentiated sebocytes,1,2,1
+Sebocyte,Early differentiated / Sebocyte 2,1,5,1
+Sebocyte,Sebocyte precursor SGC2,1,2,1
+Sebocyte,Sebocytes SGC3,1,2,1
+Sebocyte,Sebocytes SGC4,1,1,1
+T cell,CD4 T cells,3,3,2
+T cell,CD8 T cells,3,4,2
+T cell,CXCL13+ CD8 T cells,1,4,1
+T cell,Central memory T cells,3,6,3
+T cell,Effector memory T cells,1,3,1
+T cell,Effector regulatory T cells,1,2,1
+T cell,GZMK+ CD8 T cells,4,7,3
+T cell,Gamma delta T cells,2,6,1
+T cell,Naive T cells,4,6,2
+T cell,Regulatory T cells,9,9,6
+T cell,Resident memory CD8,5,9,4
+T cell,Tissue-resident memory T cells,3,3,2

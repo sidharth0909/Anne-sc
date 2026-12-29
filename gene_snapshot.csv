@@ -1,0 +1,570 @@
+symbol,hgnc_id,ensembl_gene_id,name,locus_group,alias_symbol,prev_symbol,date_modified
+AACS,HGNC:21298,ENSG00000081760,acetoacetyl-CoA synthetase,protein-coding gene,FLJ12389|SUR-5|ACSF1,,2023-01-20
+ACACA,HGNC:84,ENSG00000278540,acetyl-CoA carboxylase alpha,protein-coding gene,ACC1|ACC-alpha|ACCA|ACCalpha|ACACalpha|Acac1|hACC1,ACAC|ACC,2023-01-20
+ACKR1,HGNC:4035,ENSG00000213088,atypical chemokine receptor 1 (Duffy blood group),protein-coding gene,CCBP1|GPD|Dfy|CD234,FY|DARC,2023-01-20
+ACKR4,HGNC:1611,ENSG00000129048,atypical chemokine receptor 4,protein-coding gene,CCR11|CCBP2|VSHK1|CCX-CKR|PPR1,CCRL1,2023-01-20
+ACTA2,HGNC:130,ENSG00000107796,"actin alpha 2, smooth muscle",protein-coding gene,ACTSA,,2023-01-20
+ACTN1,HGNC:163,ENSG00000072110,actinin alpha 1,protein-coding gene,,,2023-01-20
+ADAM12,HGNC:190,ENSG00000148848,ADAM metallopeptidase domain 12,protein-coding gene,MCMPMltna|MLTN,,2023-01-20
+ADAMDEC1,HGNC:16299,ENSG00000134028,ADAM like decysin 1,protein-coding gene,M12.219,,2023-01-20
+ADCYAP1,HGNC:241,ENSG00000141433,adenylate cyclase activating polypeptide 1,protein-coding gene,PACAP,,2023-01-20
+ADM,HGNC:259,ENSG00000148926,adrenomedullin,protein-coding gene,AM,,2023-01-20
+AICDA,HGNC:13203,ENSG00000111732,activation induced cytidine deaminase,protein-coding gene,HIGM2|CDA2|ARP2|AID,,2023-01-20
+AIF1,HGNC:352,ENSG00000204472,allograft inflammatory factor 1,protein-coding gene,IRT-1|AIF-1|Em:AF129756.17|IBA1,,2023-03-15
+AIM2,HGNC:357,ENSG00000163568,absent in melanoma 2,protein-coding gene,PYHIN4,,2023-01-20
+ALOX15B,HGNC:434,ENSG00000179593,arachidonate 15-lipoxygenase type B,protein-coding gene,15-LOX-2,,2024-04-24
+ALX4,HGNC:450,ENSG00000052850,ALX homeobox 4,protein-coding gene,FPP|PFM|KIAA1788,PFM2,2023-01-20
+ANGPTL7,HGNC:24078,ENSG00000171819,angiopoietin like 7,protein-coding gene,CDT6|AngX,,2023-01-20
+APCDD1,HGNC:15718,ENSG00000154856,APC down-regulated 1,protein-coding gene,B7323,,2023-01-20
+APLNR,HGNC:339,ENSG00000134817,apelin receptor,protein-coding gene,FLJ90771|APJ|APJR,AGTRL1,2023-01-20
+APOC1,HGNC:607,ENSG00000130208,apolipoprotein C1,protein-coding gene,Apo-CI|ApoC-I|apo-CIB|apoC-IB|APOC1B,,2024-06-10
+APOD,HGNC:612,ENSG00000189058,apolipoprotein D,protein-coding gene,Apo-D,,2023-01-20
+APOE,HGNC:613,ENSG00000130203,apolipoprotein E,protein-coding gene,,AD2,2023-01-20
+AQP5,HGNC:638,ENSG00000161798,aquaporin 5,protein-coding gene,,,2023-01-20
+ASPN,HGNC:14872,ENSG00000106819,asporin,protein-coding gene,FLJ20129|SLRR1C|PLAP-1,,2023-03-15
+ASS1,HGNC:758,ENSG00000130707,argininosuccinate synthase 1,protein-coding gene,CTLN1,ASS,2023-01-20
+ATP1B1,HGNC:804,ENSG00000143153,ATPase Na+/K+ transporting subunit beta 1,protein-coding gene,,ATP1B,2023-07-17
+AURKB,HGNC:11390,ENSG00000178999,aurora kinase B,protein-coding gene,Aik2|IPL1|AurB|AIM-1|ARK2|STK5|PPP1R48,STK12,2023-01-20
+AWAT1,HGNC:23252,ENSG00000204195,acyl-CoA wax alcohol acyltransferase 1,protein-coding gene,,DGAT2L3,2023-01-20
+AWAT2,HGNC:23251,ENSG00000147160,acyl-CoA wax alcohol acyltransferase 2,protein-coding gene,MFAT,DGAT2L4,2023-01-20
+AXIN2,HGNC:904,ENSG00000168646,axin 2,protein-coding gene,MGC126582|DKFZp781B0869,,2023-01-20
+AXL,HGNC:905,ENSG00000167601,AXL receptor tyrosine kinase,protein-coding gene,UFO|JTK11|Tyro7|ARK,,2023-01-20
+B2M,HGNC:914,ENSG00000166710,beta-2-microglobulin,protein-coding gene,,,2023-07-24
+BCL11A,HGNC:13221,ENSG00000119866,BCL11 transcription factor A,protein-coding gene,BCL11A-XL|BCL11A-L|BCL11A-S|CTIP1|HBFQTL5|ZNF856|SMARCM1,EVI9,2023-01-20
+BCL6,HGNC:1001,ENSG00000113916,BCL6 transcription repressor,protein-coding gene,ZBTB27|LAZ3|BCL5|BCL6A,ZNF51,2023-01-20
+BLK,HGNC:1057,ENSG00000136573,"BLK proto-oncogene, Src family tyrosine kinase",protein-coding gene,MGC10442,,2023-01-20
+BMP7,HGNC:1074,ENSG00000101144,bone morphogenetic protein 7,protein-coding gene,OP-1,,2023-01-20
+C1QA,HGNC:1241,ENSG00000173372,complement C1q A chain,protein-coding gene,,,2023-01-20
+C1QB,HGNC:1242,ENSG00000173369,complement C1q B chain,protein-coding gene,,,2023-03-15
+C1QC,HGNC:1245,ENSG00000159189,complement C1q C chain,protein-coding gene,,C1QG,2023-01-20
+C3,HGNC:1318,ENSG00000125730,complement C3,protein-coding gene,CPAMD1|ARMD9|C3a|C3b,,2025-09-04
+C5AR1,HGNC:1338,ENSG00000197405,complement C5a receptor 1,protein-coding gene,C5A|C5AR|CD88,C5R1,2023-01-20
+C7,HGNC:1346,ENSG00000112936,complement C7,protein-coding gene,,,2025-09-04
+CA6,HGNC:1380,ENSG00000131686,carbonic anhydrase 6,protein-coding gene,,,2023-01-20
+CALD1,HGNC:1441,ENSG00000122786,caldesmon 1,protein-coding gene,CDM|H-CAD|L-CAD|h-CD,,2023-01-20
+CALML5,HGNC:18180,ENSG00000178372,calmodulin like 5,protein-coding gene,CLSP,,2023-01-20
+CASQ2,HGNC:1513,ENSG00000118729,calsequestrin 2,protein-coding gene,PDIB2,,2023-01-20
+CAV1,HGNC:1527,ENSG00000105974,caveolin 1,protein-coding gene,,CAV,2023-01-20
+CCL13,HGNC:10611,ENSG00000181374,C-C motif chemokine ligand 13,protein-coding gene,MCP-4|NCC-1|SCYL1|CKb10|MGC17134,SCYA13,2023-01-20
+CCL18,HGNC:10616,ENSG00000275385,C-C motif chemokine ligand 18,protein-coding gene,DC-CK1|PARC|AMAC-1|DCCK1|MIP-4|CKb7,SCYA18,2023-01-20
+CCL19,HGNC:10617,ENSG00000172724,C-C motif chemokine ligand 19,protein-coding gene,ELC|MIP-3b|exodus-3|CKb11,SCYA19,2023-01-20
+CCL2,HGNC:10618,ENSG00000108691,C-C motif chemokine ligand 2,protein-coding gene,MCP1|MCP-1|MCAF|SMC-CF|GDCF-2|HC11|MGC9434,SCYA2,2023-01-20
+CCL20,HGNC:10619,ENSG00000115009,C-C motif chemokine ligand 20,protein-coding gene,LARC|MIP-3a|exodus-1|ST38|CKb4,SCYA20,2023-01-20
+CCL21,HGNC:10620,ENSG00000137077,C-C motif chemokine ligand 21,protein-coding gene,SLC|exodus-2|TCA4|CKb9|6Ckine|ECL,SCYA21,2023-01-20
+CCL3,HGNC:10627,ENSG00000277632,C-C motif chemokine ligand 3,protein-coding gene,G0S19-1|LD78ALPHA|MIP-1-alpha|LD78|SCI,SCYA3,2023-07-31
+CCL4,HGNC:10630,ENSG00000275302,C-C motif chemokine ligand 4,protein-coding gene,MIP-1-beta|Act-2|AT744.1,LAG1|SCYA4,2023-01-20
+CCL5,HGNC:10632,ENSG00000271503,C-C motif chemokine ligand 5,protein-coding gene,RANTES|SISd|TCP228|MGC17164,D17S136E|SCYA5,2023-01-20
+CCN5,HGNC:12770,ENSG00000064205,cellular communication network factor 5,protein-coding gene,CT58|CTGF-L|WISP-2,WISP2,2023-01-20
+CCNB1,HGNC:1579,ENSG00000134057,cyclin B1,protein-coding gene,,CCNB,2023-01-20
+CCR7,HGNC:1608,ENSG00000126353,C-C motif chemokine receptor 7,protein-coding gene,BLR2|CDw197|CD197,CMKBR7|EBI1,2023-01-20
+CCR8,HGNC:1609,ENSG00000179934,C-C motif chemokine receptor 8,protein-coding gene,CY6|TER1|CKR-L1|GPR-CY6|CDw198,CMKBRL2|CMKBR8,2023-01-20
+CD14,HGNC:1628,ENSG00000170458,CD14 molecule,protein-coding gene,,,2023-01-20
+CD163,HGNC:1631,ENSG00000177575,CD163 molecule,protein-coding gene,M130|MM130|SCARI1,,2023-01-20
+CD19,HGNC:1633,ENSG00000177455,CD19 molecule,protein-coding gene,,,2023-07-31
+CD1A,HGNC:1634,ENSG00000158477,CD1a molecule,protein-coding gene,,CD1,2023-01-20
+CD1B,HGNC:1635,ENSG00000158485,CD1b molecule,protein-coding gene,,CD1,2023-01-20
+CD1C,HGNC:1636,ENSG00000158481,CD1c molecule,protein-coding gene,,CD1,2023-01-20
+CD200,HGNC:7203,ENSG00000091972,CD200 molecule,protein-coding gene,MRC|OX-2,MOX1|MOX2,2023-07-31
+CD207,HGNC:17935,ENSG00000116031,CD207 molecule,protein-coding gene,Langerin|CLEC4K,,2023-10-30
+CD209,HGNC:1641,ENSG00000090659,CD209 molecule,protein-coding gene,DC-SIGN|hDC-SIGN|CDSIGN|DC-SIGN1|CLEC4L,,2023-01-20
+CD24,HGNC:1645,ENSG00000272398,CD24 molecule,protein-coding gene,CD24A,,2023-01-20
+CD27,HGNC:11922,ENSG00000139193,CD27 molecule,protein-coding gene,S152|Tp55,TNFRSF7,2023-01-20
+CD34,HGNC:1662,ENSG00000174059,CD34 molecule,protein-coding gene,,,2023-01-20
+CD36,HGNC:1663,ENSG00000135218,CD36 molecule (CD36 blood group),protein-coding gene,SCARB3|GPIV|FAT|GP4|GP3B|GPIIIB,,2024-01-22
+CD38,HGNC:1667,ENSG00000004468,CD38 molecule,protein-coding gene,cADPR1,,2023-01-20
+CD3D,HGNC:1673,ENSG00000167286,CD3 delta subunit of T-cell receptor complex,protein-coding gene,CD3DELTA|CD3-DELTA,T3D,2023-01-20
+CD3E,HGNC:1674,ENSG00000198851,CD3 epsilon subunit of T-cell receptor complex,protein-coding gene,CD3epsilon|CD3-epsilon,,2023-01-20
+CD3G,HGNC:1675,ENSG00000160654,CD3 gamma subunit of T-cell receptor complex,protein-coding gene,CD3-GAMMA|CD3GAMMA,,2023-01-20
+CD4,HGNC:1678,ENSG00000010610,CD4 molecule,protein-coding gene,T4|Leu-3,,2023-01-20
+CD40,HGNC:11919,ENSG00000101017,CD40 molecule,protein-coding gene,p50|Bp50,TNFRSF5,2023-01-20
+CD40LG,HGNC:11935,ENSG00000102245,CD40 ligand,protein-coding gene,CD40L|TRAP|gp39|hCD40L|CD154|CD40-L|HIGM1|T-BAM,HIGM1|IMD3|TNFSF5,2023-01-20
+CD44,HGNC:1681,ENSG00000026508,CD44 molecule (IN blood group),protein-coding gene,IN|MC56|Pgp1|PGP-1|CD44R|HCELL|CSPG8|Hermes-1|CDw44|HUTCH-1|HUTCH-I|ECM-III|H-CAM,MIC4|MDU2|MDU3,2024-01-22
+CD5,HGNC:1685,ENSG00000110448,CD5 molecule,protein-coding gene,T1,LEU1,2023-01-20
+CD55,HGNC:2665,ENSG00000196352,CD55 molecule (Cromer blood group),protein-coding gene,CR|TC|CROM,DAF,2023-01-20
+CD59,HGNC:1689,ENSG00000085063,CD59 molecule (CD59 blood group),protein-coding gene,16.3A5|EJ16|EJ30|EL32|G344|p18-20,MIC11|MIN1|MSK21|MIN2|MIN3|MIRL|MACIF|HRF20,2023-01-20
+CD68,HGNC:1693,ENSG00000129226,CD68 molecule,protein-coding gene,SCARD1|GP110|DKFZp686M18236|LAMP4,,2023-01-20
+CD69,HGNC:1694,ENSG00000110848,CD69 molecule,protein-coding gene,CLEC2C,,2023-01-20
+CD74,HGNC:1697,ENSG00000019582,CD74 molecule,protein-coding gene,CLIP,DHLAG,2023-01-20
+CD79A,HGNC:1698,ENSG00000105369,CD79a molecule,protein-coding gene,MB-1|Ig-alpha|MB1|IGAlpha,IGA,2023-01-20
+CD8A,HGNC:1706,ENSG00000153563,CD8 subunit alpha,protein-coding gene,p32|CD8alpha,CD8,2023-01-20
+CD8B,HGNC:1707,ENSG00000172116,CD8 subunit beta,protein-coding gene,Ly-3|LYT3|P37|CD8beta,CD8B1,2023-03-15
+CD9,HGNC:1709,ENSG00000010278,CD9 molecule,protein-coding gene,BA2|P24|TSPAN29|MRP-1,MIC3,2023-01-20
+CD93,HGNC:15855,ENSG00000125810,CD93 molecule,protein-coding gene,C1qRP|C1qR(P)|dJ737E23.1|CDw93|ECSM3,MXRA4|C1QR1,2023-01-20
+CD96,HGNC:16892,ENSG00000153283,CD96 molecule,protein-coding gene,TACTILE,,2023-01-20
+CDC20,HGNC:1723,ENSG00000117399,cell division cycle 20,protein-coding gene,p55CDC|CDC20A,,2023-01-20
+CDH1,HGNC:1748,ENSG00000039068,cadherin 1,protein-coding gene,uvomorulin|CD324,UVO,2023-01-20
+CDH19,HGNC:1758,ENSG00000071991,cadherin 19,protein-coding gene,CDH7,,2023-01-20
+CDH3,HGNC:1762,ENSG00000062038,cadherin 3,protein-coding gene,CDHP|PCAD,,2023-08-01
+CDH5,HGNC:1764,ENSG00000179776,cadherin 5,protein-coding gene,7B4|CD144,,2023-01-20
+CDK1,HGNC:1722,ENSG00000170312,cyclin dependent kinase 1,protein-coding gene,CDC28A,CDC2,2023-03-15
+CEBPB,HGNC:1834,ENSG00000172216,CCAAT enhancer binding protein beta,protein-coding gene,LAP|CRP2|NFIL6|IL6DBP|C/EBP-beta,TCF5,2023-01-20
+CENPF,HGNC:1857,ENSG00000117724,centromere protein F,protein-coding gene,hcp-1,,2023-01-20
+CFD,HGNC:2771,ENSG00000197766,complement factor D,protein-coding gene,ADN,DF|PFD,2023-01-20
+CFTR,HGNC:1884,ENSG00000001626,CF transmembrane conductance regulator,protein-coding gene,MRP7|ABC35|TNR-CFTR|dJ760C5.1|CFTR/MRP,CF|ABCC7,2025-10-02
+CH25H,HGNC:1907,ENSG00000138135,cholesterol 25-hydroxylase,protein-coding gene,,,2023-01-20
+CLDN1,HGNC:2032,ENSG00000163347,claudin 1,protein-coding gene,SEMP1|ILVASC,,2023-01-20
+CLDN11,HGNC:8514,ENSG00000013297,claudin 11,protein-coding gene,OSP,OTM,2023-01-20
+CLDN5,HGNC:2047,ENSG00000184113,claudin 5,protein-coding gene,CPETRL1|BEC1,AWAL|TMVCF,2023-01-20
+CLEC10A,HGNC:16916,ENSG00000132514,C-type lectin domain containing 10A,protein-coding gene,HML2|HML|CD301,CLECSF13|CLECSF14,2023-01-20
+CLEC4C,HGNC:13258,ENSG00000198178,C-type lectin domain family 4 member C,protein-coding gene,HECL|DLEC|BDCA2|CD303,CLECSF11|CLECSF7,2023-01-20
+CLEC9A,HGNC:26705,ENSG00000197992,C-type lectin domain containing 9A,protein-coding gene,DNGR1|UNQ9341|HEEE9341|CD370|DNGR-1,,2026-03-13
+CMA1,HGNC:2097,ENSG00000092009,chymase 1,protein-coding gene,,,2023-01-20
+CNFN,HGNC:30183,ENSG00000105427,cornifelin,protein-coding gene,PLAC8L2,,2023-01-20
+CNN1,HGNC:2155,ENSG00000130176,calponin 1,protein-coding gene,SMCC|Sm-Calp,,2023-01-20
+COCH,HGNC:2180,ENSG00000100473,cochlin,protein-coding gene,COCH-5B2,DFNA31|DFNA9,2023-01-20
+COL11A1,HGNC:2186,ENSG00000060718,collagen type XI alpha 1 chain,protein-coding gene,STL2|CO11A1,COLL6|DFNA37,2023-03-15
+COL12A1,HGNC:2188,ENSG00000111799,collagen type XII alpha 1 chain,protein-coding gene,,COL12A1L,2023-01-20
+COL13A1,HGNC:2190,ENSG00000197467,collagen type XIII alpha 1 chain,protein-coding gene,,,2023-03-15
+COL14A1,HGNC:2191,ENSG00000187955,collagen type XIV alpha 1 chain,protein-coding gene,,UND,2023-01-20
+COL15A1,HGNC:2192,ENSG00000204291,collagen type XV alpha 1 chain,protein-coding gene,,,2023-01-20
+COL17A1,HGNC:2194,ENSG00000065618,collagen type XVII alpha 1 chain,protein-coding gene,BP180,BPAG2,2023-01-20
+COL18A1,HGNC:2195,ENSG00000182871,collagen type XVIII alpha 1 chain,protein-coding gene,KS|KNO1,KNO,2023-01-20
+COL1A1,HGNC:2197,ENSG00000108821,collagen type I alpha 1 chain,protein-coding gene,OI4,,2023-01-20
+COL1A2,HGNC:2198,ENSG00000164692,collagen type I alpha 2 chain,protein-coding gene,,OI4,2023-01-20
+COL23A1,HGNC:22990,ENSG00000050767,collagen type XXIII alpha 1 chain,protein-coding gene,DKFZp434K0621,,2023-01-20
+COL24A1,HGNC:20821,ENSG00000171502,collagen type XXIV alpha 1 chain,protein-coding gene,,,2023-01-20
+COL26A1,HGNC:18038,ENSG00000160963,collagen type XXVI alpha 1 chain,protein-coding gene,Emu2|EMI6,EMID2,2023-03-15
+COL3A1,HGNC:2201,ENSG00000168542,collagen type III alpha 1 chain,protein-coding gene,,EDS4A,2023-01-20
+COL4A1,HGNC:2202,ENSG00000187498,collagen type IV alpha 1 chain,protein-coding gene,,,2023-01-20
+COL6A5,HGNC:26674,ENSG00000172752,collagen type VI alpha 5 chain,protein-coding gene,FLJ35880|VWA4,COL29A1,2023-01-20
+COL8A1,HGNC:2215,ENSG00000144810,collagen type VIII alpha 1 chain,protein-coding gene,MGC9568,C3orf7,2023-01-20
+COLEC12,HGNC:16016,ENSG00000158270,collectin subfamily member 12,protein-coding gene,SRCL|CL-P1|SCARA4,,2023-01-20
+COMP,HGNC:2227,ENSG00000105664,cartilage oligomeric matrix protein,protein-coding gene,MED|THBS5|TSP5|TSP-5,PSACH|EDM1|EPD1,2023-03-21
+CORIN,HGNC:19012,ENSG00000145244,"corin, serine peptidase",protein-coding gene,PRSC|CRN|ATC2|Lrp4|TMPRSS10,,2023-01-20
+CPA3,HGNC:2298,ENSG00000163751,carboxypeptidase A3,protein-coding gene,,,2023-01-20
+CPE,HGNC:2303,ENSG00000109472,carboxypeptidase E,protein-coding gene,,,2023-01-20
+CRABP1,HGNC:2338,ENSG00000166426,cellular retinoic acid binding protein 1,protein-coding gene,CRABP|CRABP-I|CRABPI,RBP5,2023-01-20
+CSF1,HGNC:2432,ENSG00000184371,colony stimulating factor 1,protein-coding gene,M-CSF|MCSF|MGC31930,,2023-01-20
+CSF1R,HGNC:2433,ENSG00000182578,colony stimulating factor 1 receptor,protein-coding gene,M-CSF-R|C-FMS|CSFR|CD115,FMS,2026-06-25
+CSPG4,HGNC:2466,ENSG00000173546,chondroitin sulfate proteoglycan 4,protein-coding gene,MCSPG|MEL-CSPG|MSK16|NG2|MCSP|HMW-MAA|CSPG4A,,2023-01-20
+CST6,HGNC:2478,ENSG00000175315,cystatin E/M,protein-coding gene,,,2023-01-20
+CTHRC1,HGNC:18831,ENSG00000164932,collagen triple helix repeat containing 1,protein-coding gene,,,2023-01-20
+CTLA4,HGNC:2505,ENSG00000163599,cytotoxic T-lymphocyte associated protein 4,protein-coding gene,CD152|CD|GSE|CTLA-4,CELIAC3|IDDM12,2023-06-19
+CTSB,HGNC:2527,ENSG00000164733,cathepsin B,protein-coding gene,,,2023-01-20
+CTSD,HGNC:2529,ENSG00000117984,cathepsin D,protein-coding gene,CLN10,CPSD,2023-01-20
+CTSG,HGNC:2532,ENSG00000100448,cathepsin G,protein-coding gene,CG,,2023-01-20
+CXCL1,HGNC:4602,ENSG00000163739,C-X-C motif chemokine ligand 1,protein-coding gene,SCYB1|GROa|MGSA-a|NAP-3,MGSA|GRO1|FSP,2023-01-20
+CXCL10,HGNC:10637,ENSG00000169245,C-X-C motif chemokine ligand 10,protein-coding gene,IFI10|IP-10|crg-2|mob-1|C7|gIP-10,INP10|SCYB10,2023-01-20
+CXCL11,HGNC:10638,ENSG00000169248,C-X-C motif chemokine ligand 11,protein-coding gene,H174|b-R1|I-TAC|IP-9,SCYB9B|SCYB11,2023-01-20
+CXCL12,HGNC:10672,ENSG00000107562,C-X-C motif chemokine ligand 12,protein-coding gene,SCYB12|SDF-1a|SDF-1b|PBSF|TLSF-a|TLSF-b|TPAR1,SDF1A|SDF1B|SDF1,2023-01-20
+CXCL13,HGNC:10639,ENSG00000156234,C-X-C motif chemokine ligand 13,protein-coding gene,BLC|BCA-1|BLR1L|ANGIE|ANGIE2,SCYB13,2023-01-20
+CXCL14,HGNC:10640,ENSG00000145824,C-X-C motif chemokine ligand 14,protein-coding gene,BRAK|NJAC|bolekine|Kec|MIP-2g|BMAC|KS1,SCYB14,2023-01-20
+CXCL2,HGNC:4603,ENSG00000081041,C-X-C motif chemokine ligand 2,protein-coding gene,SCYB2|GROb|MIP-2a|MGSA-b|CINC-2a,GRO2,2023-01-20
+CXCL3,HGNC:4604,ENSG00000163734,C-X-C motif chemokine ligand 3,protein-coding gene,SCYB3|GROg|MIP-2b|CINC-2b,GRO3,2023-01-20
+CXCL5,HGNC:10642,ENSG00000163735,C-X-C motif chemokine ligand 5,protein-coding gene,ENA-78,SCYB5,2023-01-20
+CXCL8,HGNC:6025,ENSG00000169429,C-X-C motif chemokine ligand 8,protein-coding gene,SCYB8|LUCT|LECT|MDNCF|TSG-1|IL-8|NAP-1|3-10C|MONAP|AMCF-I|LYNAP|NAF|b-ENAP|GCP-1|K60|GCP1|NAP1,IL8,2023-01-20
+CXCL9,HGNC:7098,ENSG00000138755,C-X-C motif chemokine ligand 9,protein-coding gene,SCYB9|Humig|crg-10,CMK|MIG,2023-01-20
+CXCR6,HGNC:16647,ENSG00000172215,C-X-C motif chemokine receptor 6,protein-coding gene,TYMSTR|STRL33|BONZO|CD186,,2023-01-20
+DCD,HGNC:14669,ENSG00000161634,dermcidin,protein-coding gene,AIDD|PIF|DSEP|HCAP|DCD-1,,2023-01-20
+DCN,HGNC:2705,ENSG00000011465,decorin,protein-coding gene,DSPG2|SLRR1B,,2026-07-20
+DCT,HGNC:2709,ENSG00000080166,dopachrome tautomerase,protein-coding gene,TRP-2|TRP2,TYRP2,2023-01-20
+DES,HGNC:2770,ENSG00000175084,desmin,protein-coding gene,CMD1I|CSM1|CSM2|LGMD2R,,2025-09-04
+DKK3,HGNC:2893,ENSG00000050165,dickkopf Wnt signaling pathway inhibitor 3,protein-coding gene,REIC|RIG|CRRL,,2025-06-27
+DLL1,HGNC:2908,ENSG00000198719,delta like canonical Notch ligand 1,protein-coding gene,,,2023-01-20
+DMKN,HGNC:25063,ENSG00000161249,dermokine,protein-coding gene,ZD52F10,,2023-01-20
+DNAJA1,HGNC:5229,ENSG00000086061,DnaJ heat shock protein family (Hsp40) member A1,protein-coding gene,HSPF4|hdj-2|dj-2|NEDD7,HSJ2,2023-07-26
+DNAJB1,HGNC:5270,ENSG00000132002,DnaJ heat shock protein family (Hsp40) member B1,protein-coding gene,Hsp40|Sis1|RSPH16B,HSPF1,2023-01-20
+DPEP1,HGNC:3002,ENSG00000015413,dipeptidase 1,protein-coding gene,,,2023-01-20
+DPP4,HGNC:3009,ENSG00000197635,dipeptidyl peptidase 4,protein-coding gene,DPPIV,CD26|ADCP2,2023-01-20
+DSC1,HGNC:3035,ENSG00000134765,desmocollin 1,protein-coding gene,CDHF1,,2023-01-20
+DSG1,HGNC:3048,ENSG00000134760,desmoglein 1,protein-coding gene,CDHF4,DSG,2023-01-20
+DST,HGNC:1090,ENSG00000151914,dystonin,protein-coding gene,BP240|KIAA0728|FLJ21489|FLJ13425|FLJ32235|FLJ30627|CATX-15|BPA|MACF2,BPAG1,2026-01-09
+EFEMP1,HGNC:3218,ENSG00000115380,EGF-like fibulin extracellular matrix protein 1,protein-coding gene,S1-5|FBLN3|MTLV,DHRD|FBNL,2025-09-04
+EFNB2,HGNC:3227,ENSG00000125266,ephrin B2,protein-coding gene,LERK5|Htk-L|HTKL|MGC126226|MGC126227|MGC126228,EPLG5,2023-01-20
+EGFL7,HGNC:20594,ENSG00000172889,EGF like domain multiple 7,protein-coding gene,ZNEU1,,2023-01-20
+EGR2,HGNC:3239,ENSG00000122877,early growth response 2,protein-coding gene,,KROX20,2023-01-20
+ELOVL4,HGNC:14415,ENSG00000118402,ELOVL fatty acid elongase 4,protein-coding gene,CT118,STGD2|STGD3|SCA34,2023-01-20
+EPCAM,HGNC:11529,ENSG00000119888,epithelial cell adhesion molecule,protein-coding gene,Ly74|TROP1|GA733-2|EGP34|EGP40|EGP-2|KSA|CD326|Ep-CAM|HEA125|KS1/4|MK-1|MH99|MOC31|MOC-31|323/A3|17-1A|TACST-1|CO-17A|ESA|BerEp4|Ber-Ep4,M4S1|MIC18|TACSTD1,2023-01-20
+EPHB4,HGNC:3395,ENSG00000196411,EPH receptor B4,protein-coding gene,Tyro11,HTK,2023-01-20
+ERBB3,HGNC:3431,ENSG00000065361,erb-b2 receptor tyrosine kinase 3,protein-coding gene,HER3,LCCS2,2023-01-20
+F13A1,HGNC:3531,ENSG00000124491,coagulation factor XIII A chain,protein-coding gene,,F13A,2023-01-20
+FA2H,HGNC:21197,ENSG00000103089,fatty acid 2-hydroxylase,protein-coding gene,FAAH|FLJ25287,FAXDC1|SPG35,2023-07-24
+FABP5,HGNC:3560,ENSG00000164687,fatty acid binding protein 5,protein-coding gene,E-FABP|PA-FABP|KFABP,,2023-01-20
+FABP7,HGNC:3562,ENSG00000164434,fatty acid binding protein 7,protein-coding gene,B-FABP|BLBP,,2023-01-20
+FADS1,HGNC:3574,ENSG00000149485,fatty acid desaturase 1,protein-coding gene,D5D|FADSD5|TU12|FADS6,LLCDL1,2023-01-20
+FADS2,HGNC:3575,ENSG00000134824,fatty acid desaturase 2,protein-coding gene,FADSD6|D6D|TU13|DES6|SLL0262,LLCDL2,2023-01-20
+FAP,HGNC:3590,ENSG00000078098,fibroblast activation protein alpha,protein-coding gene,DPPIV,,2023-01-20
+FASN,HGNC:3594,ENSG00000169710,fatty acid synthase,protein-coding gene,FAS|SDR27X1,,2023-01-20
+FBLN2,HGNC:3601,ENSG00000163520,fibulin 2,protein-coding gene,,,2023-11-06
+FCER1A,HGNC:3609,ENSG00000179639,Fc epsilon receptor Ia,protein-coding gene,FcepsilonRIalpha|FCERIA,FCE1A,2023-01-20
+FCER1G,HGNC:3611,ENSG00000158869,Fc epsilon receptor Ig,protein-coding gene,FcepsilonRIgamma,,2023-01-20
+FCGBP,HGNC:13572,ENSG00000275395,Fc gamma binding protein,protein-coding gene,FC(GAMMA)BP|FcgammaBP,,2021-11-03
+FCGR3A,HGNC:3619,ENSG00000203747,Fc gamma receptor IIIa,protein-coding gene,CD16|CD16a|FcgammaRIIIa|FcGRIIIA,FCGR3|FCG3,2023-01-20
+FGF7,HGNC:3685,ENSG00000140285,fibroblast growth factor 7,protein-coding gene,KGF,,2023-01-20
+FGFBP2,HGNC:29451,ENSG00000137441,fibroblast growth factor binding protein 2,protein-coding gene,KSP37,,2023-01-20
+FLG,HGNC:3748,ENSG00000143631,filaggrin,protein-coding gene,FLG1|FLG-1,,2023-01-20
+FLT1,HGNC:3763,ENSG00000102755,fms related receptor tyrosine kinase 1,protein-coding gene,VEGFR1,FLT,2023-01-20
+FLT4,HGNC:3767,ENSG00000037280,fms related receptor tyrosine kinase 4,protein-coding gene,VEGFR3|PCL|VEGFR-3,,2023-01-20
+FMO1,HGNC:3769,ENSG00000010932,flavin containing dimethylaniline monoxygenase 1,protein-coding gene,,,2023-01-20
+FMO2,HGNC:3770,ENSG00000094963,flavin containing dimethylaniline monoxygenase 2,protein-coding gene,,,2023-07-21
+FN1,HGNC:3778,ENSG00000115414,fibronectin 1,protein-coding gene,MSF|CIG|LETS|GFND2|FINC|lnc-ABCA12-8,,2023-03-15
+FNDC1,HGNC:21184,ENSG00000164694,fibronectin type III domain containing 1,protein-coding gene,bA243O10.1|KIAA1866|dJ322A24.1,FNDC2,2023-01-20
+FOSB,HGNC:3797,ENSG00000125740,"FosB proto-oncogene, AP-1 transcription factor subunit",protein-coding gene,G0S3|GOSB|GOS3|AP-1|MGC42291|DKFZp686C0818,,2023-01-20
+FOXP3,HGNC:6106,ENSG00000049768,forkhead box P3,protein-coding gene,JM2|XPID|AIID|PIDX|DIETER|SCURFIN,IPEX,2025-10-10
+FSCN1,HGNC:11148,ENSG00000075618,fascin actin-bundling protein 1,protein-coding gene,p55|FLJ38511,SNL,2023-01-20
+FST,HGNC:3971,ENSG00000134363,follistatin,protein-coding gene,FS,,2026-10-12
+FXYD2,HGNC:4026,ENSG00000137731,FXYD domain containing ion transport regulator 2,protein-coding gene,MGC12372,ATP1G1|HOMG2,2023-03-15
+FZD1,HGNC:4038,ENSG00000157240,frizzled class receptor 1,protein-coding gene,DKFZp564G072|Hfz1,,2023-10-26
+GATA2,HGNC:4171,ENSG00000179348,GATA binding protein 2,protein-coding gene,NFE1B,,2025-10-10
+GATA3,HGNC:4172,ENSG00000107485,GATA binding protein 3,protein-coding gene,HDR,,2023-01-20
+GIMAP7,HGNC:22404,ENSG00000179144,"GTPase, IMAP family member 7",protein-coding gene,MGC27027|IAN7,,2023-01-20
+GJA4,HGNC:4278,ENSG00000187513,gap junction protein alpha 4,protein-coding gene,CX37,,2023-08-15
+GJA5,HGNC:4279,ENSG00000265107,gap junction protein alpha 5,protein-coding gene,CX40,,2023-01-20
+GJB2,HGNC:4284,ENSG00000165474,gap junction protein beta 2,protein-coding gene,CX26|NSRD1,DFNB1|DFNA3,2023-01-20
+GJB6,HGNC:4288,ENSG00000121742,gap junction protein beta 6,protein-coding gene,EDH|HED|CX30,DFNA3|ED2,2023-01-20
+GNG11,HGNC:4403,ENSG00000127920,G protein subunit gamma 11,protein-coding gene,GNGT11,,2023-01-20
+GNLY,HGNC:4414,ENSG00000115523,granulysin,protein-coding gene,NKG5|LAG-2|D2S69E|TLA519,LAG2,2023-01-20
+GPC3,HGNC:4451,ENSG00000147257,glypican 3,protein-coding gene,OCI-5|SGBS|SGBS1|SGB|DGSX,SDYS,2023-01-20
+GPNMB,HGNC:4462,ENSG00000136235,glycoprotein nmb,protein-coding gene,NMB|HGFIN,,2023-08-22
+GRAP2,HGNC:4563,ENSG00000100351,GRB2 related adaptor protein 2,protein-coding gene,GRID|Grf40|GrbX|GRBLG|GADS|Mona,,2026-08-13
+GZMA,HGNC:4708,ENSG00000145649,granzyme A,protein-coding gene,,HFSP|CTLA3,2025-09-11
+GZMB,HGNC:4709,ENSG00000100453,granzyme B,protein-coding gene,CCPI|CGL-1|CSP-B|CGL1|CTSGL1|HLP|SECT,CTLA1|CSPB,2025-09-11
+GZMK,HGNC:4711,ENSG00000113088,granzyme K,protein-coding gene,TRYP2|PRSS,,2025-09-11
+HBA1,HGNC:4823,ENSG00000206172,hemoglobin subunit alpha 1,protein-coding gene,HBA-T3,,2023-01-20
+HBA2,HGNC:4824,ENSG00000188536,hemoglobin subunit alpha 2,protein-coding gene,HBA-T2,,2023-01-20
+HBB,HGNC:4827,ENSG00000244734,hemoglobin subunit beta,protein-coding gene,CD113t-C|beta-globin,,2023-01-20
+HDC,HGNC:4855,ENSG00000140287,histidine decarboxylase,protein-coding gene,,,2023-01-20
+HELLS,HGNC:4861,ENSG00000119969,"helicase, lymphoid specific",protein-coding gene,PASG|SMARCA6|LSH|Nbla10143|SALNR,,2023-08-18
+HES1,HGNC:5192,ENSG00000114315,hes family bHLH transcription factor 1,protein-coding gene,FLJ20408|HES-1|bHLHb39,HRY,2023-01-20
+HEY1,HGNC:4880,ENSG00000164683,hes related family bHLH transcription factor with YRPW motif 1,protein-coding gene,HESR-1|CHF2|HESR1|HRT-1|CHF-2|HERP2|bHLHb31,,2023-03-15
+HHIP,HGNC:14866,ENSG00000164161,hedgehog interacting protein,protein-coding gene,HIP|FLJ20992,,2023-01-20
+HLA-B,HGNC:4932,ENSG00000234745,"major histocompatibility complex, class I, B",protein-coding gene,,AS,2023-01-20
+HLA-C,HGNC:4933,ENSG00000204525,"major histocompatibility complex, class I, C",protein-coding gene,,HLA-JY3|D6S204|PSORS1,2023-01-20
+HLA-DPB1,HGNC:4940,ENSG00000223865,"major histocompatibility complex, class II, DP beta 1",protein-coding gene,,HLA-DP1B,2023-01-20
+HLA-DRA,HGNC:4947,ENSG00000204287,"major histocompatibility complex, class II, DR alpha",protein-coding gene,,HLA-DRA1,2023-01-20
+HLA-DRB1,HGNC:4948,ENSG00000196126,"major histocompatibility complex, class II, DR beta 1",protein-coding gene,,HLA-DR1B,2023-01-20
+HLA-F,HGNC:4963,ENSG00000204642,"major histocompatibility complex, class I, F",protein-coding gene,,,2023-01-20
+HOXC13,HGNC:5125,ENSG00000123364,homeobox C13,protein-coding gene,,HOX3|HOX3G,2023-01-20
+HSPA1A,HGNC:5232,ENSG00000204389,heat shock protein family A (Hsp70) member 1A,protein-coding gene,HSP70-1,HSPA1,2023-01-20
+HSPA1B,HGNC:5233,ENSG00000204388,heat shock protein family A (Hsp70) member 1B,protein-coding gene,HSP70-2,,2023-01-20
+HSPA6,HGNC:5239,ENSG00000173110,heat shock protein family A (Hsp70) member 6,protein-coding gene,HSP70B',,2023-01-20
+HSPB3,HGNC:5248,ENSG00000169271,heat shock protein family B (small) member 3,protein-coding gene,HSPL27,,2023-01-20
+HSPG2,HGNC:5273,ENSG00000142798,heparan sulfate proteoglycan 2,protein-coding gene,perlecan|PRCAN,SJS1,2023-01-20
+HSPH1,HGNC:16969,ENSG00000120694,heat shock protein family H (Hsp110) member 1,protein-coding gene,HSP105B|KIAA0201|HSP105A|NY-CO-25,,2023-01-20
+ICAM1,HGNC:5344,ENSG00000090339,intercellular adhesion molecule 1,protein-coding gene,BB2|CD54,,2023-01-20
+ICOS,HGNC:5351,ENSG00000163600,inducible T cell costimulator,protein-coding gene,AILIM|CD278,,2023-01-20
+ID1,HGNC:5360,ENSG00000125968,inhibitor of DNA binding 1,protein-coding gene,dJ857M17.1.2|bHLHb24,,2023-01-20
+IFI27,HGNC:5397,ENSG00000165949,interferon alpha inducible protein 27,protein-coding gene,P27|FAM14D|ISG12,,2023-01-20
+IFI44L,HGNC:17817,ENSG00000137959,interferon induced protein 44 like,protein-coding gene,GS3686|TLDC5B,C1orf29,2023-01-20
+IFI6,HGNC:4054,ENSG00000126709,interferon alpha inducible protein 6,protein-coding gene,IFI616|FAM14C|6-16|IFI-6-16,G1P3,2023-01-20
+IFIH1,HGNC:18873,ENSG00000115267,interferon induced with helicase C domain 1,protein-coding gene,MDA-5|Hlcd|MDA5|IDDM19,,2023-01-20
+IFIT2,HGNC:5409,ENSG00000119922,interferon induced protein with tetratricopeptide repeats 2,protein-coding gene,IFI-54|ISG-54K|ISG-54|cig42|GARG-39,IFI54|G10P2,2023-01-20
+IFIT3,HGNC:5411,ENSG00000119917,interferon induced protein with tetratricopeptide repeats 3,protein-coding gene,ISG60|RIG-G|CIG-49|IFI60|GARG-49|IRG2,IFIT4,2023-01-20
+IFITM1,HGNC:5412,ENSG00000185885,interferon induced transmembrane protein 1,protein-coding gene,9-27|CD225|DSPA2a,IFI17,2023-01-20
+IFITM2,HGNC:5413,ENSG00000185201,interferon induced transmembrane protein 2,protein-coding gene,1-8D|DSPA2c,,2023-01-20
+IFITM3,HGNC:5414,ENSG00000142089,interferon induced transmembrane protein 3,protein-coding gene,1-8U|DSPA2b,,2023-01-20
+IFNG,HGNC:5438,ENSG00000111537,interferon gamma,protein-coding gene,,,2023-01-20
+IFNGR1,HGNC:5439,ENSG00000027697,interferon gamma receptor 1,protein-coding gene,CD119,IFNGR,2023-01-20
+IFNGR2,HGNC:5440,ENSG00000159128,interferon gamma receptor 2,protein-coding gene,AF-1,IFNGT1,2023-01-20
+IGF1,HGNC:5464,ENSG00000017427,insulin like growth factor 1,protein-coding gene,IGF1A|IGFI|IGF-I|IGF,,2023-03-15
+IGFBP2,HGNC:5471,ENSG00000115457,insulin like growth factor binding protein 2,protein-coding gene,,IBP2,2023-01-20
+IGFBP3,HGNC:5472,ENSG00000146674,insulin like growth factor binding protein 3,protein-coding gene,IBP3|BP-53,,2023-01-20
+IGHA1,HGNC:5478,ENSG00000211895,immunoglobulin heavy constant alpha 1,other,AL928768.3,,2022-07-13
+IGHD,HGNC:5480,ENSG00000211898,immunoglobulin heavy constant delta,other,FLJ00382|FLJ46727|MGC29633,,2014-11-19
+IGHG1,HGNC:5525,ENSG00000211896,immunoglobulin heavy constant gamma 1 (G1m marker),other,,,2014-11-19
+IGHG4,HGNC:5528,ENSG00000211892,immunoglobulin heavy constant gamma 4 (G4m marker),other,,,2014-11-19
+IGHM,HGNC:5541,ENSG00000211899,immunoglobulin heavy constant mu,other,,,2021-05-26
+IGKC,HGNC:5716,ENSG00000211592,immunoglobulin kappa constant,other,HCAK1,,2014-11-19
+IGLC1,HGNC:5855,ENSG00000211675,immunoglobulin lambda constant 1,other,,IGLC,2016-10-05
+IGLC2,HGNC:5856,ENSG00000211677,immunoglobulin lambda constant 2,other,,IGLC,2016-10-05
+IKZF2,HGNC:13177,ENSG00000030419,IKAROS family zinc finger 2,protein-coding gene,Helios,ZNFN1A2,2023-01-20
+IL10,HGNC:5962,ENSG00000136634,interleukin 10,protein-coding gene,CSIF|TGIF|IL10A|IL-10,,2023-01-20
+IL15,HGNC:5977,ENSG00000164136,interleukin 15,protein-coding gene,IL-15|MGC9721,,2023-01-20
+IL16,HGNC:5980,ENSG00000172349,interleukin 16,protein-coding gene,LCF|IL-16|prIL-16|HsT19289|FLJ42735|FLJ16806,,2023-01-20
+IL17A,HGNC:5981,ENSG00000112115,interleukin 17A,protein-coding gene,IL-17A|IL-17,CTLA8|IL17,2023-01-20
+IL17F,HGNC:16404,ENSG00000112116,interleukin 17F,protein-coding gene,IL-17F|ML-1|ML1,,2023-03-15
+IL18,HGNC:5986,ENSG00000150782,interleukin 18,protein-coding gene,IGIF|IL1F4|IL-1g|IL-18,,2023-01-20
+IL18R1,HGNC:5988,ENSG00000115604,interleukin 18 receptor 1,protein-coding gene,IL-18R|IL1RRP|IL-1Rrp|CD218a,,2026-04-22
+IL1B,HGNC:5992,ENSG00000125538,interleukin 1 beta,protein-coding gene,IL1F2|IL-1B|IL1-BETA,,2023-01-20
+IL22,HGNC:14900,ENSG00000127318,interleukin 22,protein-coding gene,ILTIF|IL-21|zcyto18|IL-TIF|IL-D110|TIFa|TIFIL-23|IL-22|MGC79382|MGC79384,,2023-01-20
+IL23A,HGNC:15488,ENSG00000110944,interleukin 23 subunit alpha,protein-coding gene,SGRF|IL23P19|IL-23|IL-23A|P19,,2023-01-20
+IL24,HGNC:11346,ENSG00000162892,interleukin 24,protein-coding gene,mda-7|IL10B|Mob-5|C49A|FISP|IL-24,ST16,2023-03-15
+IL2RA,HGNC:6008,ENSG00000134460,interleukin 2 receptor subunit alpha,protein-coding gene,CD25,IL2R|IDDM10,2023-01-20
+IL33,HGNC:16028,ENSG00000137033,interleukin 33,protein-coding gene,DVS27|DKFZp586H0523|NF-HEV|IL1F11,C9orf26,2023-01-20
+IL33R,HGNC:5998,ENSG00000115602,interleukin 33 receptor,protein-coding gene,IL-33R|ST2|FIT-1|ST2L|ST2V|DER4|T1,IL1RL1,2026-08-12
+IL36G,HGNC:15741,ENSG00000136688,interleukin 36 gamma,protein-coding gene,IL-1H1|IL-1RP2|IL-1F9|IL1H1|IL1E,IL1F9,2023-01-20
+IL37,HGNC:15563,ENSG00000125571,interleukin 37,protein-coding gene,FIL1|FIL1Z|FIL1(ZETA)|IL-1H4|IL-1RP1|IL-1F7,IL1F7,2023-01-20
+IL3RA,HGNC:6012,ENSG00000185291,interleukin 3 receptor subunit alpha,protein-coding gene,CD123,,2025-10-22
+IL6,HGNC:6018,ENSG00000136244,interleukin 6,protein-coding gene,IL-6|BSF2|HGF|HSF,IFNB2,2023-01-20
+IL7R,HGNC:6024,ENSG00000168685,interleukin 7 receptor,protein-coding gene,CD127|IL7RA|lnc-IL7R|IL-7Ralpha|IL7Ralpha|sIL-7R|CDw127,,2023-02-13
+IRF1,HGNC:6116,ENSG00000125347,interferon regulatory factor 1,protein-coding gene,MAR,,2023-01-20
+IRF7,HGNC:6122,ENSG00000185507,interferon regulatory factor 7,protein-coding gene,,,2023-03-15
+IRF8,HGNC:5358,ENSG00000140968,interferon regulatory factor 8,protein-coding gene,IRF-8|ICSBP,ICSBP1,2023-01-20
+ITGA1,HGNC:6134,ENSG00000213949,integrin subunit alpha 1,protein-coding gene,VLA1|CD49a,,2023-01-20
+ITGA6,HGNC:6142,ENSG00000091409,integrin subunit alpha 6,protein-coding gene,CD49f|VLA-6|ITGA6A|ITGA6B,,2024-01-15
+ITGA7,HGNC:6143,ENSG00000135424,integrin subunit alpha 7,protein-coding gene,,,2023-01-20
+ITGA8,HGNC:6144,ENSG00000077943,integrin subunit alpha 8,protein-coding gene,,,2023-01-20
+ITGAE,HGNC:6147,ENSG00000083457,integrin subunit alpha E,protein-coding gene,CD103|HUMINAE,,2023-01-20
+ITGAM,HGNC:6149,ENSG00000169896,integrin subunit alpha M,protein-coding gene,HNA-4|MAC-1|CD11b,CR3A|CD11B,2026-02-13
+ITGAX,HGNC:6152,ENSG00000140678,integrin subunit alpha X,protein-coding gene,CD11c,CD11C,2023-01-20
+ITGB1,HGNC:6153,ENSG00000150093,integrin subunit beta 1,protein-coding gene,CD29|GPIIA,FNRB|MSK12|MDF2,2023-03-15
+JAG1,HGNC:6188,ENSG00000101384,jagged canonical Notch ligand 1,protein-coding gene,AHD|AWS|HJ1|CD339,AGS|JAGL1,2023-01-20
+JCHAIN,HGNC:5713,ENSG00000132465,joining chain of multimeric IgA and IgM,protein-coding gene,IGCJ|JCH,IGJ,2023-01-20
+KIR2DL4,HGNC:6332,ENSG00000189013,"killer cell immunoglobulin like receptor, two Ig domains and long cytoplasmic tail 4",protein-coding gene,103AS|15.212|CD158D,,2023-01-20
+KIT,HGNC:6342,ENSG00000157404,"KIT proto-oncogene, receptor tyrosine kinase",protein-coding gene,CD117|SCFR|C-Kit,PBT,2023-01-20
+KLF2,HGNC:6347,ENSG00000127528,KLF transcription factor 2,protein-coding gene,LKLF,,2023-04-20
+KLF4,HGNC:6348,ENSG00000136826,KLF transcription factor 4,protein-coding gene,EZF|GKLF,,2023-01-20
+KLF5,HGNC:6349,ENSG00000102554,KLF transcription factor 5,protein-coding gene,IKLF|CKLF,BTEB2,2023-01-20
+KLK11,HGNC:6359,ENSG00000167757,kallikrein related peptidase 11,protein-coding gene,TLSP,PRSS20,2023-01-20
+KLK7,HGNC:6368,ENSG00000169035,kallikrein related peptidase 7,protein-coding gene,SCCE,PRSS6,2023-01-20
+KLRB1,HGNC:6373,ENSG00000111796,killer cell lectin like receptor B1,protein-coding gene,CD161|NKR-P1|NKR-P1A|hNKR-P1A|CLEC5B,NKR,2023-01-20
+KLRC1,HGNC:6374,ENSG00000134545,killer cell lectin like receptor C1,protein-coding gene,NKG2-A|NKG2-B|CD159a,NKG2,2023-01-20
+KLRC3,HGNC:6376,ENSG00000205810,killer cell lectin like receptor C3,protein-coding gene,NKG2-E,,2023-07-05
+KLRD1,HGNC:6378,ENSG00000134539,killer cell lectin like receptor D1,protein-coding gene,,CD94,2023-01-20
+KLRF1,HGNC:13342,ENSG00000150045,killer cell lectin like receptor F1,protein-coding gene,CLEC5C|NKp80,,2023-01-20
+KLRG1,HGNC:6380,ENSG00000139187,killer cell lectin like receptor G1,protein-coding gene,MAFA|2F1|MAFA-L|CLEC15A,,2023-01-20
+KRT1,HGNC:6412,ENSG00000167768,keratin 1,protein-coding gene,KRT1A,EHK1,2023-01-20
+KRT10,HGNC:6413,ENSG00000186395,keratin 10,protein-coding gene,K10|CK10,KPP,2023-01-20
+KRT14,HGNC:6416,ENSG00000186847,keratin 14,protein-coding gene,,EBS3|EBS4,2023-01-20
+KRT15,HGNC:6421,ENSG00000171346,keratin 15,protein-coding gene,K15|CK15|K1CO,,2023-01-20
+KRT16,HGNC:6423,ENSG00000186832,keratin 16,protein-coding gene,NEPPK,,2023-01-20
+KRT17,HGNC:6427,ENSG00000128422,keratin 17,protein-coding gene,,PCHC1,2023-01-20
+KRT19,HGNC:6436,ENSG00000171345,keratin 19,protein-coding gene,K19|CK19|K1CS|MGC15366,,2023-01-20
+KRT2,HGNC:6439,ENSG00000172867,keratin 2,protein-coding gene,KRTE,KRT2A,2023-01-20
+KRT28,HGNC:30842,ENSG00000173908,keratin 28,protein-coding gene,,KRT25D,2023-01-20
+KRT35,HGNC:6453,ENSG00000197079,keratin 35,protein-coding gene,Ha-5,KRTHA5,2023-01-20
+KRT5,HGNC:6442,ENSG00000186081,keratin 5,protein-coding gene,KRT5A|CK-5,EBS2,2023-01-20
+KRT6A,HGNC:6443,ENSG00000205420,keratin 6A,protein-coding gene,CK6C|K6C|CK6D|K6D,KRT6C|KRT6D,2023-01-20
+KRT6B,HGNC:6444,ENSG00000185479,keratin 6B,protein-coding gene,,KRTL1,2023-01-20
+KRT6C,HGNC:20406,ENSG00000170465,keratin 6C,protein-coding gene,,KRT6E,2023-01-20
+KRT7,HGNC:6445,ENSG00000135480,keratin 7,protein-coding gene,K7|CK7|CK-7|K2C7|SCL,,2023-01-20
+KRT71,HGNC:28927,ENSG00000139648,keratin 71,protein-coding gene,KRT6IRS|KRT6IRS1|K6IRS1,,2023-01-20
+KRT75,HGNC:24431,ENSG00000170454,keratin 75,protein-coding gene,K6HF,,2023-01-20
+KRT77,HGNC:20411,ENSG00000189182,keratin 77,protein-coding gene,,KRT1B,2023-01-20
+KRT79,HGNC:28930,ENSG00000185640,keratin 79,protein-coding gene,K6L|KRT6L,,2023-01-20
+KRT85,HGNC:6462,ENSG00000135443,keratin 85,protein-coding gene,Hb-5,KRTHB5,2023-01-20
+KRT9,HGNC:6447,ENSG00000171403,keratin 9,protein-coding gene,EPPK|K9|CK-9,,2023-01-20
+KRTDAP,HGNC:16313,ENSG00000188508,keratinocyte differentiation associated protein,protein-coding gene,KDAP|UNQ467,,2023-01-20
+LAG3,HGNC:6476,ENSG00000089692,lymphocyte activating 3,protein-coding gene,CD223,,2023-01-20
+LAMA5,HGNC:6485,ENSG00000130702,laminin subunit alpha 5,protein-coding gene,,,2023-01-20
+LAMP3,HGNC:14582,ENSG00000078081,lysosome associated membrane protein 3,protein-coding gene,LAMP|TSC403|DC-LAMP|DCLAMP|CD208,,2026-03-04
+LCE1A,HGNC:29459,ENSG00000186844,late cornified envelope 1A,protein-coding gene,LEP1,,2023-01-20
+LCE1B,HGNC:16611,ENSG00000196734,late cornified envelope 1B,protein-coding gene,LEP2,SPRL2A,2023-01-20
+LCE1F,HGNC:29467,ENSG00000240386,late cornified envelope 1F,protein-coding gene,LEP6,,2023-01-20
+LCK,HGNC:6524,ENSG00000182866,"LCK proto-oncogene, Src family tyrosine kinase",protein-coding gene,,,2023-01-20
+LDB2,HGNC:6533,ENSG00000169744,LIM domain binding 2,protein-coding gene,CLIM1|LDB1,,2023-01-20
+LEF1,HGNC:6551,ENSG00000138795,lymphoid enhancer binding factor 1,protein-coding gene,TCF1ALPHA|TCF10|TCF7L3,,2023-01-20
+LEPR,HGNC:6554,ENSG00000116678,leptin receptor,protein-coding gene,OBR|CD295|LEP-R|OB-R,,2025-06-27
+LGALS3,HGNC:6563,ENSG00000131981,galectin 3,protein-coding gene,MAC-2|GALIG,LGALS2,2023-01-20
+LGR5,HGNC:4504,ENSG00000139292,leucine rich repeat containing G protein-coupled receptor 5,protein-coding gene,HG38|FEX,GPR67|GPR49,2023-01-20
+LHX2,HGNC:6594,ENSG00000106689,LIM homeobox 2,protein-coding gene,LH-2|hLhx2,,2023-08-01
+LIPA,HGNC:6617,ENSG00000107798,"lipase A, lysosomal acid type",protein-coding gene,LAL|CESD,,2023-01-20
+LMNA,HGNC:6636,ENSG00000160789,lamin A/C,protein-coding gene,HGPS|MADA,LMN1|CMD1A|LGMD1B|PRO1|LMNL1,2023-04-21
+LORICRIN,HGNC:6663,ENSG00000203782,loricrin cornified envelope precursor protein,protein-coding gene,,LOR,2023-01-20
+LPL,HGNC:6677,ENSG00000175445,lipoprotein lipase,protein-coding gene,,LIPD,2023-01-20
+LRG1,HGNC:29480,ENSG00000171236,leucine rich alpha-2-glycoprotein 1,protein-coding gene,LRG,,2023-01-20
+LSP1,HGNC:6707,ENSG00000130592,lymphocyte specific protein 1,protein-coding gene,WP34,,2023-01-20
+LTBP1,HGNC:6714,ENSG00000049323,latent transforming growth factor beta binding protein 1,protein-coding gene,,,2023-08-01
+LTC4S,HGNC:6719,ENSG00000213316,leukotriene C4 synthase,protein-coding gene,MGC33147,,2023-01-20
+LUM,HGNC:6724,ENSG00000139329,lumican,protein-coding gene,SLRR2D,LDC,2023-01-20
+LY6D,HGNC:13348,ENSG00000167656,lymphocyte antigen 6 family member D,protein-coding gene,E48,,2023-01-20
+LYVE1,HGNC:14687,ENSG00000133800,lymphatic vessel endothelial hyaluronan receptor 1,protein-coding gene,LYVE-1,XLKD1,2023-01-20
+LYZ,HGNC:6740,ENSG00000090382,lysozyme,protein-coding gene,,,2023-01-20
+MAF,HGNC:6776,ENSG00000178573,MAF bZIP transcription factor,protein-coding gene,c-MAF,,2023-01-20
+MAOB,HGNC:6834,ENSG00000069535,monoamine oxidase B,protein-coding gene,,,2023-01-20
+MAP1LC3B,HGNC:13352,ENSG00000140941,microtubule associated protein 1 light chain 3 beta,protein-coding gene,ATG8F,,2023-01-20
+MARCO,HGNC:6895,ENSG00000019169,macrophage receptor with collagenous structure,protein-coding gene,SCARA2|SR-A6,,2023-01-20
+MBP,HGNC:6925,ENSG00000197971,myelin basic protein,protein-coding gene,,,2023-03-15
+MC1R,HGNC:6929,ENSG00000258839,melanocortin 1 receptor,protein-coding gene,MSH-R,,2023-01-20
+MEF2C,HGNC:6996,ENSG00000081189,myocyte enhancer factor 2C,protein-coding gene,,,2023-01-20
+MFAP5,HGNC:29673,ENSG00000197614,microfibril associated protein 5,protein-coding gene,MAGP2|MP25,,2023-01-20
+MGP,HGNC:7060,ENSG00000111341,matrix Gla protein,protein-coding gene,,,2023-01-20
+MGST1,HGNC:7061,ENSG00000008394,microsomal glutathione S-transferase 1,protein-coding gene,MGST-I|PMAN,GST12,2023-01-20
+MIF,HGNC:7097,ENSG00000240972,macrophage migration inhibitory factor,protein-coding gene,GIF,GLIF,2023-01-20
+MITF,HGNC:7105,ENSG00000187098,melanocyte inducing transcription factor,protein-coding gene,MI|bHLHe32,WS2A|WS2,2023-03-15
+MKI67,HGNC:7107,ENSG00000148773,marker of proliferation Ki-67,protein-coding gene,MIB-1|PPP1R105|Ki-67,,2023-01-20
+MKX,HGNC:23729,ENSG00000150051,mohawk homeobox,protein-coding gene,MGC39616,C10orf48|IRXL1,2023-01-20
+MLANA,HGNC:7124,ENSG00000120215,melan-A,protein-coding gene,MART1|MART-1,,2023-01-20
+MMP1,HGNC:7155,ENSG00000196611,matrix metallopeptidase 1,protein-coding gene,,CLG,2023-01-20
+MMP12,HGNC:7158,ENSG00000262406,matrix metallopeptidase 12,protein-coding gene,HME,,2023-01-20
+MMP2,HGNC:7166,ENSG00000087245,matrix metallopeptidase 2,protein-coding gene,MMP-2|TBE-1,CLG4|CLG4A,2025-11-26
+MMP3,HGNC:7173,ENSG00000149968,matrix metallopeptidase 3,protein-coding gene,,STMY1|STMY,2023-01-20
+MMRN1,HGNC:7178,ENSG00000138722,multimerin 1,protein-coding gene,ECM|EMILIN4|GPIa*,MMRN,2023-08-07
+MPZ,HGNC:7225,ENSG00000158887,myelin protein zero,protein-coding gene,HMSNIB|CMT2I|CMT2J|P0,CMT1|CMT1B,2023-01-20
+MRC1,HGNC:7228,ENSG00000260314,mannose receptor C-type 1,protein-coding gene,CLEC13D|CD206|bA541I19.1|CLEC13DL,MRC1L1,2023-01-20
+MS4A1,HGNC:7315,ENSG00000156738,membrane spanning 4-domains A1,protein-coding gene,B1|Bp35|FMC7,CD20,2023-01-20
+MS4A2,HGNC:7316,ENSG00000149534,membrane spanning 4-domains A2,protein-coding gene,,FCER1B|IGER|APY,2023-03-15
+MS4A7,HGNC:13378,ENSG00000166927,membrane spanning 4-domains A7,protein-coding gene,CD20L4|CFFM4|MS4A8,,2023-01-20
+MUCL1,HGNC:30588,ENSG00000172551,mucin like 1,protein-coding gene,SBEM,,2023-01-20
+MX1,HGNC:7532,ENSG00000157601,MX dynamin like GTPase 1,protein-coding gene,IFI-78K|MxA|lncMX1-215,,2023-01-20
+MYH11,HGNC:7569,ENSG00000133392,myosin heavy chain 11,protein-coding gene,SMMHC|SMHC|SMMS-1,,2023-01-20
+MYL4,HGNC:7585,ENSG00000198336,myosin light chain 4,protein-coding gene,ALC1|AMLC|GT1|PRO1957,,2023-01-20
+MYL9,HGNC:15754,ENSG00000101335,myosin light chain 9,protein-coding gene,MYRL2|MLC2|LC20|MRLC1,,2023-01-20
+MYOC,HGNC:7610,ENSG00000034971,myocilin,protein-coding gene,TIGR|JOAG1,GLC1A,2023-01-20
+MYRIP,HGNC:19156,ENSG00000170011,myosin VIIA and Rab interacting protein,protein-coding gene,DKFZp586F1018|exophilin-8|SLAC2-C|SLAC2C,,2023-01-20
+MZB1,HGNC:30125,ENSG00000170476,marginal zone B and B1 cell specific protein,protein-coding gene,PACAP|MGC29506|HSPC190|pERp1|MEDA-7,,2023-01-20
+NCAM1,HGNC:7656,ENSG00000149294,neural cell adhesion molecule 1,protein-coding gene,NCAM|CD56,,2023-01-20
+NES,HGNC:7756,ENSG00000132688,nestin,protein-coding gene,FLJ21841,,2023-01-20
+NFKBIA,HGNC:7797,ENSG00000100906,NFKB inhibitor alpha,protein-coding gene,IKBA|MAD-3|IkappaBalpha,NFKBI,2023-01-20
+NGFR,HGNC:7809,ENSG00000064300,nerve growth factor receptor,protein-coding gene,TNFRSF16|CD271|p75NTR,,2023-01-20
+NIBAN3,HGNC:24130,ENSG00000167483,niban apoptosis regulator 3,protein-coding gene,FLJ39802|BCNP1,FAM129C,2023-01-20
+NKD2,HGNC:17046,ENSG00000145506,NKD inhibitor of Wnt signaling pathway 2,protein-coding gene,Naked2,,2025-06-27
+NKG7,HGNC:7830,ENSG00000105374,natural killer cell granule protein 7,protein-coding gene,GIG1|GMP-17,,2025-12-01
+NMB,HGNC:7842,ENSG00000197696,neuromedin B,protein-coding gene,MGC2277|MGC3936|MGC17211,,2023-01-20
+NPC2,HGNC:14537,ENSG00000119655,NPC intracellular cholesterol transporter 2,protein-coding gene,HE1|NP-C2|EDDM1,,2023-01-20
+NPNT,HGNC:27405,ENSG00000168743,nephronectin,protein-coding gene,EGFL6L|POEM,,2023-01-20
+NR2F2,HGNC:7976,ENSG00000185551,nuclear receptor subfamily 2 group F member 2,protein-coding gene,COUP-TFII|COUPTFB|SVP40|NF-E3|COUPTF2,ARP1|TFCOUP2,2023-01-20
+NR3C1,HGNC:7978,ENSG00000113580,nuclear receptor subfamily 3 group C member 1,protein-coding gene,GR,GRL,2023-01-20
+NR4A1,HGNC:7980,ENSG00000123358,nuclear receptor subfamily 4 group A member 1,protein-coding gene,TR3|N10|NAK-1|NGFIB|NUR77,HMR|GFRP1,2023-03-15
+NR4A2,HGNC:7981,ENSG00000153234,nuclear receptor subfamily 4 group A member 2,protein-coding gene,TINUR|NOT|RNR1|HZF-3,NURR1,2024-01-15
+NR4A3,HGNC:7982,ENSG00000119508,nuclear receptor subfamily 4 group A member 3,protein-coding gene,CSMF|CHN|NOR1|MINOR,,2023-07-27
+NRP2,HGNC:8005,ENSG00000118257,neuropilin 2,protein-coding gene,VEGF165R2,,2023-01-20
+NRXN1,HGNC:8008,ENSG00000179915,neurexin 1,protein-coding gene,KIAA0578|Hs.22998,,2023-01-20
+NTN1,HGNC:8029,ENSG00000065320,netrin 1,protein-coding gene,NTN1L|NET1,,2023-05-02
+OCA2,HGNC:8101,ENSG00000104044,OCA2 melanosomal transmembrane protein,protein-coding gene,BEY|BEY1|BEY2|EYCL|SLC13B1,D15S12|P|EYCL3|EYCL2,2025-02-05
+OCLN,HGNC:8104,ENSG00000197822,occludin,protein-coding gene,PPP1R115,,2023-01-20
+OGN,HGNC:8126,ENSG00000106809,osteoglycin,protein-coding gene,mimecan|OIF|SLRR3A,,2023-01-20
+PAX5,HGNC:8619,ENSG00000196092,paired box 5,protein-coding gene,BSAP|PAX-5,,2023-01-20
+PCLAF,HGNC:28961,ENSG00000166803,PCNA clamp associated factor,protein-coding gene,NS5ATP9|OEATC-1|p15(PAF)|PAF15,KIAA0101,2023-01-20
+PCNA,HGNC:8729,ENSG00000132646,proliferating cell nuclear antigen,protein-coding gene,,,2023-01-20
+PCOLCE2,HGNC:8739,ENSG00000163710,procollagen C-endopeptidase enhancer 2,protein-coding gene,PCPE2,,2023-01-20
+PDCD1,HGNC:8760,ENSG00000188389,programmed cell death 1,protein-coding gene,CD279|PD1|hSLE1|PD-1,SLEB2,2023-01-20
+PDGFRA,HGNC:8803,ENSG00000134853,platelet derived growth factor receptor alpha,protein-coding gene,CD140a|PDGFR2|GAS9,,2023-01-20
+PDGFRB,HGNC:8804,ENSG00000113721,platelet derived growth factor receptor beta,protein-coding gene,JTK12|CD140b|PDGFR1,PDGFR,2023-01-20
+PDPN,HGNC:29602,ENSG00000162493,podoplanin,protein-coding gene,T1A-2|Gp38|aggrus|GP40|PA2.26|D2-40,,2023-01-20
+PECAM1,HGNC:8823,ENSG00000261371,platelet and endothelial cell adhesion molecule 1,protein-coding gene,CD31,,2023-01-20
+PHLDA1,HGNC:8933,ENSG00000139289,pleckstrin homology like domain family A member 1,protein-coding gene,TDAG51|DT1P1B11|PHRIP,,2023-06-30
+PI16,HGNC:21245,ENSG00000164530,peptidase inhibitor 16,protein-coding gene,MGC45378|dJ90K10.5|MSMBBP|CD364,,2023-01-20
+PIP,HGNC:8993,ENSG00000159763,prolactin induced protein,protein-coding gene,GCDFP-15|GCDFP15|GPIP4|SABP|BRST-2,,2023-01-20
+PLA2G2A,HGNC:9031,ENSG00000188257,phospholipase A2 group IIA,protein-coding gene,,PLA2B|PLA2L,2023-01-20
+PLAUR,HGNC:9053,ENSG00000011422,"plasminogen activator, urokinase receptor",protein-coding gene,URKR|UPAR|CD87,,2023-01-20
+PLIN5,HGNC:33196,ENSG00000214456,perilipin 5,protein-coding gene,LSDP5|LSDA5|OXPAT|MLDP,,2023-01-20
+PLP1,HGNC:9086,ENSG00000123560,proteolipid protein 1,protein-coding gene,GPM6C,SPG2|PLP,2023-01-20
+PLPP3,HGNC:9229,ENSG00000162407,phospholipid phosphatase 3,protein-coding gene,PAP-2b|LPP3,PPAP2B,2026-08-12
+PLVAP,HGNC:13635,ENSG00000130300,plasmalemma vesicle associated protein,protein-coding gene,gp68|PV-1|PV1|FELS,,2023-01-20
+PMEL,HGNC:10880,ENSG00000185664,premelanosome protein,protein-coding gene,D12S53E|SI|Pmel17|gp100|HMB-45|ME20|HMB45,SIL|SILV,2023-08-22
+POSTN,HGNC:16953,ENSG00000133110,periostin,protein-coding gene,OSF-2|PN|periostin,,2023-01-20
+PPARG,HGNC:9236,ENSG00000132170,peroxisome proliferator activated receptor gamma,protein-coding gene,PPARG1|PPARG2|NR1C3|PPARgamma,,2023-01-20
+PRDM1,HGNC:9346,ENSG00000057657,PR/SET domain 1,protein-coding gene,PRDI-BF1|Blimp-1,BLIMP1,2023-11-03
+PRF1,HGNC:9360,ENSG00000180644,perforin 1,protein-coding gene,PFP|P1|HPLH2,,2023-01-20
+PRG4,HGNC:9364,ENSG00000116690,proteoglycan 4,protein-coding gene,JCAP|SZP|MSF|HAPO|bG174L6.2|FLJ32635,CACP,2023-01-20
+PROX1,HGNC:9459,ENSG00000117707,prospero homeobox 1,protein-coding gene,,,2023-01-20
+PRSS23,HGNC:14370,ENSG00000150687,serine protease 23,protein-coding gene,SPUVE|SIG13,,2023-01-20
+PRX,HGNC:13797,ENSG00000105227,periaxin,protein-coding gene,KIAA1620,,2023-01-20
+PSORS1C2,HGNC:17199,ENSG00000204538,psoriasis susceptibility 1 candidate 2,protein-coding gene,SPR1,C6orf17,2023-01-20
+PTCH1,HGNC:9585,ENSG00000185920,patched 1,protein-coding gene,BCNS|SLC65B1,NBCCS|PTCH,2025-02-05
+PTGDR2,HGNC:4502,ENSG00000183134,prostaglandin D2 receptor 2,protein-coding gene,CRTH2|CD294|DP2,GPR44,2023-01-20
+PTGDS,HGNC:9592,ENSG00000107317,prostaglandin D2 synthase,protein-coding gene,PGDS|L-PGDS,,2023-01-20
+PTHLH,HGNC:9607,ENSG00000087494,parathyroid hormone like hormone,protein-coding gene,PTHRP|HHM|PLP|PTHR,,2023-01-20
+PTTG1,HGNC:9690,ENSG00000164611,"PTTG1 regulator of sister chromatid separation, securin",protein-coding gene,PTTG|HPTTG|EAP1|securin|ECRAR,TUTR1,2023-01-20
+PYCARD,HGNC:16608,ENSG00000103490,PYD and CARD domain containing,protein-coding gene,TMS-1|CARD5|ASC,,2023-01-20
+RAB27B,HGNC:9767,ENSG00000041353,"RAB27B, member RAS oncogene family",protein-coding gene,,,2023-01-20
+RAB7B,HGNC:30513,ENSG00000276600,"RAB7B, member RAS oncogene family",protein-coding gene,MGC9726|MGC16212,,2023-01-20
+RAMP1,HGNC:9843,ENSG00000132329,receptor activity modifying protein 1,protein-coding gene,,,2023-01-20
+RARA,HGNC:9864,ENSG00000131759,retinoic acid receptor alpha,protein-coding gene,RAR|NR1B1|RARalpha|RAR-alpha,,2023-01-20
+RARRES1,HGNC:9867,ENSG00000118849,retinoic acid receptor responder 1,protein-coding gene,TIG1|LXNL,,2024-01-15
+RERGL,HGNC:26213,ENSG00000111404,RERG like,protein-coding gene,FLJ22655,,2023-01-20
+RGCC,HGNC:20369,ENSG00000102760,regulator of cell cycle,protein-coding gene,bA157L14.2|RGC-32|RGC32,C13orf15,2023-01-20
+RGS13,HGNC:9995,ENSG00000127074,regulator of G protein signaling 13,protein-coding gene,,,2023-01-20
+RGS5,HGNC:10001,ENSG00000143248,regulator of G protein signaling 5,protein-coding gene,,,2023-11-06
+RORA,HGNC:10258,ENSG00000069667,RAR related orphan receptor A,protein-coding gene,RZRA|ROR1|ROR2|ROR3|NR1F1|ROR-alpha|RORalpha|RORa1|RORα,,2023-07-03
+RRM2,HGNC:10452,ENSG00000171848,ribonucleotide reductase regulatory subunit M2,protein-coding gene,FLJ25102,C2orf48,2023-10-16
+RSPO1,HGNC:21679,ENSG00000169218,R-spondin 1,protein-coding gene,FLJ40906|RSPONDIN,,2023-03-15
+RSPO3,HGNC:20866,ENSG00000146374,R-spondin 3,protein-coding gene,FLJ14440,THSD2,2023-01-20
+RUNX3,HGNC:10473,ENSG00000020633,RUNX family transcription factor 3,protein-coding gene,AML2|PEBP2A3,CBFA3,2023-01-20
+S100A4,HGNC:10494,ENSG00000196154,S100 calcium binding protein A4,protein-coding gene,P9KA|18A2|PEL98|42A|FSP1,MTS1|CAPL,2023-01-20
+S100A6,HGNC:10496,ENSG00000197956,S100 calcium binding protein A6,protein-coding gene,2A9|PRA|CABP,CACY,2023-01-20
+S100A7,HGNC:10497,ENSG00000143556,S100 calcium binding protein A7,protein-coding gene,S100A7c,PSOR1,2023-01-20
+S100A8,HGNC:10498,ENSG00000143546,S100 calcium binding protein A8,protein-coding gene,P8|MRP8|MRP-8|60B8AG|CGLA|S100-A8,CAGA|CFAG,2023-01-20
+S100A9,HGNC:10499,ENSG00000163220,S100 calcium binding protein A9,protein-coding gene,P14|MIF|NIF|LIAG|MRP14|MAC387|60B8AG|CGLB|MRP-14|S100-A9,CAGB|CFAG,2023-01-20
+S100B,HGNC:10500,ENSG00000160307,S100 calcium binding protein B,protein-coding gene,S100beta,,2023-01-20
+SAA1,HGNC:10513,ENSG00000173432,serum amyloid A1,protein-coding gene,PIG4|TP53I4,SAA,2023-01-20
+SAMSN1,HGNC:10528,ENSG00000155307,"SAM domain, SH3 domain and nuclear localization signals 1",protein-coding gene,NASH1|SASH2|SH3D6B|HACS1|SLy2,,2023-01-20
+SBSN,HGNC:24950,ENSG00000189001,suprabasin,protein-coding gene,UNQ698|HLAR698,,2023-01-20
+SCARB1,HGNC:1664,ENSG00000073060,scavenger receptor class B member 1,protein-coding gene,SRB1|CLA-1|CLA1|SR-BI,CD36L1,2023-01-20
+SCD,HGNC:10571,ENSG00000099194,stearoyl-CoA desaturase,protein-coding gene,FADS5|SCD1,SCDOS,2023-01-20
+SCGB1B2P,HGNC:20741,ENSG00000268751,"secretoglobin family 1B member 2, pseudogene",pseudogene,SCGB4A1P,,2016-07-21
+SCGB2A2,HGNC:7050,ENSG00000110484,secretoglobin family 2A member 2,protein-coding gene,UGB2|MGC71974,MGB1|PSBP1,2023-01-20
+SCN7A,HGNC:10594,ENSG00000136546,sodium voltage-gated channel alpha subunit 7,protein-coding gene,Nav2.1|Nav2.2|NaG,SCN6A,2023-01-20
+SCNN1B,HGNC:10600,ENSG00000168447,sodium channel epithelial 1 subunit beta,protein-coding gene,ENaCbeta,,2024-01-15
+SELE,HGNC:10718,ENSG00000007908,selectin E,protein-coding gene,ESEL|CD62E,ELAM1|ELAM,2023-01-20
+SELENOP,HGNC:10751,ENSG00000250722,selenoprotein P,protein-coding gene,SeP|SELP|SEPP,SEPP1,2023-01-20
+SELL,HGNC:10720,ENSG00000188404,selectin L,protein-coding gene,LSEL|LAM1|LAM-1|hLHRc|Leu-8|Lyam-1|PLNHR|CD62L,LYAM1|LNHR,2023-01-20
+SELP,HGNC:10721,ENSG00000174175,selectin P,protein-coding gene,CD62|PSEL|PADGEM|GMP140|CD62P|GMP-140,GRMP,2025-10-23
+SEMA3G,HGNC:30400,ENSG00000010319,semaphorin 3G,protein-coding gene,FLJ00014|sem2,,2023-01-20
+SERPINA1,HGNC:8941,ENSG00000197249,serpin family A member 1,protein-coding gene,AAT|A1A|PI1|alpha-1-antitrypsin|A1AT|alpha1AT,PI,2023-01-20
+SFRP1,HGNC:10776,ENSG00000104332,secreted frizzled related protein 1,protein-coding gene,SARP2|FRP|FRP-1,,2023-01-20
+SFRP2,HGNC:10777,ENSG00000145423,secreted frizzled related protein 2,protein-coding gene,SARP1|SDF-5|FRP-2,,2023-01-20
+SFRP4,HGNC:10778,ENSG00000106483,secreted frizzled related protein 4,protein-coding gene,frpHE|FRP-4|FRPHE|FRZB-2,,2023-01-20
+SGCA,HGNC:10805,ENSG00000108823,sarcoglycan alpha,protein-coding gene,SCARMD1|LGMD2D|adhalin|DMDA2|A2,ADL,2023-01-20
+SLC12A2,HGNC:10911,ENSG00000064651,solute carrier family 12 member 2,protein-coding gene,NKCC1|BSC2|BSC-2|PPP1R141|CCC1,,2023-01-20
+SLPI,HGNC:11092,ENSG00000124107,secretory leukocyte peptidase inhibitor,protein-coding gene,HUSI-I|ALK1|ALP|BLPI|HUSI|WAP4|WFDC4,,2023-01-20
+SLURP1,HGNC:18746,ENSG00000126233,secreted LY6/PLAUR domain containing 1,protein-coding gene,ARS|ANUP|MDM|ArsB|LY6LS|LY6-MT,,2023-01-20
+SMTN,HGNC:11126,ENSG00000183963,smoothelin,protein-coding gene,,,2023-01-20
+SNORC,HGNC:33763,ENSG00000182600,secondary ossification center associated regulator of chondrocyte maturation,protein-coding gene,UNQ830|ASCL830,C2orf82,2023-01-20
+SOCS1,HGNC:19383,ENSG00000185338,suppressor of cytokine signaling 1,protein-coding gene,SOCS-1|SSI-1|JAB|TIP3|Cish1,,2024-01-15
+SOD2,HGNC:11180,ENSG00000291237,superoxide dismutase 2,protein-coding gene,GC1|IPOB|MnSOD|GClnc1|lncRNA-GC1,,2024-11-21
+SOX10,HGNC:11190,ENSG00000100146,SRY-box transcription factor 10,protein-coding gene,DOM|WS4|WS2E|SOX-10,,2023-01-20
+SOX17,HGNC:18122,ENSG00000164736,SRY-box transcription factor 17,protein-coding gene,,,2023-01-20
+SOX9,HGNC:11204,ENSG00000125398,SRY-box transcription factor 9,protein-coding gene,SRA1,CMD1|CMPD1,2025-11-14
+SPARC,HGNC:11219,ENSG00000113140,secreted protein acidic and cysteine rich,protein-coding gene,ONT|BM-40,ON,2023-01-20
+SPARCL1,HGNC:11220,ENSG00000152583,SPARC like 1,protein-coding gene,MAST9,,2023-01-20
+SPINK5,HGNC:15464,ENSG00000133710,serine peptidase inhibitor Kazal type 5,protein-coding gene,VAKTI|LEKTI|LETKI|NETS|NS|FLJ21544|FLJ97536|FLJ97596|FLJ99794|DKFZp686K19184,,2023-01-20
+SPP1,HGNC:11255,ENSG00000118785,secreted phosphoprotein 1,protein-coding gene,BSPI|ETA-1|lnc-PKD2-2-3,BNSP|OPN,2023-01-20
+SPRR2A,HGNC:11261,ENSG00000241794,small proline rich protein 2A,protein-coding gene,,,2023-01-20
+SPRR2B,HGNC:11262,ENSG00000196805,small proline rich protein 2B,protein-coding gene,,,2023-01-20
+SPRR2E,HGNC:11265,ENSG00000203785,small proline rich protein 2E,protein-coding gene,,,2023-01-20
+SRD5A1,HGNC:11284,ENSG00000145545,steroid 5 alpha-reductase 1,protein-coding gene,,,2023-01-20
+STAT1,HGNC:11362,ENSG00000115415,signal transducer and activator of transcription 1,protein-coding gene,STAT91|ISGF-3,,2023-01-20
+STEAP4,HGNC:21923,ENSG00000127954,STEAP4 metalloreductase,protein-coding gene,FLJ23153|TIARP|STAMP2|SchLAH,TNFAIP9,2023-01-20
+TAGLN,HGNC:11553,ENSG00000149591,transgelin,protein-coding gene,SM22|WS3-10|TAGLN1|SMCC|DKFZp686P11128|TGLN,,2023-05-22
+TCF7,HGNC:11639,ENSG00000081059,transcription factor 7,protein-coding gene,TCF-1,,2023-01-20
+TCL1A,HGNC:11648,ENSG00000100721,TCL1 family AKT coactivator A,protein-coding gene,TCL1,,2023-01-20
+TEAD2,HGNC:11715,ENSG00000074219,TEA domain transcription factor 2,protein-coding gene,TEF-4|ETF|TEF4,,2023-01-20
+TFF3,HGNC:11757,ENSG00000160180,trefoil factor 3,protein-coding gene,HITF|ITF,,2023-01-20
+TFPI,HGNC:11760,ENSG00000003436,tissue factor pathway inhibitor,protein-coding gene,EPI|TFI|TFPI1,LACI,2023-01-20
+THBS1,HGNC:11785,ENSG00000137801,thrombospondin 1,protein-coding gene,TSP1|THBS|TSP|THBS-1|TSP-1,,2023-01-20
+THBS2,HGNC:11786,ENSG00000186340,thrombospondin 2,protein-coding gene,TSP2,,2023-01-20
+THY1,HGNC:11801,ENSG00000154096,Thy-1 cell surface antigen,protein-coding gene,CD90,,2023-01-20
+TIGIT,HGNC:26838,ENSG00000181847,T cell immunoreceptor with Ig and ITIM domains,protein-coding gene,FLJ39873|DKFZp667A205,VSIG9|VSTM3,2023-01-20
+TJP1,HGNC:11827,ENSG00000104067,tight junction protein 1,protein-coding gene,ZO-1|MGC133289|DKFZp686M05161,,2023-01-20
+TM4SF1,HGNC:11853,ENSG00000169908,transmembrane 4 L six family member 1,protein-coding gene,L6,M3S1,2023-01-20
+TNC,HGNC:5318,ENSG00000041982,tenascin C,protein-coding gene,TN|MGC167029,HXB|DFNA56,2023-01-20
+TNFAIP2,HGNC:11895,ENSG00000185215,TNF alpha induced protein 2,protein-coding gene,B94|EXOC3L3,,2023-01-20
+TNFAIP3,HGNC:11896,ENSG00000118503,TNF alpha induced protein 3,protein-coding gene,A20|OTUD7C,,2023-01-20
+TNFAIP6,HGNC:11898,ENSG00000123610,TNF alpha induced protein 6,protein-coding gene,TSG6|TSG-6,,2023-01-20
+TNFRSF13B,HGNC:18153,ENSG00000240505,TNF receptor superfamily member 13B,protein-coding gene,TACI|CD267|IGAD2,,2023-01-20
+TNFRSF17,HGNC:11913,ENSG00000048462,TNF receptor superfamily member 17,protein-coding gene,BCM|CD269|TNFRSF13A,BCMA,2023-01-20
+TNFRSF18,HGNC:11914,ENSG00000186891,TNF receptor superfamily member 18,protein-coding gene,AITR|GITR|CD357,,2023-01-20
+TNFRSF4,HGNC:11918,ENSG00000186827,TNF receptor superfamily member 4,protein-coding gene,ACT35|OX40|CD134,TXGP1L,2023-01-20
+TNFRSF9,HGNC:11924,ENSG00000049249,TNF receptor superfamily member 9,protein-coding gene,CD137|4-1BB,ILA,2023-01-20
+TNFSF12,HGNC:11927,ENSG00000239697,TNF superfamily member 12,protein-coding gene,TWEAK|DR3LG|APO3L|TNF12,,2025-03-17
+TNFSF13B,HGNC:11929,ENSG00000102524,TNF superfamily member 13b,protein-coding gene,BAFF|THANK|BLYS|TALL-1|TALL1|CD257,TNFSF20,2023-01-20
+TNMD,HGNC:17757,ENSG00000000005,tenomodulin,protein-coding gene,myodulin|ChM1L|tendin|TEM|BRICD4,,2023-01-20
+TNN,HGNC:22942,ENSG00000120332,tenascin N,protein-coding gene,TNW,,2023-01-20
+TOP2A,HGNC:11989,ENSG00000131747,DNA topoisomerase II alpha,protein-coding gene,TOP2alpha|TOPIIA,TOP2,2024-09-16
+TP63,HGNC:15979,ENSG00000073282,tumor protein p63,protein-coding gene,p51|SHFM4|EEC3|p63|p73L|OFC8|KET|p73H|NBP|p53CP|p40,TP73L|TP53L|TP53CP,2023-01-20
+TPM1,HGNC:12010,ENSG00000140416,tropomyosin 1,protein-coding gene,,C15orf13|CMH3,2023-01-20
+TPM2,HGNC:12011,ENSG00000198467,tropomyosin 2,protein-coding gene,DA1|NEM4,AMCD1,2023-01-20
+TPSAB1,HGNC:12019,ENSG00000172236,tryptase alpha/beta 1,protein-coding gene,,TPSB1|TPS1|TPS2,2023-01-20
+TPSB2,HGNC:14120,ENSG00000197253,tryptase beta 2,protein-coding gene,,,2023-03-15
+TRAC,HGNC:12029,ENSG00000277734,T cell receptor alpha constant,other,,,2017-12-06
+TRBC2,HGNC:12157,ENSG00000211772,T cell receptor beta constant 2,other,TCRBC2,,2017-12-06
+TRDC,HGNC:12253,ENSG00000211829,T cell receptor delta constant,other,,,2017-12-06
+TREM2,HGNC:17761,ENSG00000095970,triggering receptor expressed on myeloid cells 2,protein-coding gene,TREM-2|Trem2a|Trem2b|Trem2c,,2023-01-20
+TRGC2,HGNC:12276,ENSG00000227191,T cell receptor gamma constant 2,other,TRGC2(2X)|TRGC2(3X),TCRGC2,2017-12-06
+TSPAN8,HGNC:11855,ENSG00000127324,tetraspanin 8,protein-coding gene,CO-029,TM4SF3,2023-01-20
+TWIST1,HGNC:12428,ENSG00000122691,twist family bHLH transcription factor 1,protein-coding gene,SCS|H-twist|BPES2|bHLHa38|CRS1,ACS3|BPES3|TWIST|CRS,2023-01-20
+TWIST2,HGNC:20670,ENSG00000233608,twist family bHLH transcription factor 2,protein-coding gene,DERMO1|Dermo-1|bHLHa39,,2023-01-20
+TYR,HGNC:12442,ENSG00000077498,tyrosinase,protein-coding gene,OCAIA|OCA1A|OCA1,,2023-01-20
+TYROBP,HGNC:12449,ENSG00000011600,transmembrane immune signaling adaptor TYROBP,protein-coding gene,DAP12|PLO-SL|KARAP,PLOSL,2023-01-20
+TYRP1,HGNC:12450,ENSG00000107165,tyrosinase related protein 1,protein-coding gene,GP75|CATB|TRP|b-PROTEIN|OCA3,TYRP|CAS2,2026-06-10
+UBE2C,HGNC:15937,ENSG00000175063,ubiquitin conjugating enzyme E2 C,protein-coding gene,UBCH10,,2023-03-15
+UHRF1,HGNC:12556,ENSG00000276043,ubiquitin like with PHD and ring finger domains 1,protein-coding gene,ICBP90|Np95|FLJ21925|RNF106|TDRD22,,2023-01-20
+VCAM1,HGNC:12663,ENSG00000162692,vascular cell adhesion molecule 1,protein-coding gene,CD106,,2023-01-20
+VCAN,HGNC:2464,ENSG00000038427,versican,protein-coding gene,PG-M,CSPG2,2023-01-20
+VEGFA,HGNC:12680,ENSG00000112715,vascular endothelial growth factor A,protein-coding gene,VEGF-A|VPF,VEGF,2023-01-20
+VEGFC,HGNC:12682,ENSG00000150630,vascular endothelial growth factor C,protein-coding gene,VRP|VEGF-C,,2023-01-20
+VEGFD,HGNC:3708,ENSG00000165197,vascular endothelial growth factor D,protein-coding gene,VEGF-D,FIGF,2023-01-20
+VIM,HGNC:12692,ENSG00000026025,vimentin,protein-coding gene,,,2023-01-20
+VWA5A,HGNC:6658,ENSG00000110002,von Willebrand factor A domain containing 5A,protein-coding gene,BCSC-1,LOH11CR2A,2023-01-20
+VWF,HGNC:12726,ENSG00000110799,von Willebrand factor,protein-coding gene,,F8VWF,2023-01-20
+WIF1,HGNC:18081,ENSG00000156076,Wnt inhibitory factor 1,protein-coding gene,,,2025-06-27
+WNT5A,HGNC:12784,ENSG00000114251,Wnt family member 5A,protein-coding gene,hWNT5A,,2023-01-20
+WWTR1,HGNC:24042,ENSG00000018408,WW domain containing transcription regulator 1,protein-coding gene,TAZ|DKFZp586I1419,,2026-10-12
+XCL1,HGNC:10645,ENSG00000143184,X-C motif chemokine ligand 1,protein-coding gene,LPTN|ATAC|SCM-1a|SCM-1,LTN|SCYC1,2023-01-20
+XCL2,HGNC:10646,ENSG00000143185,X-C motif chemokine ligand 2,protein-coding gene,SCM-1b,SCYC2,2023-01-20
+XCR1,HGNC:1625,ENSG00000173578,X-C motif chemokine receptor 1,protein-coding gene,,GPR5|CCXCR1,2023-01-20
+YAP1,HGNC:16262,ENSG00000137693,Yes1 associated transcriptional regulator,protein-coding gene,YAP65|YAP-1,,2023-01-20
+ZAP70,HGNC:12858,ENSG00000115085,zeta chain of T cell receptor associated protein kinase 70,protein-coding gene,ZAP-70|STD,SRK,2023-01-20
+ZNF683,HGNC:28495,ENSG00000176083,zinc finger protein 683,protein-coding gene,MGC33414|Hobit,,2023-11-03

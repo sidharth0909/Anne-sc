@@ -1,0 +1,15 @@
+label|guidance
+Keratinocyte|Start with the interfollicular layers or follicular compartments. Supraspinous and granular are study-specific labels and can overlap. S2 assigns KRT6A to spinous cells while L2 reports it in stressed cells. Treat cycling as a state.
+Fibroblast|Papillary and reticular describe location. Matrix, inflammatory and gene-named groups may overlap those locations. CDH19 and RAMP1 can occur in Schwann-like fibroblasts. Check the parent lineage before resolving subtypes.
+Endothelial|Separate blood vessels from lymphatics first. Arterial, capillary and venular phenotypes form a continuum. C1 and C2 are study-specific. LYVE1 and CCL21 alone cannot distinguish lymphatic capillaries from precollectors.
+Mural|Compare pericyte and smooth muscle panels. ACTA2 also occurs in myofibroblasts and myoepithelial cells.
+Myeloid|Compare dendritic and macrophage subsets only after a myeloid assignment. JCHAIN and MZB1 also occur in plasma cells.
+T cell|Distinguish CD4 and CD8 context, then regulatory or memory phenotypes. Naive and central memory cells share CCR7 and SELL. CD103 is absent in some resident cells. Check protein evidence.
+B cell|The activated and memory group is pooled in B02. A single CD27 hit does not isolate memory cells.
+Eccrine gland|Compare native RNA with anatomical protein panels. Clear, myoepithelial and ductal rows are limited. No dark-cell call from missing clear-cell markers.
+Sebocyte|Anatomical stage and study-specific SGC classes. KRT79 overlaps follicular epithelium.
+Plasma cell|IgA relies on a preprint. IgG also appears in R04. Check ambient immunoglobulin contamination.
+Schwann|Check nerve anatomy and a coherent glial program. S100B can overlap pigment cells and MPZ may occur in nerve-associated clusters. A myelin program alone does not establish injury.
+Lymphoid|Resolve T and NK signals before assigning rare innate lymphoid groups. Check lineage exclusions in single cells rather than relying on absent top markers.
+Glandular|F06 secretory clusters reflect study labels. Do not infer an anatomical gland subtype from a single transcript.
+Melanocyte|A developmental reference may miss injured or poorly pigmented cells. Check site, age and inflammation.

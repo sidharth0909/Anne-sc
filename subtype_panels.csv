@@ -1,0 +1,530 @@
+label,population,symbol,papers
+B cell,Activated and memory B cells,AIM2,1
+B cell,Activated and memory B cells,CD27,1
+B cell,Activated and memory B cells,SAMSN1,1
+B cell,Activated and memory B cells,TNFRSF13B,1
+B cell,Follicular B signature,AICDA,1
+B cell,Follicular B signature,BCL6,1
+B cell,Memory B cells,CD27,1
+B cell,Naive B cells,CD200,1
+B cell,Naive B cells,IGHD,2
+B cell,Naive B cells,IGHM,2
+B cell,Naive B cells,TCL1A,1
+Eccrine gland,Clear cells,AQP5,1
+Eccrine gland,Clear cells,CFTR,1
+Eccrine gland,Luminal duct,CFTR,1
+Eccrine gland,Luminal duct,KRT77,2
+Eccrine gland,Luminal duct,SCNN1B,1
+Eccrine gland,Myoepithelial,ACTA2,1
+Eccrine gland,Peripheral duct,KRT1,1
+Eccrine gland,Secretory cells,AQP5,1
+Eccrine gland,Secretory cells,DCD,1
+Endothelial,Arterial capillary,ASS1,1
+Endothelial,Arterial capillary,S100A4,1
+Endothelial,Arteriole,CXCL12,1
+Endothelial,Arteriole,EFNB2,1
+Endothelial,Arteriole,FBLN2,1
+Endothelial,Arteriole,GJA4,1
+Endothelial,Arteriole,GJA5,3
+Endothelial,Arteriole,HEY1,2
+Endothelial,Arteriole,IGFBP3,2
+Endothelial,Arteriole,JAG1,1
+Endothelial,Arteriole,SEMA3G,3
+Endothelial,Arteriole,VEGFC,1
+Endothelial,Blood vascular,CD34,1
+Endothelial,Blood vascular,CDH5,1
+Endothelial,Blood vascular,CLDN5,2
+Endothelial,Blood vascular,FLT1,1
+Endothelial,Blood vascular,PECAM1,2
+Endothelial,Blood vascular,SELE,3
+Endothelial,Blood vascular,TM4SF1,1
+Endothelial,Blood vascular,VWF,2
+Endothelial,Capillary C1,COL15A1,1
+Endothelial,Capillary C1,COL4A1,1
+Endothelial,Capillary C1,PLVAP,2
+Endothelial,Capillary C2,ACKR1,2
+Endothelial,Capillary C2,GIMAP7,1
+Endothelial,Capillary C2,GNG11,1
+Endothelial,Capillary C2,PLVAP,2
+Endothelial,Lymphatic,CCL21,7
+Endothelial,Lymphatic,CLDN5,3
+Endothelial,Lymphatic,COLEC12,1
+Endothelial,Lymphatic,FLT4,2
+Endothelial,Lymphatic,LYVE1,7
+Endothelial,Lymphatic,MMRN1,3
+Endothelial,Lymphatic,PDPN,2
+Endothelial,Lymphatic,PECAM1,1
+Endothelial,Lymphatic,PROX1,7
+Endothelial,Lymphatic,TFF3,3
+Endothelial,Lymphatic,TFPI,1
+Endothelial,Lymphatic / capillary,CCL21,1
+Endothelial,Lymphatic / capillary,LYVE1,1
+Endothelial,Lymphatic / collector,ACKR4,1
+Endothelial,Lymphatic / precollector,CCL21,1
+Endothelial,Lymphatic / precollector,LYVE1,1
+Endothelial,Lymphatic / valve,CD24,1
+Endothelial,Lymphatic / valve,CLDN11,1
+Endothelial,Postcapillary venule,ACKR1,2
+Endothelial,Postcapillary venule,PLVAP,1
+Endothelial,Postcapillary venule,SELE,3
+Endothelial,Postcapillary venule / SOD2 positive,SELE,1
+Endothelial,Postcapillary venule / SOD2 positive,SOD2,1
+Endothelial,Prevenular capillary,PLAUR,1
+Endothelial,Prevenular capillary,SOX17,1
+Endothelial,Venous,EGR2,1
+Endothelial,Venous,EPHB4,1
+Endothelial,Venous,LRG1,1
+Endothelial,Venous,NR2F2,1
+Endothelial,Venous,NRP2,1
+Endothelial,Venous / endo2,ACKR1,1
+Endothelial,Venous / endo2,CD93,1
+Endothelial,Venous / endo2,ICAM1,1
+Endothelial,Venous / endo2,IL15,1
+Endothelial,Venous / endo2,SELE,1
+Endothelial,Venous / endo2,SELP,1
+Endothelial,Venous / endo2,VCAM1,1
+Endothelial,Venule,ACKR1,1
+Endothelial,Venule,FBLN2,1
+Endothelial,Venule,LDB2,1
+Endothelial,Venule,MYRIP,1
+Endothelial,Venule,PLVAP,1
+Fibroblast,CCL19 positive,APOE,3
+Fibroblast,CCL19 positive,C3,1
+Fibroblast,CCL19 positive,C7,1
+Fibroblast,CCL19 positive,CCL19,4
+Fibroblast,CCL19 positive,CD74,1
+Fibroblast,CCL19 positive,TNFSF13B,1
+Fibroblast,CLDN1 positive,ANGPTL7,1
+Fibroblast,CLDN1 positive,CLDN1,1
+Fibroblast,CLDN1 positive,NR2F2,1
+Fibroblast,CLDN1 positive,TM4SF1,1
+Fibroblast,COL11A1 positive,COL11A1,3
+Fibroblast,CPE+ fibroblasts,CPE,1
+Fibroblast,CRABP1 / ASPN positive,ASPN,1
+Fibroblast,CRABP1 / ASPN positive,CRABP1,1
+Fibroblast,FMO1 positive,C7,1
+Fibroblast,FMO1 positive,FMO1,3
+Fibroblast,FMO1 positive,LSP1,2
+Fibroblast,FMO1 positive,MYOC,1
+Fibroblast,FMO1 positive,PLA2G2A,1
+Fibroblast,FMO2 positive,FGFBP2,1
+Fibroblast,FMO2 positive,FMO2,1
+Fibroblast,FMO2 positive,IGFBP2,1
+Fibroblast,FMO2 positive,RAMP1,1
+Fibroblast,FMO2 positive,SFRP1,1
+Fibroblast,FRC-like,CCL19,1
+Fibroblast,FRC-like,CD74,1
+Fibroblast,FRC-like,CH25H,1
+Fibroblast,FRC-like,IL33,1
+Fibroblast,Hair follicle / TNN positive,COCH,1
+Fibroblast,Hair follicle / TNN positive,COL24A1,1
+Fibroblast,Hair follicle / TNN positive,CRABP1,1
+Fibroblast,Hair follicle / TNN positive,MKX,1
+Fibroblast,Hair follicle / TNN positive,TNMD,1
+Fibroblast,Hair follicle / TNN positive,TNN,1
+Fibroblast,Hair follicle / dermal papilla,ALX4,1
+Fibroblast,Hair follicle / dermal papilla,BMP7,1
+Fibroblast,Hair follicle / dermal papilla,COCH,2
+Fibroblast,Hair follicle / dermal papilla,CORIN,1
+Fibroblast,Hair follicle / dermal papilla,CRABP1,3
+Fibroblast,Hair follicle / dermal papilla,HHIP,1
+Fibroblast,Hair follicle / dermal papilla,LEF1,1
+Fibroblast,Hair follicle / dermal papilla,PTCH1,1
+Fibroblast,Hair follicle / dermal papilla,RSPO3,1
+Fibroblast,Hair follicle / dermal papilla,RUNX3,1
+Fibroblast,Hair follicle / dermal papilla,VCAN,1
+Fibroblast,Hair follicle / dermal sheath,ACTA2,1
+Fibroblast,Hair follicle / dermal sheath,ASPN,1
+Fibroblast,Hair follicle / dermal sheath,COL11A1,4
+Fibroblast,Hair follicle / dermal sheath,DPEP1,3
+Fibroblast,Hair follicle / dermal sheath,MEF2C,1
+Fibroblast,Hair follicle / dermal sheath,MYL4,1
+Fibroblast,Hair follicle / dermal sheath,THY1,1
+Fibroblast,Lesional COL6A5 positive,CCL19,1
+Fibroblast,Lesional COL6A5 positive,COL18A1,2
+Fibroblast,Lesional COL6A5 positive,COL4A1,1
+Fibroblast,Lesional COL6A5 positive,COL6A5,2
+Fibroblast,Lesional COL6A5 positive,TNC,1
+Fibroblast,Mesenchymal,ASPN,4
+Fibroblast,Mesenchymal,COL11A1,3
+Fibroblast,Mesenchymal,COL12A1,1
+Fibroblast,Mesenchymal,COMP,2
+Fibroblast,Mesenchymal,CTHRC1,1
+Fibroblast,Mesenchymal,FN1,2
+Fibroblast,Mesenchymal,GPC3,2
+Fibroblast,Mesenchymal,OGN,1
+Fibroblast,Mesenchymal,POSTN,6
+Fibroblast,Mesenchymal,SFRP1,2
+Fibroblast,Mesenchymal,SFRP4,2
+Fibroblast,Mesenchymal,SPARC,1
+Fibroblast,Mesenchymal,TNN,2
+Fibroblast,Myofibroblast,ACTA2,4
+Fibroblast,Myofibroblast,COL1A1,1
+Fibroblast,Myofibroblast,COL8A1,2
+Fibroblast,Myofibroblast,FNDC1,1
+Fibroblast,Myofibroblast,POSTN,1
+Fibroblast,Myofibroblast,PRSS23,2
+Fibroblast,Myofibroblast,SFRP4,3
+Fibroblast,Papillary,APCDD1,7
+Fibroblast,Papillary,AXIN2,2
+Fibroblast,Papillary,CD9,1
+Fibroblast,Papillary,CFD,1
+Fibroblast,Papillary,COL13A1,1
+Fibroblast,Papillary,COL18A1,5
+Fibroblast,Papillary,COL23A1,1
+Fibroblast,Papillary,COL6A5,3
+Fibroblast,Papillary,CXCL1,1
+Fibroblast,Papillary,HSPB3,1
+Fibroblast,Papillary,ID1,2
+Fibroblast,Papillary,LUM,1
+Fibroblast,Papillary,NKD2,1
+Fibroblast,Papillary,PLPP3,1
+Fibroblast,Papillary,PTGDS,3
+Fibroblast,Papillary,RSPO1,1
+Fibroblast,Papillary,WIF1,4
+Fibroblast,Papillary / FAP positive,FAP,1
+Fibroblast,Papillary / FAP positive,NTN1,1
+Fibroblast,Papillary / FAP positive,PDPN,1
+Fibroblast,Perineural fibroblasts,ANGPTL7,1
+Fibroblast,Perineural fibroblasts,ITGA6,1
+Fibroblast,Perineural fibroblasts,KLF5,1
+Fibroblast,Perivascular,APOD,1
+Fibroblast,Perivascular,APOE,1
+Fibroblast,Perivascular,CXCL12,1
+Fibroblast,Perivascular,EFEMP1,1
+Fibroblast,Pro-inflammatory,ADAMDEC1,1
+Fibroblast,Pro-inflammatory,APOE,2
+Fibroblast,Pro-inflammatory,C3,1
+Fibroblast,Pro-inflammatory,CCL19,3
+Fibroblast,Pro-inflammatory,CXCL2,2
+Fibroblast,Pro-inflammatory,CXCL3,2
+Fibroblast,Pro-inflammatory,EFEMP1,2
+Fibroblast,Pro-inflammatory,PLA2G2A,1
+Fibroblast,RAMP1 positive,COL26A1,1
+Fibroblast,RAMP1 positive,RAMP1,3
+Fibroblast,Reticular,CCN5,2
+Fibroblast,Reticular,CD34,1
+Fibroblast,Reticular,CD36,1
+Fibroblast,Reticular,CTHRC1,4
+Fibroblast,Reticular,DPP4,1
+Fibroblast,Reticular,MFAP5,4
+Fibroblast,Reticular,PCOLCE2,1
+Fibroblast,Reticular,PI16,1
+Fibroblast,Reticular,SLPI,3
+Fibroblast,Reticular,TSPAN8,2
+Fibroblast,Reticular / CD90 positive,ACTA2,1
+Fibroblast,Reticular / CD90 positive,CD36,1
+Fibroblast,Reticular / CD90 positive,MGP,1
+Fibroblast,Reticular fibroblasts II,ANGPTL7,1
+Fibroblast,Reticular fibroblasts II,COMP,1
+Fibroblast,Reticular fibroblasts II,PRG4,1
+Fibroblast,SFRP2 / PCOLCE2 positive,CD55,1
+Fibroblast,SFRP2 / PCOLCE2 positive,PCOLCE2,1
+Fibroblast,SFRP2 / PCOLCE2 positive,SLPI,1
+Fibroblast,SFRP2 / WIF1 positive,NKD2,2
+Fibroblast,SFRP2 / WIF1 positive,WIF1,2
+Fibroblast,SFRP2 positive,CCN5,1
+Fibroblast,SFRP2 positive,COL14A1,1
+Fibroblast,SFRP2 positive,COL3A1,1
+Fibroblast,SFRP2 positive,DPP4,3
+Fibroblast,SFRP2 positive,MMP2,1
+Fibroblast,SFRP2 positive,SFRP2,9
+Fibroblast,SFRP2 positive,WIF1,1
+Fibroblast,SFRP4 positive,ADAM12,1
+Fibroblast,SFRP4 positive,ANGPTL7,1
+Fibroblast,SFRP4 positive,MFAP5,1
+Fibroblast,SFRP4 positive,PRSS23,1
+Fibroblast,SFRP4 positive,SFRP4,6
+Fibroblast,Schwann-like / NGFR positive,CDH19,1
+Fibroblast,Schwann-like / NGFR positive,CLDN1,1
+Fibroblast,Schwann-like / NGFR positive,NGFR,1
+Fibroblast,Schwann-like / RAMP1 positive,FGFBP2,1
+Fibroblast,Schwann-like / RAMP1 positive,FMO2,1
+Fibroblast,Schwann-like / RAMP1 positive,RAMP1,1
+Fibroblast,Schwann-like / RAMP1 positive,SFRP1,1
+Fibroblast,TNN positive,COCH,1
+Fibroblast,TNN positive,COL11A1,1
+Fibroblast,TNN positive,TNMD,1
+Fibroblast,TNN positive,TNN,1
+Glandular,CA6 secretory,AQP5,1
+Glandular,CA6 secretory,CA6,1
+Glandular,SCGB1B2P secretory,DCD,1
+Glandular,SCGB1B2P secretory,SCGB1B2P,1
+Keratinocyte,Basal,CDH3,1
+Keratinocyte,Basal,COL17A1,6
+Keratinocyte,Basal,DLL1,1
+Keratinocyte,Basal,DST,3
+Keratinocyte,Basal,KRT14,9
+Keratinocyte,Basal,KRT15,7
+Keratinocyte,Basal,KRT5,7
+Keratinocyte,Basal,POSTN,1
+Keratinocyte,Basal / BAS-I,CDC20,1
+Keratinocyte,Basal / BAS-I,PTTG1,1
+Keratinocyte,Basal / BAS-II,HELLS,1
+Keratinocyte,Basal / BAS-II,PCLAF,1
+Keratinocyte,Basal / BAS-II,RRM2,1
+Keratinocyte,Basal / BAS-II,UHRF1,1
+Keratinocyte,Basal / BAS-III,ASS1,1
+Keratinocyte,Basal / BAS-III,COL17A1,1
+Keratinocyte,Channel,ATP1B1,2
+Keratinocyte,Channel,GJB2,2
+Keratinocyte,Channel,GJB6,1
+Keratinocyte,Channel,KRT77,1
+Keratinocyte,Cornified / KC1,SPRR2A,1
+Keratinocyte,Cornified / KC1,SPRR2B,1
+Keratinocyte,Cornified / KC2,IL37,1
+Keratinocyte,Cornified / KC2,LCE1B,1
+Keratinocyte,Cornified / KC2,PSORS1C2,1
+Keratinocyte,Follicular,KRT17,2
+Keratinocyte,Follicular,MGST1,1
+Keratinocyte,Follicular,TM4SF1,1
+Keratinocyte,Follicular / bulge,CXCL14,1
+Keratinocyte,Follicular / bulge,DKK3,1
+Keratinocyte,Follicular / bulge,FST,1
+Keratinocyte,Follicular / bulge,FZD1,1
+Keratinocyte,Follicular / bulge,KRT15,2
+Keratinocyte,Follicular / bulge,LHX2,1
+Keratinocyte,Follicular / bulge,PHLDA1,1
+Keratinocyte,Follicular / bulge,TNC,1
+Keratinocyte,Follicular / bulge,WIF1,1
+Keratinocyte,Follicular / inner bulb,KRT17,1
+Keratinocyte,Follicular / inner bulge-like,KRT14,1
+Keratinocyte,Follicular / inner bulge-like,KRT6C,1
+Keratinocyte,Follicular / inner bulge-like,KRT75,1
+Keratinocyte,Follicular / inner bulge-like,LHX2,1
+Keratinocyte,Follicular / inner bulge-like,SOX9,1
+Keratinocyte,Follicular / inner root sheath,KRT17,1
+Keratinocyte,Follicular / inner root sheath,KRT28,1
+Keratinocyte,Follicular / inner root sheath,KRT71,1
+Keratinocyte,Follicular / inner root sheath,KRT75,2
+Keratinocyte,Follicular / matrix and cortex,HOXC13,1
+Keratinocyte,Follicular / matrix and cortex,KRT35,1
+Keratinocyte,Follicular / matrix and cortex,KRT85,1
+Keratinocyte,Follicular / matrix and cortex,LEF1,1
+Keratinocyte,Follicular / outer bulb,SFRP1,1
+Keratinocyte,Follicular / outer bulb,WIF1,1
+Keratinocyte,Follicular / outer bulge,FST,1
+Keratinocyte,Follicular / outer bulge,PTHLH,1
+Keratinocyte,Follicular / outer root sheath,GJB6,1
+Keratinocyte,Follicular / outer root sheath,KRT16,1
+Keratinocyte,Follicular / outer root sheath,KRT17,1
+Keratinocyte,Follicular / outer root sheath,LGR5,1
+Keratinocyte,Follicular / outer root sheath,POSTN,1
+Keratinocyte,Follicular / sebaceous interface,KRT79,1
+Keratinocyte,Follicular / sebaceous interface,MGST1,1
+Keratinocyte,Follicular / upper,CST6,1
+Keratinocyte,Follicular / upper,KRT17,1
+Keratinocyte,Follicular / upper,KRT79,1
+Keratinocyte,Granular,CALML5,2
+Keratinocyte,Granular,CDH1,1
+Keratinocyte,Granular,CNFN,1
+Keratinocyte,Granular,DSC1,2
+Keratinocyte,Granular,DSG1,1
+Keratinocyte,Granular,FLG,6
+Keratinocyte,Granular,KLK11,1
+Keratinocyte,Granular,KLK7,1
+Keratinocyte,Granular,KRT1,1
+Keratinocyte,Granular,KRT10,1
+Keratinocyte,Granular,KRT2,3
+Keratinocyte,Granular,LCE1F,1
+Keratinocyte,Granular,LORICRIN,3
+Keratinocyte,Granular,SPINK5,3
+Keratinocyte,Palmoplantar suprabasal,KRT9,2
+Keratinocyte,Spinous,CDH1,1
+Keratinocyte,Spinous,DSG1,1
+Keratinocyte,Spinous,KRT1,12
+Keratinocyte,Spinous,KRT10,10
+Keratinocyte,Spinous,KRT16,1
+Keratinocyte,Spinous,KRT2,1
+Keratinocyte,Spinous,KRT6A,1
+Keratinocyte,Spinous,KRT6B,1
+Keratinocyte,Spinous,LY6D,2
+Keratinocyte,Supraspinous,CALML5,2
+Keratinocyte,Supraspinous,KLK7,1
+Keratinocyte,Supraspinous,KRT1,2
+Keratinocyte,Supraspinous,KRT2,1
+Keratinocyte,Supraspinous,SLURP1,2
+Keratinocyte,Supraspinous,SPINK5,1
+Keratinocyte,Supraspinous,SPRR2E,2
+Keratinocyte,Terminally differentiating / L1,LCE1A,1
+Keratinocyte,Terminally differentiating / L1,LCE1B,1
+Lymphoid,Type 2 innate lymphoid cells,GATA3,1
+Lymphoid,Type 2 innate lymphoid cells,KLRB1,1
+Lymphoid,Type 2 innate lymphoid cells,PTGDR2,1
+Melanocyte,Mature melanocytes,DCT,1
+Melanocyte,Mature melanocytes,MITF,1
+Melanocyte,Mature melanocytes,TYR,1
+Mural,Pericyte,ACTA2,2
+Mural,Pericyte,CALD1,1
+Mural,Pericyte,CNN1,1
+Mural,Pericyte,CSPG4,1
+Mural,Pericyte,PDGFRB,2
+Mural,Pericyte,RGS5,7
+Mural,Pericyte,TPM1,1
+Mural,Pericyte,TPM2,2
+Mural,Pericyte / RERGL positive,ACTA2,1
+Mural,Pericyte / RERGL positive,MYL9,1
+Mural,Pericyte / RERGL positive,RERGL,1
+Mural,Pericyte / RERGL positive,TAGLN,1
+Mural,Pericyte / STEAP4 positive,PDGFRB,1
+Mural,Pericyte / STEAP4 positive,RGS5,1
+Mural,Pericyte / STEAP4 positive,STEAP4,1
+Mural,Smooth muscle,DES,2
+Mural,Smooth muscle,MYH11,1
+Mural,Smooth muscle,SMTN,1
+Mural,Vascular smooth muscle,ACTA2,1
+Mural,Vascular smooth muscle,CASQ2,1
+Mural,Vascular smooth muscle,MYH11,2
+Mural,Vascular smooth muscle,SGCA,1
+Mural,Vascular smooth muscle,TAGLN,1
+Myeloid,C1QA-high macrophages,C1QA,1
+Myeloid,C1QA-high macrophages,CCL13,1
+Myeloid,C1QA-high macrophages,CCL18,1
+Myeloid,C1QA-high macrophages,MAF,1
+Myeloid,C1QA-high macrophages,MS4A7,1
+Myeloid,CD14+ DC3,CD14,1
+Myeloid,CD14+ DC3,CD1C,1
+Myeloid,CD16+ dendritic cells,FCGR3A,1
+Myeloid,CD16+ dendritic cells,HES1,1
+Myeloid,Classical monocytes,CD14,1
+Myeloid,Classical monocytes,S100A9,1
+Myeloid,Langerhans cells,CD1A,4
+Myeloid,Langerhans cells,CD207,7
+Myeloid,Langerhans cells,EPCAM,1
+Myeloid,Langerhans cells,FCGBP,1
+Myeloid,Langerhans cells,ITGAX,1
+Myeloid,Lipid-associated macrophages,APOC1,1
+Myeloid,Lipid-associated macrophages,APOE,2
+Myeloid,Lipid-associated macrophages,CTSD,2
+Myeloid,Lipid-associated macrophages,GPNMB,1
+Myeloid,Lipid-associated macrophages,LIPA,1
+Myeloid,Lipid-associated macrophages,LPL,1
+Myeloid,Lipid-associated macrophages,SPP1,2
+Myeloid,Lipid-associated macrophages,TREM2,2
+Myeloid,MARCO+ macrophages,C1QB,2
+Myeloid,MARCO+ macrophages,C1QC,2
+Myeloid,MARCO+ macrophages,CD163,1
+Myeloid,MARCO+ macrophages,F13A1,1
+Myeloid,MARCO+ macrophages,MARCO,2
+Myeloid,MMP12+ dendritic cells,CD1B,1
+Myeloid,MMP12+ dendritic cells,MMP12,1
+Myeloid,MMP12+ dendritic cells,RAB7B,1
+Myeloid,MRC1+ macrophages,C5AR1,1
+Myeloid,MRC1+ macrophages,CD163,1
+Myeloid,MRC1+ macrophages,CD209,1
+Myeloid,MRC1+ macrophages,MRC1,2
+Myeloid,Monocyte-derived dendritic cells,HLA-DRA,1
+Myeloid,Monocyte-derived dendritic cells,HLA-DRB1,1
+Myeloid,Monocyte-derived dendritic cells,LYZ,1
+Myeloid,Monocyte-derived dendritic cells,MS4A7,1
+Myeloid,Monocyte-derived dendritic cells,SERPINA1,1
+Myeloid,Perivascular macrophages,CD163,1
+Myeloid,Perivascular macrophages,F13A1,1
+Myeloid,Perivascular macrophages,SELENOP,2
+Myeloid,Plasmacytoid DC,CLEC4C,1
+Myeloid,Plasmacytoid DC,IGKC,1
+Myeloid,Plasmacytoid DC,IL3RA,1
+Myeloid,Plasmacytoid DC,IRF8,2
+Myeloid,Plasmacytoid DC,JCHAIN,2
+Myeloid,Plasmacytoid DC,MZB1,1
+Myeloid,Plasmacytoid DC,NIBAN3,1
+Myeloid,cDC1,CLEC9A,3
+Myeloid,cDC1,IRF8,1
+Myeloid,cDC1,XCR1,3
+Myeloid,cDC2A,CCR7,1
+Myeloid,cDC2A,CD1B,1
+Myeloid,cDC2A,LAMP3,2
+Myeloid,cDC2B,CD1C,1
+Myeloid,cDC2B,CLEC10A,2
+Myeloid,cDC2B,IL1B,1
+Plasma cell,IgA expressing,IGHA1,1
+Plasma cell,IgG expressing,IGHG1,3
+Plasma cell,IgG expressing,IGHG4,2
+Schwann,Follicle-associated precursor,ERBB3,1
+Schwann,Follicle-associated precursor,MPZ,1
+Schwann,Follicle-associated precursor,NGFR,1
+Schwann,Follicle-associated precursor,PLP1,1
+Schwann,Follicle-associated precursor,S100B,1
+Schwann,Myelin-associated Schwann cells,MBP,1
+Schwann,Myelin-associated Schwann cells,MPZ,1
+Schwann,Myelin-associated Schwann cells,PRX,1
+Schwann,Myelin-associated Schwann cells,S100B,1
+Sebocyte,Central differentiated / Sebocyte 3,AWAT1,1
+Sebocyte,Central differentiated / Sebocyte 3,ELOVL4,1
+Sebocyte,Central differentiated / Sebocyte 3,MAP1LC3B,1
+Sebocyte,Central differentiated / Sebocyte 3,RORA,1
+Sebocyte,Central differentiated / Sebocyte 3,SCD,1
+Sebocyte,Differentiated sebocytes,AWAT2,1
+Sebocyte,Differentiated sebocytes,KRT79,1
+Sebocyte,Early differentiated / Sebocyte 2,ACACA,1
+Sebocyte,Early differentiated / Sebocyte 2,AWAT2,1
+Sebocyte,Early differentiated / Sebocyte 2,FA2H,1
+Sebocyte,Early differentiated / Sebocyte 2,FASN,1
+Sebocyte,Early differentiated / Sebocyte 2,SRD5A1,1
+Sebocyte,Sebocyte precursor SGC2,CD44,1
+Sebocyte,Sebocyte precursor SGC2,KRT15,1
+Sebocyte,Sebocytes SGC3,AACS,1
+Sebocyte,Sebocytes SGC3,FASN,1
+Sebocyte,Sebocytes SGC4,PLIN5,1
+T cell,CD4 T cells,CCR7,1
+T cell,CD4 T cells,CD4,3
+T cell,CD4 T cells,IL7R,1
+T cell,CD8 T cells,CD8A,3
+T cell,CD8 T cells,CD8B,3
+T cell,CD8 T cells,GNLY,1
+T cell,CD8 T cells,GZMA,1
+T cell,CXCL13+ CD8 T cells,CD8A,1
+T cell,CXCL13+ CD8 T cells,CXCL13,1
+T cell,CXCL13+ CD8 T cells,GZMB,1
+T cell,CXCL13+ CD8 T cells,IFNG,1
+T cell,Central memory T cells,CCR7,2
+T cell,Central memory T cells,CD40LG,1
+T cell,Central memory T cells,IL7R,1
+T cell,Central memory T cells,KLF2,1
+T cell,Central memory T cells,SELL,2
+T cell,Central memory T cells,TCF7,1
+T cell,Effector memory T cells,FOSB,1
+T cell,Effector memory T cells,LMNA,1
+T cell,Effector memory T cells,RGCC,1
+T cell,Effector regulatory T cells,PRDM1,1
+T cell,Effector regulatory T cells,TNFRSF18,1
+T cell,GZMK+ CD8 T cells,CCL4,1
+T cell,GZMK+ CD8 T cells,CCL5,3
+T cell,GZMK+ CD8 T cells,CD8A,2
+T cell,GZMK+ CD8 T cells,GZMA,2
+T cell,GZMK+ CD8 T cells,GZMK,4
+T cell,GZMK+ CD8 T cells,IFNG,1
+T cell,GZMK+ CD8 T cells,KLRG1,1
+T cell,Gamma delta T cells,FCER1G,1
+T cell,Gamma delta T cells,FXYD2,1
+T cell,Gamma delta T cells,TRDC,1
+T cell,Gamma delta T cells,TRGC2,1
+T cell,Gamma delta T cells,TYROBP,1
+T cell,Gamma delta T cells,ZNF683,1
+T cell,Naive T cells,CCR7,3
+T cell,Naive T cells,IL7R,2
+T cell,Naive T cells,KLF2,1
+T cell,Naive T cells,RGCC,1
+T cell,Naive T cells,SELL,2
+T cell,Naive T cells,TCF7,1
+T cell,Regulatory T cells,CCR8,1
+T cell,Regulatory T cells,CD27,1
+T cell,Regulatory T cells,CD4,1
+T cell,Regulatory T cells,CTLA4,5
+T cell,Regulatory T cells,FOXP3,9
+T cell,Regulatory T cells,ICOS,1
+T cell,Regulatory T cells,IKZF2,2
+T cell,Regulatory T cells,IL2RA,4
+T cell,Regulatory T cells,TIGIT,3
+T cell,Resident memory CD8,CD69,3
+T cell,Resident memory CD8,CXCR6,1
+T cell,Resident memory CD8,ITGA1,1
+T cell,Resident memory CD8,ITGAE,2
+T cell,Resident memory CD8,NR4A2,1
+T cell,Resident memory CD8,NR4A3,1
+T cell,Resident memory CD8,RUNX3,1
+T cell,Resident memory CD8,XCL1,1
+T cell,Resident memory CD8,ZNF683,2
+T cell,Tissue-resident memory T cells,CD69,2
+T cell,Tissue-resident memory T cells,CXCR6,2
+T cell,Tissue-resident memory T cells,ITGAE,3

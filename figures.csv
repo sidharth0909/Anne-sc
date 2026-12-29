@@ -1,0 +1,21 @@
+source_id,figure,pdf_page,inspection,observation
+E02,Fig 1A,3,Heatmap and subtype legend,"Fetal and juvenile dermis. Arteriolar, capillary and venular zones are separated. Lymphatic L1 and L2 are combined."
+E03,Fig 1B-D,3,"UMAP, violins and heatmap","A, C1, C2, P, V, L1 and L2. ACKR1 spans several zones. SELE is strongest in P. LYVE1 and CCL21 help separate lymphatics."
+F03,Fig 1b-c,3,UMAP and dot plot,"Superficial, universal, perivascular, FRC-like, follicular and Schwann-like groups. Dot labels checked against the PDF text layer."
+F04,"Fig 1C,E",4,UMAP scores and marker maps,Four fibroblast signatures are shown. DPEP1 and MYL4 mark a subset of the mesenchymal region.
+F04,Fig 2A-C,4,RNA localization and dermal sheath diagram,DPEP1 signal localizes to dermal sheath in tissue. The anatomical diagram alone was not used as marker evidence.
+F12,"Fig 2a,e",4,UMAP and dot plot,"Seven gene-named fibroblast populations. COL8A1, SFRP4, ACTA2, POSTN and PRSS23 concentrate in the myofibroblast panel."
+F12,Fig 3,6,Feature plots,"A continuous fibrotic program includes ACTA2, TAGLN and COL8A1. No discrete additional type imported."
+F12,Fig 4c-d,8,Dot plot and violin plots,"Cluster 0 has an arterial signature, cluster 6 is lymphatic and cluster 2 expresses matrix genes. The latter is caution evidence only."
+F13,Fig 2C-D,6,UMAP and heatmap,Three fibroblast populations. Selected visible genes only. IGFBP7 spans groups. Secretory-reticular cells were not resolved separately.
+K01,Fig 3A,9,UMAP and accompanying text,"Basal, spinous, supraspinous, follicular and proliferating groups. This reanalysis shares GSE173706 with S2."
+K02,Fig 2A-C,5,UMAP and dot plot,"Bulge, outer root sheath, inner root sheath and matrix or cortex differ from interfollicular basal, spinous and granular cells."
+L2,Fig 2b-d,5,Dot plot and spatial labels,"Basal cells show KRT15, KRT14 and COL17A1. The diagram separates stress and cycling from four spinous groups and multiple follicular compartments."
+L3,Fig 2d-f,22,UMAP and module scores,"Basal, spinous, supraspinous, follicular and cycling populations. Interferon scores vary within labels. No marker imported solely from this UMAP."
+L3,Fig 3d-f,24,UMAP and module scores,Four gene-named fibroblast groups and an interferon-responsive population. RAMP1 and COL26A1 pairing comes from the text.
+S1,Fig 2a-d,4,UMAP and signature scores,Four clusters. Location scores support papillary and reticular compartments but cannot establish a universal two-class split.
+S1,Fig 3a-b,6,RNA in situ and cell counts,APCDD1 and CTHRC1 distinguish superficial and deeper regions. CCL19 and APOE are shown separately from location.
+S2,Fig 2a-c,5,UMAP and heatmap,"Three groups separate basal, spinous and supraspinous cells. KRT6A, KRT6B and KRT16 are context dependent. KRT1 and KRT10 span layers."
+S2,Fig 4b,8,UMAP labels,"Four fibroblast labels use SFRP2, COL11A1, SFRP4 and RAMP1. These labels alone are not complete classifiers."
+S3,Fig 4B-D,8,"UMAP, dot plot and spatial map",Interfollicular layers are separate from upper hair follicle and inner and outer bulbs. The caption names CDK1 and PCNA for cycling cells.
+T1,Fig 2A-B,4,UMAP and dot plot,KRT1 spans multiple layers. SPRR2E and SLURP1 support supraspinous assignments. Cycling is retained as a state.

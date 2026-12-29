@@ -1,0 +1,310 @@
+label,population,path_id
+B cell,Activated and memory B cells,D53
+B cell,Activated and memory B cells,D54
+B cell,Activated and memory B cells,I3
+B cell,Follicular B signature,I3
+B cell,Memory B cells,I3
+B cell,Naive B cells,I3
+Eccrine gland,Clear cells,D75
+Eccrine gland,Clear cells,W6
+Eccrine gland,Luminal duct,D69
+Eccrine gland,Luminal duct,D73
+Eccrine gland,Luminal duct,W6
+Eccrine gland,Myoepithelial,W6
+Eccrine gland,Myoepithelial,W7
+Eccrine gland,Peripheral duct,W6
+Eccrine gland,Secretory cells,D69
+Eccrine gland,Secretory cells,D72
+Endothelial,Arterial capillary,D9
+Endothelial,Arteriole,D9
+Endothelial,Arteriole,W2
+Endothelial,Blood vascular,D62
+Endothelial,Blood vascular,D64
+Endothelial,Blood vascular,D81
+Endothelial,Blood vascular,D83
+Endothelial,Blood vascular,D9
+Endothelial,Blood vascular,W1
+Endothelial,Capillary C1,D9
+Endothelial,Capillary C2,D9
+Endothelial,Lymphatic,H1
+Endothelial,Lymphatic,I1
+Endothelial,Lymphatic,I2
+Endothelial,Lymphatic,W1
+Endothelial,Lymphatic,W2
+Endothelial,Lymphatic,W3
+Endothelial,Lymphatic / capillary,H1
+Endothelial,Lymphatic / capillary,I1
+Endothelial,Lymphatic / capillary,W2
+Endothelial,Lymphatic / collector,I1
+Endothelial,Lymphatic / collector,W2
+Endothelial,Lymphatic / precollector,I1
+Endothelial,Lymphatic / precollector,W2
+Endothelial,Lymphatic / valve,W2
+Endothelial,Postcapillary venule,D9
+Endothelial,Postcapillary venule / SOD2 positive,D9
+Endothelial,Prevenular capillary,D9
+Endothelial,Venous,D9
+Endothelial,Venous / endo2,D9
+Endothelial,Venule,D9
+Fibroblast,CCL19 positive,D2
+Fibroblast,CCL19 positive,I3
+Fibroblast,CCL19 positive,I4
+Fibroblast,CLDN1 positive,H1
+Fibroblast,CLDN1 positive,I4
+Fibroblast,COL11A1 positive,D31
+Fibroblast,COL11A1 positive,D81
+Fibroblast,COL11A1 positive,H3
+Fibroblast,COL11A1 positive,W8
+Fibroblast,CPE+ fibroblasts,I4
+Fibroblast,CRABP1 / ASPN positive,D81
+Fibroblast,FMO1 positive,I4
+Fibroblast,FMO2 positive,W8
+Fibroblast,FRC-like,I3
+Fibroblast,FRC-like,I4
+Fibroblast,Hair follicle / TNN positive,H3
+Fibroblast,Hair follicle / dermal papilla,H3
+Fibroblast,Hair follicle / dermal sheath,H3
+Fibroblast,Lesional COL6A5 positive,D2
+Fibroblast,Lesional COL6A5 positive,I4
+Fibroblast,Mesenchymal,D32
+Fibroblast,Mesenchymal,W4
+Fibroblast,Mesenchymal,W8
+Fibroblast,Myofibroblast,D40
+Fibroblast,Myofibroblast,D42
+Fibroblast,Myofibroblast,D6
+Fibroblast,Myofibroblast,D64
+Fibroblast,Myofibroblast,D65
+Fibroblast,Myofibroblast,D88
+Fibroblast,Myofibroblast,W8
+Fibroblast,Papillary,D10
+Fibroblast,Papillary,D30
+Fibroblast,Papillary,D35
+Fibroblast,Papillary,W4
+Fibroblast,Papillary,W5
+Fibroblast,Papillary / FAP positive,W3
+Fibroblast,Papillary / FAP positive,W5
+Fibroblast,Perineural fibroblasts,D18
+Fibroblast,Perineural fibroblasts,D21
+Fibroblast,Perineural fibroblasts,W8
+Fibroblast,Perivascular,D6
+Fibroblast,Perivascular,I4
+Fibroblast,Pro-inflammatory,D12
+Fibroblast,Pro-inflammatory,D2
+Fibroblast,Pro-inflammatory,D34
+Fibroblast,Pro-inflammatory,D39
+Fibroblast,Pro-inflammatory,D40
+Fibroblast,Pro-inflammatory,D41
+Fibroblast,Pro-inflammatory,D45
+Fibroblast,Pro-inflammatory,D50
+Fibroblast,Pro-inflammatory,I3
+Fibroblast,Pro-inflammatory,W4
+Fibroblast,RAMP1 positive,W8
+Fibroblast,Reticular,D10
+Fibroblast,Reticular,W4
+Fibroblast,Reticular,W5
+Fibroblast,Reticular / CD90 positive,W7
+Fibroblast,Reticular fibroblasts II,H1
+Fibroblast,SFRP2 / PCOLCE2 positive,D63
+Fibroblast,SFRP2 / WIF1 positive,D63
+Fibroblast,SFRP2 positive,D1
+Fibroblast,SFRP2 positive,D2
+Fibroblast,SFRP2 positive,D63
+Fibroblast,SFRP4 positive,D56
+Fibroblast,SFRP4 positive,D6
+Fibroblast,SFRP4 positive,W8
+Fibroblast,Schwann-like / NGFR positive,D33
+Fibroblast,Schwann-like / NGFR positive,W8
+Fibroblast,Schwann-like / RAMP1 positive,W8
+Fibroblast,TNN positive,H3
+Glandular,CA6 secretory,D69
+Glandular,SCGB1B2P secretory,D69
+Keratinocyte,Basal,D11
+Keratinocyte,Basal,D17
+Keratinocyte,Basal,D22
+Keratinocyte,Basal,D23
+Keratinocyte,Basal,D24
+Keratinocyte,Basal,D35
+Keratinocyte,Basal,D38
+Keratinocyte,Basal,D4
+Keratinocyte,Basal,D58
+Keratinocyte,Basal,D60
+Keratinocyte,Basal,D85
+Keratinocyte,Basal,D87
+Keratinocyte,Basal,D89
+Keratinocyte,Basal,D91
+Keratinocyte,Basal,W1
+Keratinocyte,Basal,W3
+Keratinocyte,Basal,W4
+Keratinocyte,Basal,W5
+Keratinocyte,Basal / BAS-I,D12
+Keratinocyte,Basal / BAS-I,D25
+Keratinocyte,Basal / BAS-I,W4
+Keratinocyte,Basal / BAS-I,W5
+Keratinocyte,Basal / BAS-II,W4
+Keratinocyte,Basal / BAS-II,W5
+Keratinocyte,Basal / BAS-III,W1
+Keratinocyte,Basal / BAS-III,W3
+Keratinocyte,Channel,D4
+Keratinocyte,Channel,D69
+Keratinocyte,Channel,W3
+Keratinocyte,Cornified / KC1,D1
+Keratinocyte,Cornified / KC2,D1
+Keratinocyte,Follicular,D51
+Keratinocyte,Follicular,D94
+Keratinocyte,Follicular,H1
+Keratinocyte,Follicular,H2
+Keratinocyte,Follicular,H3
+Keratinocyte,Follicular,H4
+Keratinocyte,Follicular,H5
+Keratinocyte,Follicular / bulge,H1
+Keratinocyte,Follicular / bulge,H2
+Keratinocyte,Follicular / inner bulb,H3
+Keratinocyte,Follicular / inner bulge-like,H1
+Keratinocyte,Follicular / inner bulge-like,H2
+Keratinocyte,Follicular / inner root sheath,H3
+Keratinocyte,Follicular / matrix and cortex,H3
+Keratinocyte,Follicular / outer bulb,H3
+Keratinocyte,Follicular / outer bulge,H1
+Keratinocyte,Follicular / outer bulge,H2
+Keratinocyte,Follicular / outer root sheath,D96
+Keratinocyte,Follicular / outer root sheath,D98
+Keratinocyte,Follicular / outer root sheath,D99
+Keratinocyte,Follicular / outer root sheath,H1
+Keratinocyte,Follicular / outer root sheath,W3
+Keratinocyte,Follicular / sebaceous interface,D8
+Keratinocyte,Follicular / sebaceous interface,H3
+Keratinocyte,Follicular / upper,D8
+Keratinocyte,Follicular / upper,H1
+Keratinocyte,Granular,D1
+Keratinocyte,Granular,D4
+Keratinocyte,Palmoplantar suprabasal,D72
+Keratinocyte,Palmoplantar suprabasal,D73
+Keratinocyte,Palmoplantar suprabasal,W6
+Keratinocyte,Spinous,D1
+Keratinocyte,Spinous,D17
+Keratinocyte,Spinous,D26
+Keratinocyte,Spinous,D28
+Keratinocyte,Spinous,D93
+Keratinocyte,Spinous,D95
+Keratinocyte,Spinous,W3
+Keratinocyte,Spinous,W4
+Keratinocyte,Supraspinous,D1
+Keratinocyte,Supraspinous,D2
+Keratinocyte,Supraspinous,D27
+Keratinocyte,Supraspinous,D29
+Keratinocyte,Supraspinous,D3
+Keratinocyte,Terminally differentiating / L1,D4
+Keratinocyte,Terminally differentiating / L1,D60
+Lymphoid,Type 2 innate lymphoid cells,D5
+Lymphoid,Type 2 innate lymphoid cells,D80
+Lymphoid,Type 2 innate lymphoid cells,D82
+Melanocyte,Mature melanocytes,D76
+Melanocyte,Mature melanocytes,D77
+Melanocyte,Mature melanocytes,D78
+Melanocyte,Mature melanocytes,D79
+Mural,Pericyte,D6
+Mural,Pericyte,D63
+Mural,Pericyte,D64
+Mural,Pericyte,W7
+Mural,Pericyte / RERGL positive,D64
+Mural,Pericyte / STEAP4 positive,D64
+Mural,Smooth muscle,W7
+Mural,Vascular smooth muscle,D6
+Mural,Vascular smooth muscle,W7
+Myeloid,C1QA-high macrophages,W4
+Myeloid,CD14+ DC3,D12
+Myeloid,CD14+ DC3,D14
+Myeloid,CD14+ DC3,D5
+Myeloid,CD14+ DC3,I1
+Myeloid,CD16+ dendritic cells,I1
+Myeloid,Classical monocytes,D58
+Myeloid,Classical monocytes,D59
+Myeloid,Classical monocytes,D6
+Myeloid,Langerhans cells,D5
+Myeloid,Langerhans cells,D55
+Myeloid,Langerhans cells,D70
+Myeloid,Langerhans cells,D74
+Myeloid,Langerhans cells,I2
+Myeloid,Lipid-associated macrophages,D44
+Myeloid,Lipid-associated macrophages,W4
+Myeloid,Lipid-associated macrophages,W9
+Myeloid,MARCO+ macrophages,D9
+Myeloid,MARCO+ macrophages,W4
+Myeloid,MMP12+ dendritic cells,I1
+Myeloid,MRC1+ macrophages,D6
+Myeloid,MRC1+ macrophages,D65
+Myeloid,MRC1+ macrophages,D66
+Myeloid,MRC1+ macrophages,D90
+Myeloid,Monocyte-derived dendritic cells,I1
+Myeloid,Perivascular macrophages,D6
+Myeloid,Perivascular macrophages,D9
+Myeloid,Perivascular macrophages,W9
+Myeloid,Plasmacytoid DC,D13
+Myeloid,Plasmacytoid DC,D14
+Myeloid,Plasmacytoid DC,D4
+Myeloid,cDC1,D49
+Myeloid,cDC1,I1
+Myeloid,cDC2A,D7
+Myeloid,cDC2A,I1
+Myeloid,cDC2B,D14
+Myeloid,cDC2B,D15
+Myeloid,cDC2B,D40
+Myeloid,cDC2B,D43
+Myeloid,cDC2B,D5
+Myeloid,cDC2B,I1
+Plasma cell,IgA expressing,I3
+Plasma cell,IgG expressing,D54
+Plasma cell,IgG expressing,I3
+Schwann,Follicle-associated precursor,H3
+Schwann,Follicle-associated precursor,W8
+Schwann,Myelin-associated Schwann cells,D67
+Schwann,Myelin-associated Schwann cells,D68
+Sebocyte,Central differentiated / Sebocyte 3,D8
+Sebocyte,Differentiated sebocytes,D46
+Sebocyte,Differentiated sebocytes,D47
+Sebocyte,Differentiated sebocytes,D48
+Sebocyte,Differentiated sebocytes,D8
+Sebocyte,Differentiated sebocytes,D92
+Sebocyte,Early differentiated / Sebocyte 2,D47
+Sebocyte,Early differentiated / Sebocyte 2,D8
+Sebocyte,Sebocyte precursor SGC2,D8
+Sebocyte,Sebocytes SGC3,D8
+Sebocyte,Sebocytes SGC4,D8
+T cell,CD4 T cells,D18
+T cell,CD4 T cells,D19
+T cell,CD4 T cells,D20
+T cell,CD4 T cells,D5
+T cell,CD4 T cells,D61
+T cell,CD4 T cells,D70
+T cell,CD4 T cells,D71
+T cell,CD4 T cells,D8
+T cell,CD8 T cells,D10
+T cell,CD8 T cells,D11
+T cell,CD8 T cells,D3
+T cell,CD8 T cells,D37
+T cell,CD8 T cells,D49
+T cell,CD8 T cells,D52
+T cell,CD8 T cells,D57
+T cell,CD8 T cells,D7
+T cell,CD8 T cells,H4
+T cell,CD8 T cells,H5
+T cell,CXCL13+ CD8 T cells,D7
+T cell,CXCL13+ CD8 T cells,D84
+T cell,CXCL13+ CD8 T cells,D86
+T cell,CXCL13+ CD8 T cells,I3
+T cell,Central memory T cells,I1
+T cell,Effector memory T cells,D3
+T cell,Effector regulatory T cells,H2
+T cell,GZMK+ CD8 T cells,D3
+T cell,GZMK+ CD8 T cells,D36
+T cell,GZMK+ CD8 T cells,D7
+T cell,Gamma delta T cells,D3
+T cell,Naive T cells,D5
+T cell,Naive T cells,D8
+T cell,Regulatory T cells,D51
+T cell,Regulatory T cells,H2
+T cell,Resident memory CD8,D16
+T cell,Resident memory CD8,D3
+T cell,Resident memory CD8,D7
+T cell,Resident memory CD8,D97
+T cell,Tissue-resident memory T cells,D3

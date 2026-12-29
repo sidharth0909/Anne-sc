@@ -1,0 +1,160 @@
+label,symbol,compared_to,matched_types,result
+B cell,CD19,B cells,B cells,overlap
+B cell,CD79A,B cells,B cells,overlap
+B cell,IGKC,B cells,B cells,overlap
+B cell,MS4A1,B cells,B cells,overlap
+B cell,MZB1,B cells,B cells,overlap
+Eccrine gland,AQP5,,,not mapped
+Eccrine gland,CFTR,,,not mapped
+Eccrine gland,DCD,,,not mapped
+Eccrine gland,MUCL1,,,not mapped
+Eccrine gland,PIP,,,not mapped
+Eccrine gland,SCGB2A2,,,not mapped
+Eccrine gland,SLC12A2,,,not mapped
+Endothelial,CCL21,Endothelial cells,,no exact hit
+Endothelial,CDH5,Endothelial cells,Endothelial cells,overlap
+Endothelial,CLDN5,Endothelial cells,Endothelial cells,overlap
+Endothelial,EGFL7,Endothelial cells,Endothelial cells,overlap
+Endothelial,FLT1,Endothelial cells,Endothelial cells,overlap
+Endothelial,LYVE1,Endothelial cells,Endothelial cells,overlap
+Endothelial,PECAM1,Endothelial cells,Endothelial cells,overlap
+Endothelial,PROX1,Endothelial cells,Endothelial cells,overlap
+Endothelial,SELE,Endothelial cells,Endothelial cells,overlap
+Endothelial,SPARCL1,Endothelial cells,Endothelial cells,overlap
+Endothelial,TM4SF1,Endothelial cells,Endothelial cells,overlap
+Endothelial,VWF,Endothelial cells,Endothelial cells,overlap
+Erythroid,HBA1,,,not mapped
+Erythroid,HBA2,,,not mapped
+Erythroid,HBB,,,not mapped
+Fibroblast,APOD,Fibroblasts,,no exact hit
+Fibroblast,CFD,Fibroblasts,,no exact hit
+Fibroblast,COL1A1,Fibroblasts,Fibroblasts,overlap
+Fibroblast,COL1A2,Fibroblasts,Fibroblasts,overlap
+Fibroblast,COL3A1,Fibroblasts,Fibroblasts,overlap
+Fibroblast,DCN,Fibroblasts,Fibroblasts,overlap
+Fibroblast,LUM,Fibroblasts,Fibroblasts,overlap
+Fibroblast,PDGFRA,Fibroblasts,Fibroblasts,overlap
+Fibroblast,THY1,Fibroblasts,Fibroblasts,overlap
+Fibroblast,VIM,Fibroblasts,Fibroblasts,overlap
+Glandular,SCGB1B2P,,,not mapped
+Keratinocyte,DMKN,Keratinocytes,Keratinocytes,overlap
+Keratinocyte,ITGA6,Keratinocytes,,no exact hit
+Keratinocyte,ITGB1,Keratinocytes,,no exact hit
+Keratinocyte,KRT1,Keratinocytes,Keratinocytes,overlap
+Keratinocyte,KRT10,Keratinocytes,Keratinocytes,overlap
+Keratinocyte,KRT14,Keratinocytes,Keratinocytes,overlap
+Keratinocyte,KRT2,Keratinocytes,,no exact hit
+Keratinocyte,KRT5,Keratinocytes,Keratinocytes,overlap
+Keratinocyte,KRT6A,Keratinocytes,,no exact hit
+Keratinocyte,KRTDAP,Keratinocytes,,no exact hit
+Keratinocyte,LY6D,Keratinocytes,,no exact hit
+Keratinocyte,SBSN,Keratinocytes,Keratinocytes,overlap
+Keratinocyte,TP63,Keratinocytes,,no exact hit
+Lymphoid,CD3D,,,not mapped
+Lymphoid,CD3E,,,not mapped
+Lymphoid,IL7R,,,not mapped
+Lymphoid,TRAC,,,not mapped
+Lymphoid,TRBC2,,,not mapped
+Lymphoid,ZAP70,,,not mapped
+Mast,CMA1,Mast cells,Mast cells,overlap
+Mast,CPA3,Mast cells,Mast cells,overlap
+Mast,CTSG,Mast cells,Mast cells,overlap
+Mast,GATA2,Mast cells,,no exact hit
+Mast,HDC,Mast cells,Mast cells,overlap
+Mast,IL33R,Mast cells,,no exact hit
+Mast,KIT,Mast cells,Mast cells,overlap
+Mast,MAOB,Mast cells,Mast cells,overlap
+Mast,MS4A2,Mast cells,Mast cells,overlap
+Mast,RAB27B,Mast cells,Mast cells,overlap
+Mast,RGS13,Mast cells,Mast cells,overlap
+Mast,TPSAB1,Mast cells,Mast cells,overlap
+Mast,TPSB2,Mast cells,Mast cells,overlap
+Mast,VWA5A,Mast cells,Mast cells,overlap
+Melanocyte,DCT,Melanocytes,Melanocytes,overlap
+Melanocyte,KIT,Melanocytes,,no exact hit
+Melanocyte,MC1R,Melanocytes,Melanocytes,overlap
+Melanocyte,MLANA,Melanocytes,Melanocytes,overlap
+Melanocyte,OCA2,Melanocytes,,no exact hit
+Melanocyte,PMEL,Melanocytes,Melanocytes,overlap
+Melanocyte,TYR,Melanocytes,Melanocytes,overlap
+Melanocyte,TYRP1,Melanocytes,Melanocytes,overlap
+Mural,ACTA2,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,overlap
+Mural,DES,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,Smooth muscle cells;Pericytes,overlap
+Mural,ITGA7,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,,no exact hit
+Mural,MYH11,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,Smooth muscle cells;Vascular smooth muscle cells,overlap
+Mural,MYL9,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,Smooth muscle cells,overlap
+Mural,PDGFRB,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,Pericytes;Vascular smooth muscle cells,overlap
+Mural,RGS5,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,Smooth muscle cells;Pericytes,overlap
+Mural,TAGLN,Smooth muscle cells;Pericytes;Vascular smooth muscle cells,Smooth muscle cells,overlap
+Muscle,DES,,,not mapped
+Muscle,ITGA8,,,not mapped
+Muscle,MYH11,,,not mapped
+Muscle,NPNT,,,not mapped
+Muscle,RERGL,,,not mapped
+Muscle,RGS5,,,not mapped
+Muscle,TAGLN,,,not mapped
+Myeloid,AIF1,Macrophages;Dendritic cells;Monocytes,Macrophages;Dendritic cells,overlap
+Myeloid,C1QB,Macrophages;Dendritic cells;Monocytes,,no exact hit
+Myeloid,C1QC,Macrophages;Dendritic cells;Monocytes,,no exact hit
+Myeloid,CD14,Macrophages;Dendritic cells;Monocytes,Macrophages;Dendritic cells;Monocytes,overlap
+Myeloid,CD163,Macrophages;Dendritic cells;Monocytes,Macrophages;Dendritic cells;Monocytes,overlap
+Myeloid,CD1C,Macrophages;Dendritic cells;Monocytes,Dendritic cells,overlap
+Myeloid,CD68,Macrophages;Dendritic cells;Monocytes,Macrophages;Monocytes,overlap
+Myeloid,CD74,Macrophages;Dendritic cells;Monocytes,Macrophages,overlap
+Myeloid,CEBPB,Macrophages;Dendritic cells;Monocytes,Monocytes,overlap
+Myeloid,CLEC10A,Macrophages;Dendritic cells;Monocytes,Macrophages;Dendritic cells,overlap
+Myeloid,CSF1R,Macrophages;Dendritic cells;Monocytes,Macrophages;Monocytes,overlap
+Myeloid,FCER1A,Macrophages;Dendritic cells;Monocytes,Dendritic cells,overlap
+Myeloid,FCER1G,Macrophages;Dendritic cells;Monocytes,,no exact hit
+Myeloid,HLA-DPB1,Macrophages;Dendritic cells;Monocytes,Dendritic cells,overlap
+Myeloid,HLA-DRA,Macrophages;Dendritic cells;Monocytes,Dendritic cells;Monocytes,overlap
+Myeloid,IL1B,Macrophages;Dendritic cells;Monocytes,Macrophages;Monocytes,overlap
+Myeloid,ITGAM,Macrophages;Dendritic cells;Monocytes,Macrophages;Dendritic cells;Monocytes,overlap
+Myeloid,ITGAX,Macrophages;Dendritic cells;Monocytes,Macrophages;Dendritic cells;Monocytes,overlap
+Myeloid,LYZ,Macrophages;Dendritic cells;Monocytes,Dendritic cells;Monocytes,overlap
+Myeloid,MRC1,Macrophages;Dendritic cells;Monocytes,Macrophages;Monocytes,overlap
+Myeloid,MS4A7,Macrophages;Dendritic cells;Monocytes,Macrophages;Monocytes,overlap
+Myeloid,SERPINA1,Macrophages;Dendritic cells;Monocytes,Dendritic cells;Monocytes,overlap
+NK cell,GNLY,NK cells,NK cells,overlap
+NK cell,KIR2DL4,NK cells,,no exact hit
+NK cell,KLRC1,NK cells,NK cells,overlap
+NK cell,KLRC3,NK cells,,no exact hit
+NK cell,KLRD1,NK cells,NK cells,overlap
+NK cell,KLRF1,NK cells,NK cells,overlap
+NK cell,NCAM1,NK cells,,no exact hit
+NK cell,NKG7,NK cells,NK cells,overlap
+NK cell,XCL2,NK cells,NK cells,overlap
+Nerve-associated,CDH19,,,not mapped
+Nerve-associated,MPZ,,,not mapped
+Nerve-associated,PLP1,,,not mapped
+Nerve-associated,S100B,,,not mapped
+Plasma cell,CD38,Plasma cells,Plasma cells,overlap
+Plasma cell,IGHG1,Plasma cells,Plasma cells,overlap
+Plasma cell,IGKC,Plasma cells,Plasma cells,overlap
+Plasma cell,IGLC1,Plasma cells,,no exact hit
+Plasma cell,IGLC2,Plasma cells,Plasma cells,overlap
+Plasma cell,JCHAIN,Plasma cells,Plasma cells,overlap
+Plasma cell,MZB1,Plasma cells,Plasma cells,overlap
+Plasma cell,TNFRSF17,Plasma cells,Plasma cells,overlap
+Schwann,CDH19,Schwann cells,,no exact hit
+Schwann,MPZ,Schwann cells,Schwann cells,overlap
+Schwann,NCAM1,Schwann cells,,no exact hit
+Schwann,NES,Schwann cells,,no exact hit
+Schwann,NRXN1,Schwann cells,,no exact hit
+Schwann,PLP1,Schwann cells,Schwann cells,overlap
+Schwann,S100B,Schwann cells,Schwann cells,overlap
+Schwann,SOX10,Schwann cells,Schwann cells,overlap
+Sebocyte,AWAT2,,,not mapped
+Sebocyte,FASN,,,not mapped
+Sebocyte,MGST1,,,not mapped
+Sweat gland,AQP5,,,not mapped
+Sweat gland,DCD,,,not mapped
+Sweat gland,KRT19,,,not mapped
+Sweat gland,SCGB2A2,,,not mapped
+Sweat gland,SNORC,,,not mapped
+T cell,CD3D,T cells,T cells,overlap
+T cell,CD3E,T cells,T cells,overlap
+T cell,CD3G,T cells,T cells,overlap
+T cell,CD5,T cells,,no exact hit
+T cell,LCK,T cells,T cells,overlap
+T cell,TRAC,T cells,T cells,overlap

@@ -1,0 +1,310 @@
+R01|subtype|Results, mononuclear phagocytes and Fig 3, Mac1|Myeloid|MARCO+ macrophages|C1QB C1QC CD163 MARCO|RNA
+R01|state|Results, mononuclear phagocytes and Fig 3, Mac2|Myeloid|Mac2 developmental program|F13A1 NR4A1 NR4A2 KLF4|RNA
+R01|state|Results, VE3 and leukocyte recruitment, Fig 4|Endothelial|VE3 inflammatory venular program|ACKR1 IL6 IL33 SELE ICAM1|RNA
+R01|state|Results, Fb2 chemokines in AD and psoriasis|Fibroblast|Lesional chemokines|CCL19 CXCL12|RNA
+R02|subtype|Table 1 and Fig 3A, bulge versus sub-bulge ORS|Keratinocyte|Follicular / bulge|KRT15 FZD1 FST DKK3 WIF1 PHLDA1|Regional RNA and protein
+R03|subtype|Results, index-sorted clusters 5 to 7, CD88 negative gate|Myeloid|CD14+ DC3|CD14 CD1C|Protein
+R03|subtype|Results, cDC1 cluster 1|Myeloid|cDC1|XCR1|RNA
+R03|subtype|Results, MIX annotation and Fig 4d-e|Myeloid|MARCO+ macrophages|MARCO F13A1 C1QB C1QC|RNA
+R03|subtype|Fig 4d-e, TREM2 macrophages and lipid genes|Myeloid|Lipid-associated macrophages|TREM2 LIPA|RNA
+R03|state|Results, lesional psoriasis CD14 positive DC3|Myeloid|Inflammatory DC3 cytokines|IL1B IL23A|RNA
+R04|subtype|Fig 1C-D, Tcm and naive populations share these transcripts|T cell|Central memory T cells|CCR7 SELL KLF2|RNA
+R04|subtype|Fig 1C-D, naive cells distinguished by CD45RA protein|T cell|Naive T cells|CCR7 SELL KLF2|RNA
+R04|subtype|Fig 1C-D, Trm1 to Trm3|T cell|Tissue-resident memory T cells|ITGAE CXCR6|RNA
+R04|subtype|Fig 1C, three Treg clusters|T cell|Regulatory T cells|FOXP3 TIGIT CTLA4 IL2RA IKZF2|RNA
+R04|subtype|Fig 1C, cytotoxic clusters|T cell|CD8 T cells|CD8A CD8B|RNA
+R04|state|Fig 1C, cytotoxic CD8 clusters|T cell|Cytotoxic program|GZMB NKG7 CCL5|RNA
+R04|subtype|Fig 1C-D, LC1 to LC3|Myeloid|Langerhans cells|CD207 EPCAM|RNA
+R04|state|Fig 1C, migratory DC population|Myeloid|Mature migratory DC|FSCN1 LAMP3 CCR7|RNA
+R04|subtype|Fig 1C, minor plasma population|Plasma cell|IgG expressing|IGHG1 IGHG4|RNA
+R05|identity|Fig 1B, epidermal cell clusters|Keratinocyte|Keratinocytes|KRT1 KRT2 KRT5|RNA
+R05|identity|Fig 1B, epidermal cell clusters|Melanocyte|Melanocytes|TYR DCT KIT|RNA
+R05|subtype|Fig 1B, KRT-B1 and KRT-B2|Keratinocyte|Basal|KRT5 KRT14|RNA
+R05|subtype|Fig 1B, KRT-SP|Keratinocyte|Spinous|KRT1 KRT10|RNA
+R05|subtype|Fig 1B, KRT-GR|Keratinocyte|Granular|KRT2 KLK11|RNA
+R05|subtype|Fig 1B, Langerin-positive dendritic cells|Myeloid|Langerhans cells|CD207 CD1A|RNA
+R05|subtype|Fig 1C, two CD4 populations|T cell|CD4 T cells|CD4|RNA
+R05|subtype|Fig 1C, FOXP3-high cluster with signature check|T cell|Regulatory T cells|CD4 FOXP3|RNA
+R06|subtype|Fig 2, candidate resident cluster 2|T cell|Resident memory CD8|CD69 RUNX3 NR4A2 NR4A3|RNA
+R06|subtype|Fig 2, cytotoxic cluster 0|T cell|GZMK+ CD8 T cells|GZMA GZMK KLRG1|RNA
+R06|state|Fig 2C, Tc17 cluster 6|T cell|Tc17 cytokines|IL17A IL17F|RNA
+R07|subtype|Results, human papillary dermis expression profiling, Fig 2|Fibroblast|Papillary|COL6A5 WIF1 APCDD1 AXIN2|Regional RNA
+R07|subtype|Fig 3i-j, lower reticular dermis and hypodermis|Fibroblast|Reticular|CD36|Protein
+R07|subtype|Fig 4j, vessel-associated cells|Mural|Pericyte|RGS5|Protein
+R07|caution|Fig 4i, diffuse dermal staining|Fibroblast|Shared dermal expression|MFAP5|Protein
+R09|subtype|Results, epidermal CD103 and CD49a positive subset|T cell|Resident memory CD8|ITGAE ITGA1|Protein
+R10|subtype|Results, adult skin and Fig 3A, subset coexpresses CD103|T cell|Tissue-resident memory T cells|CD69 ITGAE|Protein
+R10|subtype|Results, adult skin central memory population and Fig 1K|T cell|Central memory T cells|CCR7 SELL|Protein
+R11|subtype|Fig 1D, clusters 4 and 10|T cell|Regulatory T cells|FOXP3 CTLA4 ICOS CD27|RNA
+R11|subtype|Fig 1D, clusters 2 and 8|T cell|Resident memory CD8|ZNF683 XCL1|RNA
+R11|subtype|Fig 1D, cluster 3|T cell|GZMK+ CD8 T cells|GZMK IFNG CCL4 CCL5|RNA
+K02|identity|Results Fig 2C and S1C, En|Endothelial|Endothelial cells|PECAM1 SPARCL1|Human skin scRNA-seq
+K02|identity|Results Fig 2C and S1C, Fib|Fibroblast|Fibroblasts|APOD CFD THY1 COL1A1|Human skin scRNA-seq
+K02|identity|Results Fig 2C and S1C, Me|Melanocyte|Melanocytes|DCT MLANA|Human skin scRNA-seq
+K02|identity|Results Fig 2C and S1C, Ma|Mast|Mast cells|TPSAB1 KIT|Human skin scRNA-seq
+K02|identity|Results Fig 2C and S1C, TC|T cell|T cells|CD3D|Human skin scRNA-seq
+K02|identity|Results Fig 2C and S1C, DM pooled dendritic and macrophage group|Myeloid|Dendritic cells and macrophages|CD74 CD1C ITGAM ITGAX MRC1|Human skin scRNA-seq
+K02|subtype|Fig 5A-B and S4E, DP|Fibroblast|Hair follicle / dermal papilla|CRABP1 BMP7 RUNX3 ALX4 PTCH1 VCAN|Human skin scRNA-seq
+K02|subtype|Fig 5A-B and S4E, DS|Fibroblast|Hair follicle / dermal sheath|THY1 COL11A1|Human skin scRNA-seq
+F03|subtype|Fig 2b and Extended Data Fig 4d, F4 isthmus|Fibroblast|Hair follicle / TNN positive|MKX TNMD|Human skin scRNA-seq
+S3|subtype|Fig 3A and Results, APOD-positive group near vessels|Fibroblast|Perivascular|APOD|Human skin spatial mapping
+F07|subtype|Results and Supplementary Tables 2 and 3, pericytes|Mural|Pericyte|RGS5 TPM1 TPM2 CNN1 CALD1|Human skin scRNA-seq
+F07|identity|Results and Supplementary Tables 2 and 3, endothelial|Endothelial|Endothelial cells|VWF CLDN5 CDH5|Human skin scRNA-seq
+F07|identity|Results and Supplementary Tables 2 and 3, arrector pili smooth muscle|Muscle|Arrector pili smooth muscle|DES ITGA8 NPNT|Human skin scRNA-seq
+F07|caution|Results, Supplementary Fig 1, shared expression|Fibroblast|Limited specificity|VIM S100A4|Human skin scRNA-seq
+E02|subtype|Fig 1B-C, venous BEC markers in fetal and juvenile skin|Endothelial|Venous|NRP2 EPHB4 NR2F2|Human skin scRNA-seq
+E02|subtype|Fig 1B, lymphatic marker set in developing skin|Endothelial|Lymphatic|TFPI|Human skin scRNA-seq
+K06|subtype|Fig 1d-e, shared across BAS-I to IV|Keratinocyte|Basal|KRT14 KRT5 CDH3|Human skin scRNA-seq
+K06|subtype|Results defining BAS-II before Fig 2h-i, RNA|Keratinocyte|Basal / BAS-II|HELLS UHRF1|Human skin scRNA-seq
+K06|subtype|Fig 1d-e, SPN shared with GRN|Keratinocyte|Spinous|KRT1 KRT10 DSG1 CDH1|Human skin scRNA-seq
+K06|subtype|Fig 1d-e, continued expression in GRN|Keratinocyte|Granular|KRT1 KRT10 DSG1 CDH1|Human skin scRNA-seq
+AD2|subtype|Fig 2a-c, KC1|Keratinocyte|Basal|KRT15 COL17A1|Human skin scRNA-seq
+AD2|subtype|Fig 2a-c, KC3|Keratinocyte|Spinous|KRT1 KRT10|Human skin scRNA-seq
+AD2|subtype|Fig 2a-c, KC4 and KC5 respectively|Keratinocyte|Granular|KRT2 DSC1 CNFN KLK7|Human skin scRNA-seq
+AD2|subtype|Fig 2a-c, cornified KC1|Keratinocyte|Cornified / KC1|SPRR2A SPRR2B|Human skin scRNA-seq
+AD2|subtype|Fig 2a-c, cornified KC2|Keratinocyte|Cornified / KC2|IL37 PSORS1C2 LCE1B|Human skin scRNA-seq
+AD2|state|Fig 2a-c, cycling KC|Keratinocyte|Cycling|UBE2C TOP2A|Human skin scRNA-seq
+AD2|subtype|Fig 3a-b and Supplementary Fig 9a, LDC|Myeloid|Langerhans cells|CD207 FCGBP|Human skin scRNA-seq
+AD2|subtype|Fig 3a-b, DC1|Myeloid|cDC1|CLEC9A XCR1|Human skin scRNA-seq
+AD2|subtype|Fig 3a-b, MMP12-positive DCs|Myeloid|MMP12+ dendritic cells|CD1B RAB7B|Human skin scRNA-seq
+AD2|subtype|Fig 3a-b, SPP1-positive macrophages|Myeloid|Lipid-associated macrophages|SPP1 LPL|Human skin scRNA-seq
+AD2|subtype|Fig 3a-b, multiple C1QA-high macrophage subsets|Myeloid|C1QA-high macrophages|C1QA MS4A7 MAF CCL18 CCL13|Human skin scRNA-seq
+AD2|state|Fig 3a-b, mmDCs|Myeloid|Mature migratory DC|LAMP3 CCR7|Human skin scRNA-seq
+AD2|identity|Fig 4a-b, CD3D-negative NK cells|NK cell|NK cells|KLRD1 KLRF1 GNLY|Human skin scRNA-seq
+AD2|identity|Fig 4a-b, naive and memory cells|B cell|B cells|MS4A1 CD79A|Human skin scRNA-seq
+AD2|identity|Fig 4a-b, IgA or IgG plasma cells|Plasma cell|Plasma cells|JCHAIN MZB1 TNFRSF17|Human skin scRNA-seq
+AD2|subtype|Fig 4a-b, regulatory T cells|T cell|Regulatory T cells|CTLA4 TIGIT FOXP3 CCR8|Human skin scRNA-seq
+AD2|subtype|Fig 4a-b, cytotoxic CD8A-positive|T cell|GZMK+ CD8 T cells|CD8A CCL5 GZMK|Human skin scRNA-seq
+AD2|subtype|Fig 4a-b, gamma delta lymphocytes|T cell|Gamma delta T cells|TRGC2 FXYD2 ZNF683|Human skin scRNA-seq
+S2|subtype|Fig 5a-b and Supplementary Data 14, cluster 6|T cell|Gamma delta T cells|TRDC FCER1G TYROBP|Human skin scRNA-seq
+S2|subtype|Fig 5a-b and Supplementary Data 14, clusters 0 and 7|T cell|Naive T cells|RGCC CCR7 IL7R|Human skin scRNA-seq
+S2|subtype|Fig 5a-b and Supplementary Data 14, cluster 3|T cell|Regulatory T cells|FOXP3 TIGIT|Human skin scRNA-seq
+S2|state|Fig 5a-b, clusters 1 and 2|T cell|Stress program|DNAJB1 HSPA1A HSPH1|Human skin scRNA-seq
+S2|state|Fig 5a-b, cluster 8|T cell|Interferon response|IFI6 MX1 IFIT3|Human skin scRNA-seq
+R05|identity|Fig 4B, NK receptor expression|NK cell|NK cells|KLRC1 KIR2DL4|Human skin scRNA-seq
+R05|identity|Fig 4B, T-cell receptor panel|T cell|T cells|CD5|Human skin scRNA-seq
+M02|subtype|Results, cluster 5|Fibroblast|Papillary|LUM COL18A1 APCDD1 PTGDS|Human skin scRNA-seq
+M02|subtype|Results, clusters 13 and 16 respectively|Fibroblast|Reticular|MFAP5 CTHRC1|Human skin scRNA-seq
+M02|subtype|Results, clusters 1 and 4|Endothelial|Blood vascular|SELE VWF PECAM1 CD34 CLDN5|Human skin scRNA-seq
+M02|subtype|Results, cluster 24|Endothelial|Lymphatic|CLDN5 LYVE1 PROX1 CCL21|Human skin scRNA-seq
+M02|identity|Results, cluster 19|Mast|Mast cells|CPA3 KIT|Human skin scRNA-seq
+M02|identity|Results, cluster 23|Melanocyte|Melanocytes|TYR DCT|Human skin scRNA-seq
+M02|caution|Results, clusters 8, 12, 18 and 14|Sweat gland|Shared glandular expression|KRT7|Human skin scRNA-seq
+B02|identity|Results, Supplemental Fig 2A, B cell selection|B cell|B cells|MS4A1|Human skin scRNA-seq
+G05|subtype|Fig 3B, early differentiation|Sebocyte|Early differentiated / Sebocyte 2|FASN AWAT2 ACACA FA2H SRD5A1|Human spatial transcriptomics
+G05|subtype|Fig 3B, central gland|Sebocyte|Central differentiated / Sebocyte 3|AWAT1 SCD ELOVL4 RORA MAP1LC3B|Human spatial transcriptomics
+F10|state|Abstract, lesional AD, LAMP3-positive DCs|Myeloid|Mature migratory DC|LAMP3 CCR7|Human skin scRNA-seq
+S1|subtype|Table 1, higher versus other clusters, WISP2 mapped to CCN5|Fibroblast|Reticular|CCN5 SLPI MFAP5 TSPAN8|Human skin scRNA-seq
+S1|subtype|Table 1, higher versus other clusters|Fibroblast|Papillary|ID1 COL18A1 PTGDS|Human skin scRNA-seq
+S1|subtype|Table 1, higher versus other clusters|Fibroblast|Pro-inflammatory|CXCL2 CXCL3 EFEMP1|Human skin scRNA-seq
+S1|subtype|Table 1, higher versus other clusters|Fibroblast|Mesenchymal|POSTN GPC3 TNN SFRP1|Human skin scRNA-seq
+R04|identity|Fig 1C, RNA cluster with Fig 1D surface support|B cell|B cells|CD19|Human skin scRNA-seq
+R04|identity|Fig 1C, skin mast cell cluster|Mast|Mast cells|TPSAB1 TPSB2|Human skin scRNA-seq
+PM37210042|state|Abstract, higher in lesions versus AD and healthy skin|Fibroblast|Prurigo neuromedin signal|NMB|Human skin scRNA-seq
+PM37210042|state|Abstract, lesional CXCL14-negative papillary group|Fibroblast|Prurigo papillary response|IL24|Human skin scRNA-seq
+PM37506977|state|Supplemental Fig 5A D E, inflammatory cluster 3|Keratinocyte|Inflammatory keratinocytes|KRT16 S100A8 S100A9 IFI27 IFITM3 PYCARD|Human skin scRNA-seq
+PM38246584|state|Abstract, increased in lesions versus nonlesional skin|Fibroblast|Prurigo remodeling|WNT5A POSTN|Human skin scRNA-seq
+PM42845230|caution|Supplementary Fig S3A-B, limited Schwann overlap|Nerve-associated|Unresolved neuronal-like group|NRXN1 SCN7A|Human skin scRNA-seq reanalysis
+PM40516577|identity|Fig 1C|Fibroblast|Fibroblasts|COL1A1 COL1A2 DCN|Human skin snRNA-seq
+PM40516577|identity|Fig 1C, T-lineage biased lymphoid cluster|Lymphoid|Lymphoid cells|TRAC TRBC2 ZAP70|Human skin snRNA-seq
+PM40516577|identity|Fig 1C|Keratinocyte|Keratinocytes|KRT14 KRT1|Human skin snRNA-seq
+PM40516577|identity|Fig 1C|Myeloid|Myeloid cells|ITGAX CD163 LYZ|Human skin snRNA-seq
+PM40516577|identity|Fig 1C|Endothelial|Vascular endothelial cells|EGFL7 VWF CDH5|Human skin snRNA-seq
+PM40516577|identity|Fig 1C|Plasma cell|Plasma cells|IGKC IGHG1 IGLC2|Human skin snRNA-seq
+PM40516577|identity|Fig 1C, pooled smooth muscle and pericytes|Mural|Mural cells|ITGA7 MYH11 ACTA2|Human skin snRNA-seq
+PM40516577|identity|Fig 1C|Eccrine gland|Eccrine gland cells|DCD SCGB2A2 SLC12A2|Human skin snRNA-seq
+PM40516577|identity|Fig 1C and Fig E2C|Mast|Mast cells|TPSAB1 HDC CTSG|Human skin snRNA-seq
+PM40516577|identity|Fig 1C|Melanocyte|Melanocytes|DCT TYRP1 PMEL|Human skin snRNA-seq
+PM40516577|subtype|Fig 1C, lymphatic nuclei|Endothelial|Lymphatic|CCL21 FLT4 PROX1|Human skin snRNA-seq
+PM40516577|subtype|Fig 1C, pDC nuclei|Myeloid|Plasmacytoid DC|NIBAN3 CLEC4C IRF8|Human skin snRNA-seq
+PM40516577|state|Fig 6D-L, proximal versus distal dermis|Fibroblast|Neutrophil proximal|CXCL1 CCL19 CXCL5|Human spatial RNA
+PM40516577|state|Fig 6D-L, distal versus proximal dermis|Fibroblast|Neutrophil distal|CXCL12 MIF IFITM3|Human spatial RNA
+PM40886965|identity|Fig 3b-d and Supplementary Table S3|Melanocyte|Melanocytes|PMEL|Human skin scRNA-seq
+PM40886965|identity|Fig 3b-d and Supplementary Table S3|Endothelial|Endothelial cells|CLDN5|Human skin scRNA-seq
+PM40886965|identity|Fig 3b-d and Supplementary Table S3|Fibroblast|Fibroblasts|PDGFRA|Human skin scRNA-seq
+PM40886965|identity|Fig 3b-d and Supplementary Table S3, pooled smooth muscle and pericytes|Mural|Mural cells|ACTA2|Human skin scRNA-seq
+PM40886965|subtype|Fig 5c and 5e, Supplementary Table S5, highest in secretory FB3 versus other fibroblasts|Fibroblast|Papillary|RSPO1 APCDD1 AXIN2 COL6A5 COL18A1|Human skin scRNA-seq
+PM40886965|state|Fig 3j-k, increased in lesional basal stem cells versus nonlesional|Keratinocyte|Vulvar basal stress response|LTBP1 THBS2|Human skin scRNA-seq
+PM40886965|state|Fig 3j-k, increased in multiple lesional groups versus nonlesional|Keratinocyte|Vulvar lesion response|S100A7 S100A8 S100A9 FABP5|Human skin scRNA-seq
+PM40886965|state|Fig 7b-c, higher in lesions versus nonlesional|Melanocyte|Interferon response|IFI27 IFITM1 IFITM2 IFITM3 IFI6 HLA-B HLA-C HLA-F HLA-DPB1 HLA-DRA|Human skin scRNA-seq
+PM41711590|state|Fig 3A-B, C01 group more abundant in lesions versus self-control|T cell|Vulvar cytotoxic C01|GZMB GZMK|Human skin scRNA-seq
+PM41711590|state|Fig 3A-B, C05 group more abundant in lesions versus self-control|T cell|Vulvar cytotoxic C05|GNLY XCL1|Human skin scRNA-seq
+PM41711590|caution|Fig 3E, increased relative abundance in lesions, check immune contamination|Melanocyte|Mixed immune transcripts|CD74 IGKC|Human skin scRNA-seq
+R04|subtype|Fig 1C-D, small ILC2 cluster in KLRB1-positive group|Lymphoid|Type 2 innate lymphoid cells|KLRB1 GATA3 PTGDR2|Human skin scRNA-seq
+R04|subtype|Fig 1C, Mono versus other monocyte groups|Myeloid|Classical monocytes|CD14 S100A9|Human skin scRNA-seq
+R04|subtype|Fig 1C, moDC1-3 within monocyte-associated populations|Myeloid|Monocyte-derived dendritic cells|MS4A7 LYZ SERPINA1 HLA-DRA HLA-DRB1|Human skin scRNA-seq
+R04|subtype|Fig 1C, eTreg1 and eTreg2 within regulatory cells|T cell|Effector regulatory T cells|TNFRSF18 PRDM1|Human skin scRNA-seq
+R04|identity|Fig 1C, four macrophage groups|Myeloid|Macrophages|CD68 CEBPB FCER1G|Human skin scRNA-seq
+R04|identity|Fig 1C, five monocyte and monocyte-derived groups|Myeloid|Monocyte-lineage populations|MS4A7 LYZ SERPINA1|Human skin scRNA-seq
+R04|state|Fig 1C, InfMono inflammatory group|Myeloid|Inflammatory monocyte program|IL1B IL23A CXCL3|Human skin scRNA-seq
+R04|state|Fig 1C, CTLac group|T cell|Activated cytotoxic program|TNFRSF4 TNFRSF18 CD96|Human skin scRNA-seq
+R04|state|Fig 1C, CTLex group|T cell|Exhaustion-associated program|PDCD1 LAG3|Human skin scRNA-seq
+PM37372943|identity|Fig S1D, skin cluster assignments|Fibroblast|Fibroblasts|COL1A1 COL1A2 PDGFRA|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|Keratinocyte|Keratinocytes|KRT1 KRT14 KRT5|Human skin scRNA-seq
+PM37372943|subtype|Results following Fig S1D, skin clusters|Mural|Pericyte|RGS5 CSPG4 PDGFRB|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|T cell|T cells|CD3D CD3E|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|Myeloid|Macrophages|CD163 AIF1|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|Myeloid|Dendritic cells|CD1C FCER1A|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|Melanocyte|Melanocytes|PMEL|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|B cell|B cells|MS4A1|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|Mast|Mast cells|TPSAB1|Human skin scRNA-seq
+PM37372943|identity|Results following Fig S1D, skin clusters|Eccrine gland|Eccrine cells|AQP5 DCD|Human skin scRNA-seq
+PM37372943|subtype|Results following Fig S1D, skin clusters|Endothelial|Lymphatic|LYVE1|Human skin scRNA-seq
+PM37372943|subtype|Fig 2, cluster 1 high among fibroblasts|Fibroblast|CCL19 positive|CCL19 APOE|Human skin scRNA-seq
+PM37372943|subtype|Fig 2, cluster 2 high among fibroblasts|Fibroblast|SFRP2 positive|SFRP2 WIF1|Human skin scRNA-seq
+PM37372943|subtype|Fig 2, cluster 5 among fibroblasts|Fibroblast|Hair follicle / dermal papilla|COCH CRABP1|Human skin scRNA-seq
+PM37372943|subtype|Fig 2, cluster 7 among fibroblasts|Fibroblast|Hair follicle / dermal sheath|DPEP1 COL11A1|Human skin scRNA-seq
+PM37372943|subtype|Fig 2 and Fig 4D, myofibroblast-like cluster 8|Fibroblast|SFRP4 positive|SFRP4 PRSS23 MFAP5 ADAM12|Human skin scRNA-seq
+PM37372943|state|Fig 2, inflammatory cluster 6|Fibroblast|Inflammatory fibroblasts|CXCL2 IRF1|Human skin scRNA-seq
+PM37372943|state|Fig 6C, chemokine-rich subset of cluster 0|Fibroblast|Interferon response|CXCL9 CXCL10 CXCL11|Human skin scRNA-seq
+PM37471168|subtype|Fig 5A, high in COL8A1 group versus CXCL9 group|Fibroblast|Myofibroblast|COL8A1 ACTA2 COL1A1 PRSS23|Human skin scRNA-seq
+PM37471168|state|Fig 5A, increased in CXCL9 group versus COL8A1 group|Fibroblast|Inflammatory fibroblasts|CXCL9 CD74 HLA-DRA CCL2|Human skin scRNA-seq
+R04|identity|Fig 1C, Mac1 and Mac3 complement-rich macrophages|Myeloid|Mac1 and Mac3|C1QB C1QC CD163|Human skin scRNA-seq
+R04|state|Fig 1C, Mac2 activation-associated transcripts|Myeloid|Mac2 activation|NR4A1 NR4A2 KLF4|Human skin scRNA-seq
+R04|state|Fig 1C, shared NK and ILC/NK cytotoxic program|NK cell|Shared cytotoxic program|KLRD1 GNLY PRF1 GZMB|Human skin scRNA-seq
+PM35867799|identity|Fig S3b, nonlesional skin only|Eccrine gland|Eccrine cells|MUCL1 DCD|Human skin scRNA-seq
+PM35867799|identity|Fig S4f-j, endothelial clusters|Endothelial|Endothelial cells|PECAM1 CDH5|Human skin scRNA-seq
+PM35867799|identity|Results, CD1c DC markers versus candidate monocytes|Myeloid|CD1c dendritic cells|CD1C CLEC10A|Human skin scRNA-seq
+PM35867799|subtype|Fig S3a-b, epidermal layers|Keratinocyte|Basal|KRT5 KRT14|Human skin scRNA-seq
+PM35867799|subtype|Fig S3a-b, epidermal layers|Keratinocyte|Spinous|KRT1 KRT10|Human skin scRNA-seq
+PM35867799|subtype|Fig S3a-b, epidermal layers|Keratinocyte|Granular|FLG KRT2|Human skin scRNA-seq
+PM35867799|state|Fig S3b, lesional hair follicle cluster|Keratinocyte|Reactive follicular keratins|KRT6B KRT6C|Human skin scRNA-seq
+PM35867799|subtype|Fig S4a-e, fibroblast subcluster 5|Fibroblast|CCL19 positive|CCL19|Human skin scRNA-seq
+PM35867799|subtype|Fig 2a, TREM2 versus other macrophage groups|Myeloid|Lipid-associated macrophages|TREM2 APOE SPP1 GPNMB CTSD|Human skin scRNA-seq
+PM35867799|subtype|Results, TREM2 macrophage markers versus candidate monocytes|Myeloid|Lipid-associated macrophages|APOC1|Human skin scRNA-seq
+PM35867799|state|Results, eight lipid metabolism genes shared across TREM2 studies|Myeloid|Macrophage lipid metabolism|CTSB LPL LGALS3 LIPA NPC2|Human skin scRNA-seq
+PM35171653|state|Fig 1D, lesional F1 high versus other subsets|Fibroblast|Matrix remodeling|MMP1 MMP3|Human skin scRNA-seq
+PM35171653|state|Fig 1D, nonlesional F0 high versus other subsets|Fibroblast|Adipogenic response|LEPR|Human skin scRNA-seq
+G05|identity|Fig 2G, canonical gland markers|Sebocyte|Sebaceous gland|FASN AWAT2|Human spatial transcriptomics
+G05|subtype|Fig 1C and Fig S2A, differentiated versus basal|Sebocyte|Differentiated sebocytes|AWAT2|Human spatial transcriptomics
+G06|state|Fig 3, cycling SGC1 versus other gland clusters|Sebocyte|Cycling gland cells|TOP2A MKI67|Human skin snRNA-seq
+PM38433843|state|Table S4 Shared and Fig 3C-H, spatial variation in AD and psoriasis|Glandular|Sebaceous region, lipid program|ALOX15B APOC1 FABP7 FADS1 FADS2 FASN PPARG RARRES1|Human skin Visium, mixed spots
+PM38433843|state|Table S4 Shared row 33, Fig 3G-H, spatial variation in AD and psoriasis|Glandular|Sebaceous region, inflammation|SAA1|Human skin Visium, mixed spots
+R05|identity|Fig S6, aggregate specificity across epidermal clusters|Melanocyte|Melanocytes|MC1R PMEL OCA2|Human skin scRNA-seq
+R05|identity|Fig 1B, KRT-ECR versus other epidermal clusters|Eccrine gland|Eccrine keratinocytes|CFTR MUCL1|Human skin scRNA-seq
+R05|identity|Fig 1B and Fig S1B, macrophage cluster|Myeloid|Macrophages|CSF1R|Human skin scRNA-seq
+R05|identity|Fig 1B and Fig S1B, lymphocyte cluster|Lymphoid|Lymphocytes|TRAC|Human skin scRNA-seq
+V1|identity|Fig 3A-B, high in melanocyte cluster|Melanocyte|Melanocytes|PMEL|Human skin scRNA-seq
+V1|identity|Fig 3A-B, high in T cells|T cell|T cells|CD3D|Human skin scRNA-seq
+V1|subtype|Fig 3A-B, basal high versus other epidermal groups|Keratinocyte|Basal|KRT15 KRT5|Human skin scRNA-seq
+V1|subtype|Fig 3A-B, spinous high versus other epidermal groups|Keratinocyte|Spinous|KRT1|Human skin scRNA-seq
+V1|subtype|Fig 3A-B, granular high versus other epidermal groups, LOR alias|Keratinocyte|Granular|FLG LORICRIN|Human skin scRNA-seq
+V1|state|Fig 3A-B, cycling cells|Keratinocyte|Cycling keratinocytes|TOP2A|Human skin scRNA-seq
+V1|state|Fig 3, stress 1 high and stress 2 lower KRT6A, shared inflammatory genes|Keratinocyte|Stress keratinocytes|KRT6A KRT16 S100A8 S100A9|Human skin scRNA-seq
+PM41365874|identity|Fig 6C-E and MOESM7 CSV rows 3-7, 73, 125, cluster 0 enriched versus other clusters|Melanocyte|Mature melanocytes|TYRP1 DCT MLANA PMEL TYR MC1R OCA2|Human developmental skin scRNA-seq (GSE151091)
+PM41365874|state|Fig 6E and MOESM7 CSV rows 107 and 176, cluster 0 high versus others|Melanocyte|Developmental PPAR program|CAV1 SCARB1|Human developmental skin scRNA-seq (GSE151091)
+PM41365874|state|Fig 6C-D and MOESM7 CSV rows 5919, 5944 and 6131, cluster 2 high versus others|Melanocyte|Cycling developmental cluster|MKI67 TOP2A CCNB1|Human developmental skin scRNA-seq (GSE151091)
+PM41365874|identity|Fig 6A-B, interfollicular epithelium|Keratinocyte|Interfollicular epithelium|KRT5|Human vitiligo skin scRNA-seq (PRJCA006797)
+PM41722764|identity|Fig 6a, annotated HS B cells|B cell|B cells|CD19 MS4A1 CD79A|Human skin scRNA-seq
+PM41722764|state|Fig 6a, antigen presentation in HS B cells|B cell|Antigen presentation program|CD40 HLA-DRB1 HLA-DRA|Human skin scRNA-seq
+PM41722764|state|Fig 6a, B-cell signaling and development|B cell|B-cell regulatory program|BLK PAX5 BCL11A|Human skin scRNA-seq
+PM41722764|state|Fig 6a, high B cell IL16|B cell|Chemotactic program|IL16|Human skin scRNA-seq
+PM41722764|state|Fig 6a, preferential T cell expression|T cell|CXCL13 program|CXCL13|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 annotation clusters 0 and 2|T cell|T cells|CD3G|Human skin scRNA-seq
+PM39560648|subtype|Dataset S1 annotation cluster 0|T cell|CD4 T cells|CD4|Human skin scRNA-seq
+PM39560648|subtype|Dataset S1 annotation cluster 2|T cell|CD8 T cells|CD8A CD8B|Human skin scRNA-seq
+PM39560648|subtype|Dataset S1 annotation cluster 7|T cell|Naive T cells|IL7R|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 suprabasal clusters 4, 6 and 18|Keratinocyte|Suprabasal keratinocytes|KRTDAP|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 endothelial clusters 5 and 11|Endothelial|Endothelial cells|VWF PECAM1|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 macrophage cluster 8|Myeloid|Macrophages|CD14 LYZ|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 NK cluster 9|NK cell|NK cells|NKG7 NCAM1|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 fibroblast clusters 10 and 13|Fibroblast|Fibroblasts|COL1A1 COL1A2|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 plasma cluster 14, check ambient RNA|Plasma cell|Plasma cells|IGLC1 IGHG1|Human skin scRNA-seq
+PM39560648|identity|Dataset S1 melanocyte cluster 15|Melanocyte|Melanocytes|DCT MLANA|Human skin scRNA-seq
+PM39560648|subtype|Dataset S1 cluster 17, elevated versus other clusters|Myeloid|Plasmacytoid DC|IL3RA IRF8|Human skin scRNA-seq
+PM39560648|state|Dataset S1 cluster 16, positive log fold change|T cell|Cycling CD4 cells|TOP2A|Human skin scRNA-seq
+PM39560648|state|Fig 1C, Dataset S1, elevated monocyte and macrophage transcripts|Myeloid|Interferon program|STAT1 IFNGR1 IFNGR2 IRF7|Human skin scRNA-seq
+PM39560648|state|Fig 1C, Dataset S1, high keratinocyte expression|Keratinocyte|Inflammatory response|IL18|Human skin scRNA-seq
+PM38051587|subtype|Fig 5B-D, fibroblast subsets|Fibroblast|SFRP2 positive|SFRP2|Human skin scRNA-seq
+PM38051587|subtype|Fig 5B-D, fibroblast subsets|Fibroblast|RAMP1 positive|RAMP1|Human skin scRNA-seq
+PM38051587|subtype|Fig 5B-D, HS-enriched fibroblast subset|Fibroblast|SFRP4 positive|SFRP4|Human skin scRNA-seq
+PM38051587|state|Fig 8C, transcripts in SFRP4 group, inferred targets|Fibroblast|Vascular signaling context|VEGFD FGF7 IGF1|Human skin scRNA-seq
+PM38051587|state|Fig 8C, transcripts in CXCL13 group|Fibroblast|Inflammatory chemokine program|CXCL13 CCL3 CCL5 CXCL1 CXCL5 CXCL8|Human skin scRNA-seq
+B01|identity|Fig 1I, cycling B cells|B cell|B cells|MS4A1|Human skin scRNA-seq
+B01|identity|Fig 1I, cycling T cells|T cell|T cells|CD3D|Human skin scRNA-seq
+B01|identity|Fig 1I, cycling myeloid cells|Myeloid|Myeloid cells|CD68|Human skin scRNA-seq
+B01|subtype|Fig 3D and S3E, naive versus memory B cells, IgD and IgM transcripts|B cell|Naive B cells|IGHD IGHM|Human skin scRNA-seq
+B01|subtype|Fig 2A and S2A, regulatory cluster|T cell|Regulatory T cells|FOXP3|Human skin scRNA-seq
+B01|state|Fig 2A and S2A, high in cytotoxic T cells|T cell|Cytotoxic program|NKG7 GZMB IFNG|Human skin scRNA-seq
+B01|state|Fig 2A and S2A, helper subset|T cell|Type 17 program|IL17A IL17F|Human skin scRNA-seq
+B01|state|Fig 2A and S2A, cycling T cells|T cell|Cycling T cells|MKI67|Human skin scRNA-seq
+L1|identity|Fig 3c-d and Data 5 rows 7 and 22, differentiating epidermal cells|Keratinocyte|Differentiating keratinocytes|KRTDAP SBSN|Human skin scRNA-seq
+L1|subtype|Fig 3c-d, Data 5 rows 1153-55 and 1905-25, high in both basal groups|Keratinocyte|Basal|COL17A1 DST KRT15|Human skin scRNA-seq
+L1|subtype|Fig 3c-d, Data 5 rows 801 and 809, channel group versus others|Keratinocyte|Channel|GJB2 ATP1B1|Human skin scRNA-seq
+L1|subtype|Fig 3c-d, Data 5 rows 4669 and 4674, high in Terminal diff kera versus others|Keratinocyte|Terminally differentiating / L1|LCE1B LCE1A|Human skin scRNA-seq
+L1|state|Fig 3c-d, Data 5 rows 2286-2309, cycling group high|Keratinocyte|Cycling keratinocytes|UBE2C TOP2A MKI67 PCNA|Human skin scRNA-seq
+L1|state|Fig 3d-f, Data 5 rows 3269-3283, high in Diff kera-4|Keratinocyte|Interferon and antigen presentation|CXCL10 CXCL11 HLA-DRB1 HLA-DRA IFIT2 IFIH1 IFITM3|Human skin scRNA-seq
+L1|identity|Fig 4c-d and Data 4 row 4, dermal fibroblasts|Fibroblast|Fibroblasts|DCN|Human skin scRNA-seq
+L1|subtype|Fig 4c-d and Data 7 rows 610-616 and 2957-58, dermal pericyte groups|Mural|Pericyte|ACTA2 TPM2 RGS5|Human skin scRNA-seq
+L1|state|Fig 4 and Data 7 rows 2316-17 and 4433-36, HLA fibroblasts high|Fibroblast|Antigen presentation program|HLA-DRB1 HLA-DRA|Human skin scRNA-seq
+L1|subtype|Fig 5c-d and h-i, Data 9 T_SC3 in both layers versus other T cells|T cell|Regulatory T cells|IKZF2 IL2RA FOXP3|Human skin scRNA-seq
+L1|state|Fig 5d-i, Data 9 epidermal T_SC2 versus others|T cell|Cytotoxic program|GZMA XCL1 XCL2 IFNG|Human skin scRNA-seq
+L1|identity|Fig 6c-d and h-i, Data 10 dermal B_SC4 row 1584|Plasma cell|Plasma cells|CD38|Human skin scRNA-seq
+L1|subtype|Fig 6 and Data 10, elevated in epidermal B_SC3 and dermal B_SC4 and B_SC5|Plasma cell|IgG expressing|IGHG4 IGHG1|Human skin scRNA-seq
+L1|state|Fig 6d-h, Data 10 high in epidermal B_SC0 and dermal B_SC3 and B_SC6|B cell|Heat shock response|HSPA1A HSPA1B HSPA6|Human skin scRNA-seq
+L1|subtype|Fig 7d, Data 11 epidermal M_SC5 rows 2734-35|Myeloid|Langerhans cells|CD207 CD1A|Human skin scRNA-seq
+PM41442501|state|Fig 2D, nonlesional lupus versus dermatomyositis basal inflammatory cells|Keratinocyte|Nonlesional lupus interferon response|IFI27 IFI6|Human skin scRNA-seq
+PM41442501|state|Fig 2E, lesional lupus enriched versus dermatomyositis|Keratinocyte|Basal inflammatory stress|S100A9 S100A8 S100A7|Human skin scRNA-seq
+PM41442501|state|Fig 2E, dermatomyositis enriched versus lupus lesions|Keratinocyte|Basal heat shock response|DNAJA1 DNAJB1|Human skin scRNA-seq
+PM32644977|state|Fig 5E, higher in lesional and nonlesional dermatomyositis than controls and lupus|Keratinocyte|Inflammatory response|IL18|Human skin scRNA-seq
+PM30327649|identity|Fig 1B-D, coexpressed endothelial group|Endothelial|Endothelial cells|VWF PECAM1 CDH5|Human skin scRNA-seq
+PM30327649|state|Fig 2B, higher in systemic sclerosis versus control endothelium|Endothelial|Endothelial injury|APLNR HSPG2 THBS1 VWF|Human skin scRNA-seq
+PM37580109|subtype|Fig 2 and discussion, cluster 4 high|Fibroblast|SFRP2 / WIF1 positive|WIF1 NKD2|Human skin scRNA-seq
+PM37580109|subtype|Fig 2 and discussion, clusters 0, 4 and 7|Fibroblast|SFRP2 positive|SFRP2 DPP4|Human skin scRNA-seq
+PM37580109|subtype|Fig 2 and discussion, clusters 3 and 6|Fibroblast|FMO1 positive|FMO1 LSP1|Human skin scRNA-seq
+PM37580109|subtype|Fig 2 and trajectory discussion, cluster 5 high|Fibroblast|Mesenchymal|COL11A1 POSTN|Human skin scRNA-seq
+PM37580109|subtype|Fig 2, cluster 8 myofibroblast profile|Fibroblast|Myofibroblast|SFRP4 ACTA2|Human skin scRNA-seq
+F06|subtype|Figs 2a, 3a and Data 5, subcluster 3|Fibroblast|SFRP2 / WIF1 positive|WIF1 NKD2|Human skin scRNA-seq
+F06|subtype|Figs 2a, 3a and Data 5 rows 60, 61 and 70, subcluster 1|Fibroblast|SFRP2 / PCOLCE2 positive|SLPI CD55 PCOLCE2|Human skin scRNA-seq
+F06|subtype|Supplementary Figs 1-4, healthy clusters 0 and 1|Fibroblast|SFRP2 positive|SFRP2 DPP4|Human skin scRNA-seq
+F06|subtype|Supplementary Figs 1-4, Data 1 cluster 1, Data 5 cluster 3|Fibroblast|Papillary|HSPB3 APCDD1 COL6A5|Human skin scRNA-seq
+F06|subtype|Supplementary Figs 3-4, healthy cluster 5, Data 1 rows 220-221|Fibroblast|Hair follicle / dermal papilla|COCH CRABP1|Human skin scRNA-seq
+F06|subtype|Supplementary Figs 3-4, healthy cluster 9, Data 1 rows 393 and 415|Fibroblast|Hair follicle / dermal sheath|COL11A1 ACTA2|Human skin scRNA-seq
+F06|subtype|Supplementary Figs 3-4, healthy cluster 7, Data 1 rows 292, 296, 299|Fibroblast|CCL19 positive|CCL19 APOE C7|Human skin scRNA-seq
+F06|subtype|Data 1 rows 342 and 346, healthy cluster 8|Fibroblast|SFRP4 positive|SFRP4 ANGPTL7|Human skin scRNA-seq
+F06|subtype|Data 3 rows 252, 288 and 282, Data 4 cluster 5 annotation|Mural|Pericyte / STEAP4 positive|RGS5 PDGFRB STEAP4|Human skin scRNA-seq
+F06|subtype|Data 3 rows 302-305, Data 4 cluster 6 annotation|Mural|Pericyte / RERGL positive|RERGL ACTA2 TAGLN MYL9|Human skin scRNA-seq
+F06|subtype|Data 3 rows 702, 708, 720, Data 4 cluster 14, smooth muscle markers|Mural|Smooth muscle|DES MYH11 SMTN|Human skin scRNA-seq
+F06|subtype|Data 3 rows 1152, 1158, 1160, 1163, Data 4 cluster 23|Endothelial|Lymphatic|CCL21 LYVE1 PROX1 PDPN|Human skin scRNA-seq
+F06|identity|Data 3 rows 1402-1406, Data 4 Schwann cluster 28|Schwann|Schwann cells|MPZ S100B PLP1|Human skin scRNA-seq
+F06|subtype|Data 3 rows 1402-1405, Data 4 Schwann cluster 28, myelin program|Schwann|Myelin-associated Schwann cells|MPZ MBP S100B PRX|Human skin scRNA-seq
+F06|identity|Data 3 rows 754-768, Data 4 neural cluster 15|Nerve-associated|Neural cells|S100B PLP1 CDH19 MPZ|Human skin scRNA-seq
+F2|identity|Fig 7H and Supplementary Fig 11B, perivascular macrophages|Myeloid|Macrophages|CD163 MRC1|Human skin Xenium spatial RNA
+F2|subtype|Fig 7H and Supplementary Fig 11B, perivascular macrophages|Myeloid|MRC1+ macrophages|MRC1 CD163 C5AR1|Human skin Xenium spatial RNA
+F2|identity|Fig 7H and Supplementary Fig 11B, vessels|Endothelial|Endothelial cells|PECAM1 CDH5|Human skin Xenium spatial RNA
+PM37142187|identity|Fig 1b and Table S1, C21 versus other skin groups|Eccrine gland|Secretory cells|DCD AQP5|Human skin scRNA-seq
+PM37142187|subtype|Fig 1b and Table S1, C21 versus other skin groups|Eccrine gland|Secretory cells|DCD AQP5|Human skin scRNA-seq
+PM37142187|subtype|Results C16 marker analysis, possible duct contribution|Keratinocyte|Channel|KRT77|Human skin scRNA-seq
+G04|subtype|Results 3.2, whole glands before culture, shared with luminal duct|Eccrine gland|Clear cells|CFTR|Human native gland scRNA-seq
+G04|subtype|Results 3.2, native luminal duct, SCNN1B highest and CFTR shared with clear cells|Eccrine gland|Luminal duct|SCNN1B CFTR|Human native gland scRNA-seq
+F06|subtype|Data 3 rows 652 and 657, Data 4 cluster 13 versus others|Glandular|CA6 secretory|CA6 AQP5|Human skin scRNA-seq
+F06|subtype|Data 3 rows 802 and 805, Data 4 cluster 16 versus others|Glandular|SCGB1B2P secretory|SCGB1B2P DCD|Human skin scRNA-seq
+PM41436466|subtype|Fig 5B and D, SFRP2 group among fibroblasts|Fibroblast|SFRP2 positive|SFRP2|Human skin scRNA-seq
+PM41436466|subtype|Fig 5B and D, SFRP4 group among fibroblasts|Fibroblast|SFRP4 positive|SFRP4|Human skin scRNA-seq
+PM41436466|state|Fig 6K, IL36G positive spinous and supraspinous cells mostly from GPP|Keratinocyte|Pustular inflammation|IL36G|Human skin scRNA-seq
+K05|state|Results, stress keratins emerge in cluster 6|Keratinocyte|Stress keratins|KRT6A KRT6B KRT6C KRT16 KRT17|Human palm sole and hip scRNA-seq
+PM41740929|state|Abstract Results, migratory DCs in CCL19 niche|Myeloid|Migratory dendritic cells|LAMP3|Human PPP skin single-cell and spatial RNA
+PM39163475|subtype|Fig 1A and accompanying results, mature high versus other human melanocyte groups|Melanocyte|Mature melanocytes|MITF TYR DCT|Human skin scRNA-seq reanalysis
+PM39163475|state|Fig 1A and accompanying results, stem-like group enriched versus other human melanocytes|Melanocyte|Stem-like program|TWIST1 TWIST2 AXL|Human skin scRNA-seq reanalysis
+PM21877251|state|Abstract RT-PCR, induced after exposure to necrotic keratinocyte RNA|Melanocyte|Injury response|ICAM1|Human melanocyte culture RT-PCR
+PM37462672|identity|Corrected Fig 5B-C, mast cluster among human cells across tissues including skin|Mast|Mast cells|KIT CPA3 TPSB2 CMA1|Human Tabula Sapiens scRNA-seq
+PM37462672|state|Corrected Fig 5H-I and 6C, MC1 relative to other mast states across organs|Mast|MC1 program|TNFSF12 LTC4S SOCS1 GRAP2|Human multi-organ scRNA-seq
+PM37462672|state|Corrected Fig 5H-I and 6C, MC3 relative to other mast states across organs|Mast|MC3 program|CTSG ADCYAP1 CCL2|Human multi-organ scRNA-seq
+PM37462672|state|Corrected Fig 5H-I and 6C, MC4 relative to other mast states across organs|Mast|MC4 program|VEGFA CSF1 NR3C1 IFNGR1 IL18R1|Human multi-organ scRNA-seq
+PM37462672|state|Revised Fig 6C-E, skin signature in MC1 MC3 MC4 versus other organs|Mast|Skin-associated program|ADM RARA LAMA5|Human multi-organ scRNA-seq
+PM25792465|state|Abstract Results, lesional mast cells versus T cells in psoriasis and atopic dermatitis|Mast|IL-22 production|IL22|Human ex vivo single-cell RNA flow cytometry
+F06|identity|Data 3 rows 952-954 957-958 960-962 964 967 and Data 4 mast cluster 19 versus other clusters|Mast|Mast cells|TPSAB1 TPSB2 CTSG RGS13 GATA2 CPA3 MS4A2 CMA1 HDC VWA5A|Human skin scRNA-seq
+F06|identity|Data 3 rows 1452 1455-1456 1459 1467 and Data 4 plasma cluster 29 versus others|Plasma cell|Plasma cells|IGLC2 IGHG1 JCHAIN MZB1 TNFRSF17|Human skin scRNA-seq
+F06|identity|Data 3 rows 1002-1005 and Data 4 melanocyte cluster 20 versus others|Melanocyte|Melanocytes|TYRP1 PMEL DCT MLANA|Human skin scRNA-seq
+F06|subtype|Data 3 row 622 and Data 4 COL11A1 fibroblast cluster 12 versus others|Fibroblast|COL11A1 positive|COL11A1|Human skin scRNA-seq
+F06|subtype|Data 3 rows 853 and 863 and Data 4 CRABP1 ASPN fibroblast cluster 17 versus others|Fibroblast|CRABP1 / ASPN positive|ASPN CRABP1|Human skin scRNA-seq
+PM40499747|state|Fig 1d-e, IFN keratinocytes enriched in cutaneous lesions compared with healthy skin|Keratinocyte|Lichen planus interferon response|KRT6C MX1 IFI27|Human skin scRNA-seq
+PM39190494|state|Fig 4A, induced in exhausted T cells in lesional versus nonlesional skin|T cell|Exhausted T cell response|CXCL13|Human skin scRNA-seq
+PM39190494|state|Fig 4A, induced in proliferating CD8 T cells in lesional versus nonlesional skin|T cell|Proliferating CD8 response|CXCL13|Human skin scRNA-seq
+LP1|state|Abstract Results and cytotoxicity experiments, expressed by CXCL13+ CD8 T cells|T cell|CXCL13+ CD8 activation|TNFRSF9|Human lesional single-cell RNA with functional follow-up
+PM42597603|state|Abstract Results, fibroblasts from calcinosis lesions compared with CCLE without calcinosis|Fibroblast|Calcinosis-associated matrix program|POSTN MMP2|Human skin spatial RNA
+PM30745462|state|Abstract Results, IFN-stimulated lupus keratinocytes versus healthy controls|Keratinocyte|Lupus interferon hypersensitivity|IFIH1 STAT1 IRF7|Human cultured keratinocyte RNA-seq
+L1|state|Fig 3 and Results, Diff kera-3 high expression, lupus and control epidermal comparison|Keratinocyte|Diff kera-3 program|S100A6 ACTN1|Human skin scRNA-seq
+PM42338586|state|Abstract Results, tight-junction transcripts down in HS sebaceous glands versus healthy controls|Sebocyte|Tight-junction loss|CLDN1 TJP1 OCLN|Human skin scRNA-seq
+PM38051587|state|Fig 6D and Supplemental Fig 9A, elevated Hippo program particularly among SFRP4-positive fibroblasts|Fibroblast|Hippo-associated matrix program|YAP1 WWTR1 TEAD2|Human skin scRNA-seq
+A1|state|Fig 4B-D, FB3 elevated inflammatory transcripts versus other fibroblasts, FB3 frequency higher in AA lesions versus normal scalp|Fibroblast|MIF-positive inflammatory program|CD44 CD59 MIF B2M TNFAIP2 TNFAIP3 TNFAIP6|Human scalp scRNA-seq reanalysis

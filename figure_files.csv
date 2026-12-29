@@ -1,0 +1,15 @@
+source_id,origin,filename,source_url,sha256
+E02,PMC PDF,PMC12391638.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC12391638.1/PMC12391638.1.pdf,f59a49e81ec3ee43cfd52ed8a8ccb06fc62e56170c4dfb952c99531d8160468d
+E03,PMC PDF,PMC8120211.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC8120211.1/PMC8120211.1.pdf,74ebb18aa31e272a196273ec159cda42358ccdda53d669c3e149d4b3f2d15270
+F03,PMC PDF,PMC12479362.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC12479362.1/PMC12479362.1.pdf,efbc12195e49de32b050e0f57a3e5917529b47c00f0aaef006f5e689a80347e8
+F04,PMC PDF,PMC8776708.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC8776708.1/PMC8776708.1.pdf,7204526fb66ecc4a16d70df6dbc0d9822fcae96e4ea4fad7248d39b944f21072
+F12,project PDF,s41467-023-44645-6.pdf,https://doi.org/10.1038/s41467-023-44645-6,66d607927d3d7548b870cfdf9f950e98fe100cba3f87e5b92946bf06667f2222
+F13,project PDF,fimmu-17-1873878.pdf,https://doi.org/10.3389/fimmu.2026.1873878,ebcc59ce60d567b94b9545c06cb14d9dcaa6225b0a07f224a631aeb8a4aea54f
+K01,PMC PDF,PMC12433973.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC12433973.1/PMC12433973.1.pdf,9778a3290baa62e7221e489f345a26ec7d76ad658d82e70e520a6d069bf853d8
+K02,PMC PDF,PMC13681660.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC13681660.1/PMC13681660.1.pdf,a902e6ffd2ecf67041997c8af0dd83ef48ba8fc5724b5684d3b50475803247e6
+L2,PMC PDF,PMC13376359.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC13376359.1/PMC13376359.1.pdf,4ac64ee05a369e52f1d93784b104d6b00aef5129ad95b651274191f583076e3b
+L3,project PDF,lupus_research_paper.pdf,https://pmc.ncbi.nlm.nih.gov/articles/PMC9169615/,94fdeda656721b8477a6accc967228bfce6f3cd17b6b9cc6b223dfbef4ace975
+S1,PMC PDF,PMC7181753.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC7181753.1/PMC7181753.1.pdf,b422b1010bb8e6b49b42f0699d4672ab24bea507ebc32add3413435f05aff70e
+S2,PMC PDF,PMC10261041.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC10261041.1/PMC10261041.1.pdf,8264fcd7ce5bde874be545ec9af319fc1867446f1f734b07ab39c922bb84ab5c
+S3,PMC PDF,PMC10786309.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC10786309.1/PMC10786309.1.pdf,f794270b0881e45f183760437062fb705ca9508361361334f6a98b618aa09c29
+T1,PMC PDF,PMC10828502.1.pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC10828502.1/PMC10828502.1.pdf,21ff8e5c5108d8189858ba563fab406943383a078500f9d9cdd85fe8ccb99501

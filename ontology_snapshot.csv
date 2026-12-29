@@ -1,0 +1,17 @@
+cl_id,term
+CL:0000312,keratinocyte
+CL:0000057,fibroblast
+CL:0008034,mural cell
+CL:0000115,endothelial cell
+CL:0000232,erythrocyte
+CL:0000084,T cell
+CL:0000236,B cell
+CL:0000623,natural killer cell
+CL:0000786,plasma cell
+CL:0000763,myeloid cell
+CL:0000097,mast cell
+CL:0000148,melanocyte
+CL:0002573,Schwann cell
+CL:1000448,epithelial cell of sweat gland
+CL:0000187,muscle cell
+CL:0000317,sebocyte

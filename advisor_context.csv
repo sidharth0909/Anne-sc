@@ -1,0 +1,13 @@
+id,name,advice,sources
+ad,Atopic dermatitis,Check epithelial and dendritic identities before interpreting TSLP-associated activation. Compare myeloid labels across donors and confirm with more than one gene.,C18 R03
+alopecia,Alopecia areata,Check follicle representation and biopsy site first. Separate epithelial follicular markers from inflammatory infiltrates and avoid a bulge label from KRT15 alone.,A1 R02
+control,Healthy comparison,Match anatomical site and tissue depth across donors. A regional difference in cell composition can affect apparent marker specificity.,SK1 F03
+hs,Hidradenitis suppurativa,Look for activated B cells and plasma cells separately. Check ambient immunoglobulin reads before interpreting lymphoid aggregates.,B01 B02 C24
+lp,Lichen planus,Keep the site and clinical variant explicit when evaluating CXCL13-positive T cells. The immune pattern can differ across variants.,LP1
+lupus,Cutaneous lupus,Inspect interferon-responsive genes separately from lineage markers. Check whether the epidermal assignment persists after removing the response genes from a sensitivity analysis.,C17 L3 R11
+other,Other or unspecified,Define the expected populations before choosing a reference. Record missing types explicitly and test transfer on an independent donor.,A816 A817
+psoriasis,Psoriasis,Compare differentiation markers across epidermal layers before interpreting IL-36 and stress signals. Examine the same layer in lesional and control samples.,S2 R01
+repair,Wound healing,"Record phase and distance from the wound edge. A PDPN-positive epithelial cluster can reflect injury, so review lymphatic and epithelial markers per cell.",C04 C05 C11
+scar,Keloid or fibrotic scar,Check dermal coverage and compare matrix-rich fibroblasts with mural cells. Inspect contractile genes separately from fibroblast identity.,F09 F13
+ssc,Systemic sclerosis,"Matrix and contraction programs can blur stromal boundaries. Compare fibroblasts, pericytes and smooth muscle separately near vessels.",F2 F12
+vitiligo,Vitiligo,Separate interferon-responsive keratinocytes from infiltrating cytotoxic cells. Inspect melanocyte representation by lesion status before interpreting a missing label.,R05 C15

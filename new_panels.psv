@@ -1,0 +1,166 @@
+S1|subtype|Validation of fibroblast subpopulations, RNA in situ|Fibroblast|Reticular|CTHRC1
+S1|subtype|Validation of fibroblast subpopulations, RNA in situ|Fibroblast|Papillary|APCDD1 WIF1
+S1|subtype|Validation of fibroblast subpopulations, RNA in situ|Fibroblast|Pro-inflammatory|CCL19 APOE
+S1|subtype|Validation of fibroblast subpopulations, RNA in situ|Fibroblast|Mesenchymal|ASPN
+S1|subtype|Methods, pericyte signature|Mural|Pericyte|ACTA2 RGS5 PDGFRB
+S1|subtype|Methods, lymphatic cluster 12|Endothelial|Lymphatic|PROX1 CLDN5 LYVE1
+S1|subtype|Methods, vascular cluster 4|Endothelial|Blood vascular|SELE CLDN5 VWF CDH5
+S2|subtype|Fig 2a-c, Supplementary Data 5|Keratinocyte|Basal|COL17A1 DST KRT15 KRT5 KRT14
+S2|subtype|Fig 2a-c, Supplementary Data 5|Keratinocyte|Spinous|KRT6A KRT6B KRT16 KRT1 KRT10 LY6D
+S2|subtype|Fig 2a-c, Supplementary Data 5|Keratinocyte|Supraspinous|SLURP1 KLK7 KRT2 CALML5 SPINK5
+S3|subtype|Fig 4C-D|Keratinocyte|Basal|KRT14 POSTN DLL1
+S3|subtype|Fig 4C-D|Keratinocyte|Spinous|KRT1 KRT10 LY6D
+S3|state|Fig 4C-D|Keratinocyte|Cycling|CDK1 PCNA
+S3|subtype|Fig 4C-D|Keratinocyte|Follicular / outer bulb|SFRP1 WIF1
+S3|identity|Fig 4C-D|Sebocyte|Sebaceous gland|MGST1
+A1|subtype|Fig 1A-C, vascular endothelium|Endothelial|Blood vascular|SELE FLT1 PECAM1 TM4SF1
+A1|subtype|Fig 1A-C, lymphatic endothelium|Endothelial|Lymphatic|PECAM1 CLDN5 PROX1 CCL21
+F1|subtype|Supplement Fig 1D|Mural|Pericyte|RGS5
+F1|subtype|Supplement Fig 1D|Mural|Smooth muscle|DES
+L3|subtype|Fig 3d and accompanying results|Fibroblast|SFRP2 positive|SFRP2
+L3|subtype|Fig 3d and accompanying results|Fibroblast|COL11A1 positive|COL11A1
+L3|subtype|Fig 3d and accompanying results|Fibroblast|SFRP4 positive|SFRP4
+L3|subtype|Fig 3d and accompanying results|Fibroblast|RAMP1 positive|RAMP1 COL26A1
+F12|subtype|Fig 2a,e|Fibroblast|SFRP2 positive|SFRP2 MMP2 COL3A1 COL14A1 CCN5
+F12|subtype|Fig 2a,e|Fibroblast|Myofibroblast|COL8A1 ACTA2 SFRP4 POSTN PRSS23
+F12|subtype|Fig 2a,e|Fibroblast|CCL19 positive|CCL19 CD74 TNFSF13B APOE C3
+F12|subtype|Fig 2a,e|Fibroblast|FMO1 positive|FMO1 PLA2G2A MYOC C7
+F12|subtype|Fig 2a,e|Fibroblast|FMO2 positive|FMO2 FGFBP2 SFRP1 IGFBP2 RAMP1
+F12|subtype|Fig 2a,e|Fibroblast|TNN positive|TNN TNMD COCH COL11A1
+F12|subtype|Fig 2a,e|Fibroblast|CLDN1 positive|CLDN1 TM4SF1 NR2F2 ANGPTL7
+F12|subtype|Fig 4c, cluster 0|Endothelial|Arteriole|GJA4 JAG1 IGFBP3 SEMA3G GJA5
+F12|subtype|Fig 4c, cluster 6|Endothelial|Lymphatic|LYVE1 MMRN1 TFF3 CCL21 PROX1
+F12|state|Fig 4c, cluster 3|Endothelial|Activated|NFKBIA TNFAIP3 IL6 ICAM1 SELE
+F12|caution|Fig 4c, cluster 2|Endothelial|Matrix-rich endothelial cluster|COL1A1 COL1A2 COL3A1 DCN ACTA2
+F13|subtype|Fig 2D|Fibroblast|Mesenchymal|ASPN FN1 OGN POSTN SFRP4
+F13|subtype|Fig 2D|Fibroblast|Pro-inflammatory|CCL19 PLA2G2A ADAMDEC1 C3
+F13|subtype|Fig 2D|Fibroblast|Papillary|CXCL1 CFD CD9 PLPP3
+K01|subtype|Fig 3A|Keratinocyte|Follicular|KRT17
+K01|subtype|Fig 3A|Keratinocyte|Basal|KRT15
+K01|subtype|Fig 3A|Keratinocyte|Spinous|KRT1
+K01|subtype|Fig 3A|Keratinocyte|Supraspinous|KRT1 SPRR2E
+K01|state|Fig 3A|Keratinocyte|Cycling|MKI67
+K02|subtype|Fig 2C, S1C and S2, annotated follicle and interfollicular clusters|Keratinocyte|Basal|COL17A1 KRT14
+K02|subtype|Fig 2C, S1C and S2, annotated follicle and interfollicular clusters|Keratinocyte|Spinous|KRT10 KRT1
+K02|subtype|Fig 2C, S1C and S2, annotated follicle and interfollicular clusters|Keratinocyte|Granular|CALML5 DSC1 SPINK5
+K02|subtype|Fig 2C, S1C and S2, annotated follicle and interfollicular clusters|Keratinocyte|Follicular / bulge|CXCL14 KRT15 TNC LHX2
+K02|subtype|Fig 2C, S1C and S2, annotated follicle and interfollicular clusters|Keratinocyte|Follicular / outer root sheath|KRT16 GJB6 KRT17
+K02|subtype|Fig 2C, S1C and S2, annotated follicle and interfollicular clusters|Keratinocyte|Follicular / inner root sheath|KRT28 KRT71
+K02|subtype|Fig 2C, S1C and S2, annotated follicle and interfollicular clusters|Keratinocyte|Follicular / matrix and cortex|KRT35 KRT85 HOXC13 LEF1
+K03|subtype|Fig 1d and inner bulge discussion|Keratinocyte|Follicular / inner bulge-like|KRT14 KRT75 KRT6C SOX9 LHX2
+K03|subtype|Fig 1d and inner bulge discussion|Keratinocyte|Follicular / inner root sheath|KRT75
+K04|subtype|Results, upper follicle and late differentiation clusters|Keratinocyte|Follicular / upper|CST6 KRT17 KRT79
+K04|subtype|Results, upper follicle and late differentiation clusters|Keratinocyte|Granular|LORICRIN FLG SPINK5
+K05|subtype|Results, epidermal layers and palmoplantar comparison|Keratinocyte|Basal|KRT5 KRT14
+K05|subtype|Results, epidermal layers and palmoplantar comparison|Keratinocyte|Spinous|KRT1 KRT10
+K05|subtype|Results, epidermal layers and palmoplantar comparison|Keratinocyte|Granular|FLG LORICRIN
+K05|subtype|Results, epidermal layers and palmoplantar comparison|Keratinocyte|Palmoplantar suprabasal|KRT9
+K06|subtype|Basal transition states, protein validation panels f to j|Keratinocyte|Basal / BAS-I|PTTG1 CDC20
+K06|subtype|Basal transition states, protein validation panels f to j|Keratinocyte|Basal / BAS-II|RRM2 PCLAF
+K06|subtype|Basal transition states, protein validation panels f to j|Keratinocyte|Basal / BAS-III|ASS1 COL17A1
+K06|subtype|Basal transition states, protein validation panels f to j|Keratinocyte|Granular|SPINK5 CALML5
+K07|subtype|Fig 1A-B, major populations|Keratinocyte|Basal|KRT14 KRT5
+K07|subtype|Fig 1A-B, major populations|Keratinocyte|Spinous|KRT10
+K07|subtype|Fig 1A-B, major populations|Keratinocyte|Granular|FLG
+K07|subtype|Fig 1A-B, major populations|Fibroblast|Myofibroblast|ACTA2
+K08|subtype|KRT9 in suprabasal epidermis|Keratinocyte|Palmoplantar suprabasal|KRT9
+F03|subtype|F1 superficial, Fig 1c and 2b-c|Fibroblast|Papillary|COL13A1 COL18A1 COL23A1 APCDD1 WIF1 NKD2
+F04|subtype|Fig 1C|Fibroblast|Reticular|SLPI CTHRC1 MFAP5 TSPAN8 CCN5
+F04|subtype|Fig 1C|Fibroblast|Papillary|APCDD1 ID1 WIF1 COL18A1 PTGDS
+F04|subtype|Fig 1C|Fibroblast|Pro-inflammatory|CCL19 APOE CXCL2 CXCL3 EFEMP1
+F04|subtype|Fig 1C|Fibroblast|Mesenchymal|ASPN POSTN GPC3 TNN SFRP1
+F05|subtype|Abstract, FAP and CD90 sorting|Fibroblast|Papillary / FAP positive|FAP PDPN NTN1
+F05|subtype|Abstract, FAP and CD90 sorting|Fibroblast|Reticular / CD90 positive|ACTA2 MGP CD36
+F06|subtype|Abstract, differentiation trajectory|Fibroblast|Myofibroblast|SFRP4 FNDC1
+F06|state|Abstract, differentiation trajectory|Fibroblast|Fibrotic transition|PRSS23 THBS1
+F07|subtype|Title and abstract, major populations|Fibroblast|SFRP2 positive|SFRP2 DPP4
+F07|subtype|Title and abstract, major populations|Fibroblast|FMO1 positive|FMO1 LSP1
+F08|subtype|Fig 2D|Fibroblast|Mesenchymal|ASPN POSTN CTHRC1 FN1 COL11A1 SPARC SFRP4 COMP COL12A1
+F09|subtype|Fig 2g, Supplementary Data 1|Fibroblast|Mesenchymal|COL11A1 COMP POSTN
+F10|subtype|Abstract, lesional fibroblasts|Fibroblast|Lesional COL6A5 positive|COL6A5 COL18A1
+F10|state|Abstract, lesional fibroblasts|Fibroblast|Lesional chemokines|CCL2 CCL19
+F11|subtype|Abstract, spatial immune infiltrates|Fibroblast|Lesional COL6A5 positive|COL18A1 COL6A5 COL4A1 TNC CCL19
+E01|subtype|Abstract, vessel segments|Endothelial|Arteriole|GJA5
+E01|subtype|Abstract, vessel segments|Endothelial|Arterial capillary|ASS1 S100A4
+E01|subtype|Abstract, vessel segments|Endothelial|Prevenular capillary|SOX17 PLAUR
+E01|subtype|Abstract, vessel segments|Endothelial|Venous|EGR2 LRG1
+E02|subtype|Fig 1A|Endothelial|Arteriole|VEGFC CXCL12 SEMA3G GJA5 HEY1 EFNB2
+E02|subtype|Fig 1A|Endothelial|Capillary C1|COL15A1 COL4A1
+E02|subtype|Fig 1A|Endothelial|Capillary C2|GNG11 GIMAP7
+E02|subtype|Fig 1A|Endothelial|Postcapillary venule|ACKR1 SELE
+E02|subtype|Fig 1A|Endothelial|Venule|MYRIP LDB2
+E02|subtype|Fig 1A|Endothelial|Lymphatic|COLEC12 CCL21 TFF3 PROX1 FLT4 LYVE1 PDPN MMRN1
+E03|subtype|Fig 1C, vascular zonation|Endothelial|Arteriole|SEMA3G FBLN2
+E03|subtype|Fig 1C, vascular zonation|Endothelial|Capillary C1|PLVAP
+E03|subtype|Fig 1C, vascular zonation|Endothelial|Capillary C2|PLVAP ACKR1
+E03|subtype|Fig 1C, vascular zonation|Endothelial|Postcapillary venule|PLVAP ACKR1 SELE
+E03|subtype|Fig 1C, vascular zonation|Endothelial|Venule|PLVAP ACKR1 FBLN2
+E04|subtype|Results, capillary to collector gradient|Endothelial|Lymphatic / capillary|LYVE1 CCL21
+E05|subtype|Abstract, Venous endo2|Endothelial|Venous / endo2|CD93 ACKR1 ICAM1 VCAM1 IL15 SELE SELP
+E06|subtype|Fig 7A and 7D|Endothelial|Arteriole|HEY1 IGFBP3
+E06|subtype|Fig 7A and 7D|Endothelial|Capillary C1|PLVAP
+E06|subtype|Fig 7A and 7D|Endothelial|Capillary C2|ACKR1 PLVAP
+E06|subtype|Fig 7A and 7D|Endothelial|Postcapillary venule|SELE
+E06|subtype|Fig 7A and 7D|Endothelial|Postcapillary venule / SOD2 positive|SELE SOD2
+G01|subtype|Abstract, AQP5 localization|Eccrine gland|Clear cells|AQP5
+G02|subtype|Abstract, luminal duct cells|Eccrine gland|Luminal duct|KRT77
+G03|subtype|Abstract, normal gland keratins|Eccrine gland|Luminal duct|KRT77
+G03|subtype|Abstract, normal gland keratins|Eccrine gland|Peripheral duct|KRT1
+G04|subtype|ACTA2 localization in whole and cultured glands|Eccrine gland|Myoepithelial|ACTA2
+G05|subtype|Fig 1A|Sebocyte|Differentiated sebocytes|KRT79
+G06|identity|Fig 3c-d|Sebocyte|Sebocytes|FASN
+G06|subtype|Fig 3c-d|Sebocyte|Sebocyte precursor SGC2|KRT15 CD44
+G06|subtype|Fig 3c-d|Sebocyte|Sebocytes SGC3|AACS FASN
+G06|subtype|Fig 3c-d|Sebocyte|Sebocytes SGC4|PLIN5
+M01|subtype|Extended Data Fig 7e|Mural|Vascular smooth muscle|CASQ2 MYH11 SGCA
+M02|subtype|Results, clusters 2 and 9 and 15|Mural|Pericyte|RGS5
+M02|subtype|Results, clusters 2 and 9 and 15|Mural|Vascular smooth muscle|TAGLN MYH11 ACTA2
+B01|subtype|B-cell signature plots|B cell|Memory B cells|CD27
+B01|subtype|B-cell signature plots|B cell|Follicular B signature|BCL6 AICDA
+B01|state|B-cell signature plots|B cell|IL10 expression|IL10
+B02|subtype|Fig 2B-D|B cell|Naive B cells|IGHD CD200 TCL1A IGHM
+B02|subtype|Fig 2B-D|B cell|Activated and memory B cells|CD27 SAMSN1 TNFRSF13B AIM2
+T03|subtype|Results, CD8 tissue residence module|T cell|Resident memory CD8|ZNF683 CXCR6 CD69 ITGAE
+T04|subtype|Abstract, skin versus circulating CD8 cells|T cell|Resident memory CD8|CD69
+I01|subtype|Abstract, epidermal immune populations|Myeloid|Langerhans cells|CD207 ITGAX
+I02|identity|Cell identification table, mast row|Mast|Mast cells|TPSAB1 CPA3 TPSB2 MS4A2 KIT IL33R RAB27B GATA2 VWA5A RGS13 MAOB CMA1
+N01|identity|Results, cultured Schwann cell phenotype|Schwann|Skin-derived Schwann cells|NES SOX10
+N02|subtype|Supplementary Fig S4B-C discussion|Schwann|Follicle-associated precursor|NGFR ERBB3 MPZ PLP1 S100B
+P01|identity|Fig 3b|Melanocyte|Epidermal melanocytes|PMEL TYRP1 MLANA
+P02|identity|Sorting strategy, CD11c negative gate|Melanocyte|Sorted melanocytes|KIT
+B03|subtype|Supplementary Fig 2d-e|Plasma cell|IgA expressing|IGHA1
+B03|subtype|Supplementary Fig 2d-e|Plasma cell|IgG expressing|IGHG1
+S3|subtype|Fig 4C-D|Keratinocyte|Follicular / inner bulb|KRT17
+S2|subtype|Fig 4b|Fibroblast|SFRP2 positive|SFRP2
+S2|subtype|Fig 4b|Fibroblast|SFRP4 positive|SFRP4
+S2|subtype|Fig 4b|Fibroblast|COL11A1 positive|COL11A1
+S2|subtype|Fig 4b|Fibroblast|RAMP1 positive|RAMP1
+L2|subtype|Fig 2b|Keratinocyte|Granular|FLG LCE1F
+L2|subtype|Fig 2b|Keratinocyte|Spinous|KRT1 KRT2
+L2|subtype|Fig 2b|Keratinocyte|Basal|KRT15 KRT14 COL17A1
+L2|subtype|Fig 2b|Keratinocyte|Channel|GJB6 ATP1B1 GJB2
+L2|state|Fig 2b|Keratinocyte|Stress|KRT6A S100A8 CXCL10
+L2|state|Fig 2b|Keratinocyte|Cycling|MKI67 TOP2A
+L2|subtype|Fig 2b|Keratinocyte|Follicular / inner root sheath|KRT17 KRT75
+L2|subtype|Fig 2b|Keratinocyte|Follicular / outer root sheath|POSTN LGR5
+L2|subtype|Fig 2b|Keratinocyte|Follicular / outer bulge|FST PTHLH
+L2|subtype|Fig 2b|Keratinocyte|Follicular / sebaceous interface|KRT79 MGST1
+F03|subtype|Fig 1b-c and results|Fibroblast|Reticular|PI16 CD34 MFAP5 DPP4 PCOLCE2 CTHRC1 SLPI
+F03|subtype|Fig 1b-c|Fibroblast|Perivascular|CXCL12 APOE EFEMP1
+F03|subtype|Fig 1b-c|Fibroblast|FRC-like|CCL19 CD74 CH25H IL33
+F03|subtype|Fig 1b-c|Fibroblast|Hair follicle / dermal sheath|DPEP1 MEF2C ASPN
+F03|subtype|Fig 1b-c|Fibroblast|Hair follicle / TNN positive|TNN COCH CRABP1 COL24A1
+F03|subtype|Fig 1b-c and results|Fibroblast|Hair follicle / dermal papilla|CORIN HHIP RSPO3 LEF1
+F03|subtype|Fig 1b-c and results|Fibroblast|Schwann-like / RAMP1 positive|RAMP1 FMO2 FGFBP2 SFRP1
+F03|subtype|Fig 1b-c and results|Fibroblast|Schwann-like / NGFR positive|NGFR CDH19 CLDN1
+E03|subtype|Fig 1D|Endothelial|Lymphatic|CCL21 LYVE1 TFF3 MMRN1
+E04|subtype|Results, lymphatic cluster annotation|Endothelial|Lymphatic / precollector|LYVE1 CCL21
+E04|subtype|Results, lymphatic cluster annotation|Endothelial|Lymphatic / collector|ACKR4
+E04|subtype|Results, lymphatic cluster annotation|Endothelial|Lymphatic / valve|CLDN11 CD24
+E04|state|Results, lymphatic cluster annotation|Endothelial|Cycling lymphatic|MKI67 AURKB
+T1|subtype|Fig 2B|Keratinocyte|Basal|KRT15 COL17A1 DST
+T1|subtype|Fig 2B|Keratinocyte|Follicular|KRT17 TM4SF1 MGST1
+T1|subtype|Fig 2B|Keratinocyte|Spinous|KRT1 KRT10
+T1|subtype|Fig 2B|Keratinocyte|Supraspinous|KRT1 SPRR2E SLURP1 CALML5
+T1|state|Fig 2B|Keratinocyte|Cycling|MKI67 TOP2A CENPF
+F04|subtype|Fig 1E and 2A-B|Fibroblast|Hair follicle / dermal sheath|DPEP1 COL11A1 MYL4

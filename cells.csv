@@ -1,0 +1,21 @@
+label,compartment,cl_id
+B cell,Immune,CL:0000236
+Eccrine gland,Epithelial,
+Endothelial,Vascular,CL:0000115
+Erythroid,Blood,CL:0000232
+Fibroblast,Stromal,CL:0000057
+Glandular,Epithelial,
+Keratinocyte,Epithelial,CL:0000312
+Lymphoid,Immune,
+Mast,Immune,CL:0000097
+Melanocyte,Melanocytic,CL:0000148
+Mural,Stromal,CL:0008034
+Muscle,Stromal,CL:0000187
+Myeloid,Immune,CL:0000763
+NK cell,Immune,CL:0000623
+Nerve-associated,Neural,
+Plasma cell,Immune,CL:0000786
+Schwann,Neural,CL:0002573
+Sebocyte,Epithelial,CL:0000317
+Sweat gland,Epithelial,CL:1000448
+T cell,Immune,CL:0000084

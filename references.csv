@@ -1,0 +1,3 @@
+reference,url,sha256,retrieved
+HGNC,https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt,806c55f9a3527fe220c9d99846677181534529f1231c76e97c015eaa51b96eed,2026-12-12
+CL 2026-11-13,https://purl.obolibrary.org/obo/cl/cl-basic.obo,983f2beffbca7c4a9e8b0f385752010aeec8f020dd6447656d7bd216de211aef,2026-12-12

@@ -1,0 +1,160 @@
+label,symbol,papers,known_datasets,papers_unmapped
+B cell,CD19,2,5,1
+B cell,CD79A,5,9,0
+B cell,IGKC,1,2,0
+B cell,MS4A1,9,10,3
+B cell,MZB1,1,2,0
+Eccrine gland,AQP5,2,3,1
+Eccrine gland,CFTR,1,0,1
+Eccrine gland,DCD,5,9,1
+Eccrine gland,MUCL1,3,5,1
+Eccrine gland,PIP,1,1,0
+Eccrine gland,SCGB2A2,1,1,0
+Eccrine gland,SLC12A2,1,1,0
+Endothelial,CCL21,1,2,0
+Endothelial,CDH5,8,10,2
+Endothelial,CLDN5,6,5,2
+Endothelial,EGFL7,1,1,0
+Endothelial,FLT1,1,2,0
+Endothelial,LYVE1,1,1,0
+Endothelial,PECAM1,9,15,1
+Endothelial,PROX1,2,3,0
+Endothelial,SELE,2,3,0
+Endothelial,SPARCL1,1,1,0
+Endothelial,TM4SF1,1,2,0
+Endothelial,VWF,7,5,2
+Erythroid,HBA1,1,1,0
+Erythroid,HBA2,1,1,0
+Erythroid,HBB,1,1,0
+Fibroblast,APOD,1,1,0
+Fibroblast,CFD,2,3,0
+Fibroblast,COL1A1,9,8,1
+Fibroblast,COL1A2,6,7,1
+Fibroblast,COL3A1,2,3,0
+Fibroblast,DCN,7,9,0
+Fibroblast,LUM,1,1,0
+Fibroblast,PDGFRA,3,1,2
+Fibroblast,THY1,1,1,0
+Fibroblast,VIM,1,1,0
+Glandular,SCGB1B2P,1,1,0
+Keratinocyte,DMKN,1,1,0
+Keratinocyte,ITGA6,1,1,0
+Keratinocyte,ITGB1,1,1,0
+Keratinocyte,KRT1,11,10,3
+Keratinocyte,KRT10,5,8,1
+Keratinocyte,KRT14,7,9,1
+Keratinocyte,KRT2,1,0,1
+Keratinocyte,KRT5,6,9,2
+Keratinocyte,KRT6A,1,4,0
+Keratinocyte,KRTDAP,3,3,0
+Keratinocyte,LY6D,1,0,1
+Keratinocyte,SBSN,2,2,0
+Keratinocyte,TP63,1,1,0
+Lymphoid,CD3D,1,2,0
+Lymphoid,CD3E,1,2,0
+Lymphoid,IL7R,1,2,0
+Lymphoid,TRAC,3,3,1
+Lymphoid,TRBC2,1,1,0
+Lymphoid,ZAP70,1,1,0
+Mast,CMA1,3,2,1
+Mast,CPA3,6,5,2
+Mast,CTSG,3,3,0
+Mast,GATA2,2,1,1
+Mast,HDC,2,2,0
+Mast,IL33R,1,0,1
+Mast,KIT,4,2,2
+Mast,MAOB,1,0,1
+Mast,MS4A2,4,7,1
+Mast,RAB27B,1,0,1
+Mast,RGS13,2,1,1
+Mast,TPSAB1,11,7,3
+Mast,TPSB2,7,5,2
+Mast,VWA5A,2,1,1
+Melanocyte,DCT,11,11,2
+Melanocyte,KIT,2,0,2
+Melanocyte,MC1R,2,2,1
+Melanocyte,MLANA,10,13,1
+Melanocyte,OCA2,2,2,1
+Melanocyte,PMEL,13,9,5
+Melanocyte,TYR,3,2,2
+Melanocyte,TYRP1,7,8,1
+Mural,ACTA2,5,6,1
+Mural,DES,1,1,0
+Mural,ITGA7,1,1,0
+Mural,MYH11,1,1,0
+Mural,MYL9,2,2,0
+Mural,PDGFRB,1,1,0
+Mural,RGS5,2,2,0
+Mural,TAGLN,2,2,0
+Muscle,DES,1,0,1
+Muscle,ITGA8,1,0,1
+Muscle,MYH11,1,2,0
+Muscle,NPNT,1,0,1
+Muscle,RERGL,1,2,0
+Muscle,RGS5,1,2,0
+Muscle,TAGLN,1,2,0
+Myeloid,AIF1,5,3,1
+Myeloid,C1QB,1,0,1
+Myeloid,C1QC,1,0,1
+Myeloid,CD14,1,1,0
+Myeloid,CD163,4,3,2
+Myeloid,CD1C,4,6,1
+Myeloid,CD68,4,3,2
+Myeloid,CD74,2,2,0
+Myeloid,CEBPB,1,0,1
+Myeloid,CLEC10A,1,4,0
+Myeloid,CSF1R,1,0,1
+Myeloid,FCER1A,1,0,1
+Myeloid,FCER1G,1,0,1
+Myeloid,HLA-DPB1,2,3,0
+Myeloid,HLA-DRA,2,2,0
+Myeloid,IL1B,1,2,0
+Myeloid,ITGAM,1,1,0
+Myeloid,ITGAX,3,3,0
+Myeloid,LYZ,7,6,1
+Myeloid,MRC1,2,3,0
+Myeloid,MS4A7,1,0,1
+Myeloid,SERPINA1,1,0,1
+NK cell,GNLY,3,3,0
+NK cell,KIR2DL4,1,0,1
+NK cell,KLRC1,1,0,1
+NK cell,KLRC3,1,1,0
+NK cell,KLRD1,2,2,0
+NK cell,KLRF1,1,1,0
+NK cell,NCAM1,2,2,0
+NK cell,NKG7,4,3,0
+NK cell,XCL2,1,1,0
+Nerve-associated,CDH19,2,5,0
+Nerve-associated,MPZ,3,5,0
+Nerve-associated,PLP1,2,2,0
+Nerve-associated,S100B,2,2,0
+Plasma cell,CD38,1,1,0
+Plasma cell,IGHG1,3,3,0
+Plasma cell,IGKC,1,1,0
+Plasma cell,IGLC1,1,1,0
+Plasma cell,IGLC2,2,2,0
+Plasma cell,JCHAIN,4,7,0
+Plasma cell,MZB1,4,7,0
+Plasma cell,TNFRSF17,2,2,0
+Schwann,CDH19,3,3,0
+Schwann,MPZ,4,4,0
+Schwann,NCAM1,1,2,0
+Schwann,NES,1,0,1
+Schwann,NRXN1,1,2,0
+Schwann,PLP1,1,1,0
+Schwann,S100B,1,1,0
+Schwann,SOX10,1,0,1
+Sebocyte,AWAT2,1,0,1
+Sebocyte,FASN,2,0,2
+Sebocyte,MGST1,1,0,1
+Sweat gland,AQP5,1,4,0
+Sweat gland,DCD,2,1,1
+Sweat gland,KRT19,1,0,1
+Sweat gland,SCGB2A2,1,1,0
+Sweat gland,SNORC,1,4,0
+T cell,CD3D,9,5,3
+T cell,CD3E,4,3,1
+T cell,CD3G,3,3,0
+T cell,CD5,1,0,1
+T cell,LCK,1,1,0
+T cell,TRAC,1,1,0

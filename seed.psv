@@ -1,0 +1,22 @@
+S1|Mural|Pericytes|ACTA2 RGS5 PDGFRB
+S1|Keratinocyte|Epidermal stem and progenitor cells|KRT5 KRT14 TP63 ITGB1 ITGA6
+S1|Keratinocyte|Differentiated keratinocytes|KRT1 KRT10 SBSN KRTDAP
+S1|Fibroblast|Fibroblasts|PDGFRA LUM DCN VIM COL1A2
+S1|Myeloid|Macrophages and dendritic cells|AIF1 LYZ HLA-DRA CD68 ITGAX
+S1|T cell|T cells|CD3D CD3G CD3E LCK
+S1|Endothelial|Vascular endothelial cells|SELE CLDN5 VWF CDH5
+S1|Endothelial|Lymphatic endothelial cells|PROX1 CLDN5 LYVE1
+S1|Erythroid|Erythrocytes|HBA1 HBA2 HBB
+S1|Melanocyte|Melanocytes|PMEL MLANA TYRP1 DCT
+S2|Keratinocyte|Keratinocytes|KRT14 KRT1 DMKN
+S2|Melanocyte|Melanocytes|DCT TYRP1 PMEL
+S2|Eccrine gland|Eccrine gland cells|PIP DCD MUCL1
+S2|Endothelial|Endothelial cells|PECAM1 CDH5 CLDN5
+S2|Fibroblast|Fibroblasts|DCN COL1A1 COL1A2
+S2|Mural|Smooth muscle cells|ACTA2 TAGLN MYL9
+S2|Nerve-associated|Nerve cells|MPZ PLP1 S100B
+S2|T cell|T cells|CD3D CD3E TRAC
+S2|Myeloid|Myeloid cells|CD74 HLA-DRA HLA-DPB1
+S2|Mast|Mast cells|CPA3 TPSAB1 CTSG
+S3|Sweat gland|Sweat glands|KRT19 DCD
+S3|Keratinocyte|Spinous interfollicular keratinocytes|KRT1 KRT10 LY6D
