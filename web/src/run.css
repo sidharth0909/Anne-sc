@@ -1,0 +1,53 @@
+#run09{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding-bottom:28px}
+#run09 .adTop{margin-bottom:0}.signature09{width:30%;max-width:300px}
+#run09 h3{margin:6px 0 16px;font-size:22px;letter-spacing:-.65px}
+#run09 h2{letter-spacing:-.04em}
+#run09 .item{flex-wrap:wrap}.setup09{padding:0 5px;color:var(--hint);font-size:14px}
+#run09 .setup09 button{font-weight:600;min-height:28px}
+.pair09{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:16px}
+#run09 article{min-width:0;overflow-wrap:anywhere;padding:24px}
+#run09 .seg{display:flex;width:100%;margin-bottom:14px}
+#run09 .seg button{flex:1;justify-content:center}
+#run09 [hidden]{display:none!important}
+#run09 button:disabled{cursor:default;opacity:.5}
+#run09 textarea,#run09 .data09 input:not([type=checkbox]){width:100%;margin:7px 0;display:block}
+#run09 textarea{padding:14px;background:var(--fill);border:0;border-radius:16px;font:13px/1.6 Consolas,monospace;color:var(--ink);min-height:158px;resize:vertical}
+#run09 #bg09{min-height:88px}
+#run09 input[type=file]{padding:10px;font-size:14px}
+#run09 input[type=file]::file-selector-button{border:0;background:var(--card);border-radius:12px;color:var(--blue);font-weight:600;padding:7px 13px;margin-right:10px;cursor:pointer}
+#run09 input[type=checkbox]{padding:0;min-height:0;width:18px;height:18px;margin:3px 0 0;flex-shrink:0;accent-color:#0075ed}
+#run09 .check09,.method09{display:flex;align-items:flex-start;gap:10px;cursor:pointer}
+#run09 .check09,#rdsPane label,#bgPane label{margin:16px 0 6px}
+#rdsPane label:not(.check09),#bgPane label{display:block}
+.method09{border-top:1px solid var(--line);padding:12px 2px}
+.method09 small{display:block;color:var(--hint);margin:3px 0 0;font-size:13px;line-height:1.45}
+.method09.off09{color:var(--hint);cursor:default}
+#run09 #size{font-size:14px;min-height:36px}
+#run09 #run{width:100%;margin-top:17px;min-height:46px;font-size:16px}
+#feedback{color:var(--hint);margin-top:10px;font-size:14px}
+#run09 #out{display:grid;gap:16px;scroll-margin-top:98px}
+#run09 #out:empty,.results09 #exportStatus:empty{display:none}
+.notice09{border-radius:14px;background:var(--tint);padding:13px 16px;margin:10px 0;font-size:14px}
+.counts09{display:grid;grid-template-columns:repeat(4,1fr);background:var(--fill);border-radius:18px;padding:16px;margin:18px 0;gap:12px}
+.counts09>div{font-size:13px;color:var(--hint);padding:0 7px}
+.counts09 b{color:var(--ink);display:block;font-size:25px;letter-spacing:-.9px}
+.scroll09{overflow:auto;max-height:540px;margin:14px 0}
+.scroll09 table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:14px}
+.scroll09 th,.scroll09 td{border-bottom:1px solid var(--line);padding:8px 14px 8px 2px}
+.scroll09 th{color:var(--hint);font-size:12px;position:sticky;top:0;background:var(--card);z-index:1}
+.scroll09 td{max-width:310px;overflow-wrap:anywhere;white-space:normal;min-width:98px}
+.scroll09 button{font-weight:600;min-height:32px}
+@media(max-width:810px){.pair09{grid-template-columns:minmax(0,1fr)}.signature09{display:none}#run09 article{padding:18px}#run09 .adTop{padding:21px}#run09 .adTop h2{font-size:30px}.counts09{grid-template-columns:1fr 1fr}#run09 .seg button{font-size:13px}.results09 .row{gap:6px}.results09 .row button{font-size:12px;padding:0 11px}}
+#run09 .adTop{min-height:0;padding:18px 24px;margin:14px 0 0}
+#run09 .adTop h2{font-size:30px}
+#run09 .signature09{display:none}
+#run09 .pair09 details{margin:14px 0}
+#run09 .pair09 summary{cursor:pointer;color:var(--blue);font-size:14px;font-weight:600}
+#run09 .seg button{padding-inline:5px;min-width:0}
+#run09 #best12{flex:1.8}
+#run09 input[type=file]{border:1px dashed var(--blue);width:100%}
+
+#run09 .adTop{background:linear-gradient(110deg,#102751,#233e85 58%,#2551aa);color:white;border-radius:20px}
+#run09 .adTop p{color:#e1eeff;margin-top:5px}
+#run09 .adEyebrow{color:var(--blue);font-size:11px;font-weight:700;letter-spacing:1.45px;margin-bottom:6px}
+#run09 .adRefs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}

@@ -7,7 +7,7 @@ import sqlite3
 ATLAS_TABLES = (
     'audit', 'studies', 'genes', 'cells', 'panglao', 'screened', 'links',
     'staining', 'drivers', 'resources', 'bibliography', 'figures', 'guide',
-    'pathways', 'panel_notes', 'review_07',
+    'pathways', 'panel_notes', 'review_07', 'advisor_methods', 'advisor_context',
 )
 
 ENTRY_POINTS = {
@@ -15,6 +15,7 @@ ENTRY_POINTS = {
     'Subtypes.html': ('Subtype atlas', '4'),
     'Studies.html': ('Study library', '2'),
     'Biology.html': ('Cell connections', '6'),
+    'Annotate.html': ('Annotate clusters', '5'),
 }
 
 
@@ -27,10 +28,11 @@ def render(db, source, output):
     # Prevent text from the database from closing the inline script element.
     embedded_data = json.dumps(data, ensure_ascii=False).replace('<', r'\u003c')
     styles = '\n'.join((source / name).read_text(encoding='utf-8') for name in (
-        'style.css', 'biology.css',
+        'style.css', 'biology.css', 'run.css',
     ))
     scripts = '\n;\n'.join((source / name).read_text(encoding='utf-8') for name in (
-        'art.js', 'biology.js', 'subtypes.js', 'app.js',
+        'art.js', 'biology.js', 'subtypes.js', 'decision.js', 'annotate.js',
+        'consensus.js', 'run.js', 'app.js',
     ))
     template = (source / 'template.html').read_text(encoding='utf-8')
     output.mkdir(parents=True, exist_ok=True)

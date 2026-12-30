@@ -3,7 +3,8 @@ const paths={Subtypes:'M5 3v14q0 3 3 3h8M5 7h11M16 4h6v6h-6zM16 17h6v6h-6z',Mark
 const icon=k=>'<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
 const color={Immune:'#6850cc',Epithelial:'#b04c18',Stromal:'#007963',Neural:'#a23d75',Vascular:'#2562b1',Melanocytic:'#88601e',Blood:'#ba354c',state:'#99580b',caution:'#b33849',atlas:'#16688c',identity:'#117465',subtype:'#7645cc'}
 const pill=(v,k=v)=>'<span class="pill" style="--c:'+(color[k]||'#3268b6')+'">'+esc(v)+'</span>',link=(url,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(t)+' ↗</a>',chips=arr=>'<div class="chipset">'+arr.map(g=>'<button class="chip" data-gene="'+g+'">'+g+'</button>').join('')+'</div>'
-const dict=(rows,key)=>Object.fromEntries(rows.map(x=>[x[key],x])),genes=dict(db.genes,'symbol'),types=dict(db.cells,'label'),links=dict(db.links,'symbol'),roles=['identity','subtype','state','caution','atlas'],nav=['Markers','Cells','Studies','Sources','Subtypes']
+paths.Annotate='M3 5h10M3 11h7M3 17h6M13 16l3 3 6-8'
+const dict=(rows,key)=>Object.fromEntries(rows.map(x=>[x[key],x])),genes=dict(db.genes,'symbol'),types=dict(db.cells,'label'),links=dict(db.links,'symbol'),roles=['identity','subtype','state','caution','atlas'],nav=['Markers','Cells','Studies','Sources','Subtypes','Annotate']
 const select=(id,items,name,all=true)=>'<select id="'+id+'" aria-label="'+name+'">'+(all?'<option value="">'+name+'</option>':'')+items.map(x=>'<option>'+esc(x)+'</option>').join('')+'</select>',search=title=>'<label class="search">'+icon('search')+'<input id="q" type="search" aria-label="'+title+'" placeholder="'+title+'"></label>'
 const group=(arr,key)=>Object.groupBy?Object.groupBy(arr,r=>r[key]):arr.reduce((a,r)=>{(a[r[key]]??=[]).push(r);return a},Object.create(null))
 const byGene=group(db.audit,'symbol'),stain=group(db.staining,'symbol'),drivers=group(db.drivers,'symbol')
@@ -13,17 +14,19 @@ theme(!!window.matchMedia?.('(prefers-color-scheme: dark)').matches)
 $('#theme').onclick=()=>theme(!document.documentElement.classList.contains('dark'))
 $('#numbers').innerHTML=[[db.genes.length,'Genes'],[db.cells.length,'Cell labels'],[db.audit.length,'Records'],[db.bibliography.length,'References']].map(([n,l])=>'<div><b>'+n+'</b>'+l+'</div>').join('')
 function go(n){
+ if(mode===5&&analysis09)analysis09.scrollY=window.scrollY
  mode=n;filter='';page=studyTab=0;
  $('nav').innerHTML=nav.map((x,i)=>'<button class="'+((n===6?4:n)===i?'on':'')+'" aria-pressed="'+((n===6?4:n)===i)+'" onclick="go('+i+')">'+icon(x)+x+'</button>').join('')
  $('.hero').hidden=n!==0
- app.innerHTML='<div class="heading"><h2>'+['Marker explorer','Cell types','Study library','Data sources','Subtype atlas',,'Cell connections'][n]+'</h2>'+(n===0?'<button class="primary" onclick="save(rows,\'evidence\')">'+icon('export')+'Export CSV</button>':'')+'</div>'
+ app.innerHTML='<div class="heading"><h2>'+['Marker explorer','Cell types','Study library','Data sources','Subtype atlas','Annotate clusters','Cell connections'][n]+'</h2>'+(n===0?'<button class="primary" onclick="save(rows,\'evidence\')">'+icon('export')+'Export CSV</button>':'')+'</div>'
  if(!n){app.innerHTML+='<div class="card"><div class="filters">'+search('Gene, alias, disease or study')+select('cell',Object.keys(types).sort(),'All cells')+select('src',db.studies.filter(x=>db.audit.some(a=>a.source_id===x.id)).map(x=>x.id+' · '+x.context),'All studies')+'<button class="reset" onclick="go(0)">Reset</button></div><div class="item controls"><div class="seg"></div><span class="meta" id="count"></span></div><div id="out"></div></div>';draw()}
  if(n===1)cells()
  if(n===2){app.innerHTML+='<div class="stack"><div class="row">'+search('Author, journal, PMID or disease')+'<div class="seg" id="scope"></div></div><div class="item"><small id="libraryCount"></small><button id="bib" class="secondary">Export references</button></div><div class="grid" id="out"></div></div>';studies(0)}
  if(n===3)sources()
  if(n===4)subtypes()
+ if(n===5)annotate()
  if(n===6)biology()
- window.scrollTo(0,0)
+ window.scrollTo(0,n===5?analysis09.scrollY:0)
 }
 app.oninput=e=>{if(e.target.id==='mobilePick')return;page=0;if(!mode)draw();if(mode===1)compare();if(mode===2)studies(studyTab);if(mode===4)paintSubtypes();if(mode===6)pickPaths()}
 function changeRole(i){filter=roles[i]||'';page=0;draw()}
