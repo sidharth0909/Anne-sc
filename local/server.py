@@ -8,8 +8,9 @@ from classifiers import has_model
 
 WORKER_DIR = Path(__file__).resolve().parent
 PROJECT = WORKER_DIR.parent
-PAGES = ('Annotate.html', 'Explore.html', 'Studies.html', 'Subtypes.html', 'Biology.html')
+PAGES = ('Annotate.html', 'Explore.html', 'Studies.html', 'Subtypes.html', 'Biology.html', 'Advisor.html')
 DEMOS = ('synthetic-query.rds', 'synthetic-reference.rds')
+MODEL_ROUTES = {'/api/advisor': 16000, '/api/chat': 256000}
 LIMIT = 4*1024**3
 ROUTES = {'anne','ora','celltypist','svm','seurat'}
 BUSY = threading.Lock()
@@ -95,7 +96,7 @@ class Handler(BaseHTTPRequestHandler):
         if page in PAGES:
             file = PROJECT / 'web' / 'dist' / page
             kind = 'text/html; charset=utf-8'
-        elif page in ('METHODS.md', 'RUN.md'):
+        elif page in ('METHODS.md', 'RUN.md', 'ADVISOR.md'):
             file = PROJECT / 'docs' / page
             kind = 'text/plain; charset=utf-8'
         elif page.startswith('examples/') and page.removeprefix('examples/') in DEMOS:
@@ -108,7 +109,11 @@ class Handler(BaseHTTPRequestHandler):
         self.send(file.read_bytes(),kind=kind)
 
     def do_POST(self):
-        if not self.allowed() or self.headers.get('Origin')!='http://'+self.server.address or self.headers.get('X-Anne')!='1.4' or self.path not in ('/api/run','/api/export'):
+        if not self.allowed() or self.headers.get('Origin')!='http://'+self.server.address or self.headers.get('X-Anne')!='1.4':
+            return self.send({},403)
+        if self.path in MODEL_ROUTES:
+            return self.handle_model()
+        if self.path not in ('/api/run','/api/export'):
             return self.send({},403)
         if not BUSY.acquire(False):return self.send({'error':'Another run is in progress. Try again when it finishes.'},409)
         try:
@@ -122,6 +127,27 @@ class Handler(BaseHTTPRequestHandler):
         if result is not None:
             try:self.send(result)
             except (BrokenPipeError,ConnectionResetError):pass
+
+    def handle_model(self):
+        try:
+            self.connection.settimeout(180)
+            size = int(self.headers.get('Content-Length', 0))
+            if not 0 < size < MODEL_ROUTES[self.path]:
+                raise ValueError('Invalid model request size.')
+            payload = json.loads(self.rfile.read(size))
+            if not isinstance(payload, dict):
+                raise ValueError('Expected a model request object.')
+            if self.path == '/api/chat':
+                from agent14 import answer
+            else:
+                from hybrid import answer
+            self.send(answer(payload))
+        except (BrokenPipeError,ConnectionResetError,ConnectionAbortedError):
+            return
+        except ImportError:
+            self.send({'error':'Model runtime unavailable. See the local model setup in README.md.'},503)
+        except Exception as error:
+            self.send({'error':str(error)[:250]},400)
     def handle_job(self,folder):
         cfg=json.loads(unquote(self.headers['X-Setup']))
         cfg['export']=self.path=='/api/export'

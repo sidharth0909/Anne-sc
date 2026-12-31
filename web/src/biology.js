@@ -96,7 +96,7 @@ function pickPaths(choice,jump=false){
  const q=$('#q').value.trim().toLowerCase(),t=$('#bioTopic').value,m=$('#bioModel').value
  const list=db.pathways.filter(p=>(!t||p.topic===t)&&(!m||p.model===m)&&[...Object.values(p),...pathWords(p.id).flatMap(s=>[s.title,s.first_author,s.pmid,s.journal]),...contextPanels(p.id).map(n=>n.label+' '+n.population)].join(' ').toLowerCase().includes(q))
  const id=list.find(p=>p.id===choice)?.id||list[0]?.id
- $('#studyPicker').innerHTML='<div class="pickCount">'+list.length+' of '+db.pathways.length+' diagrams</div><select id="mobilePick" aria-label="Diagram">'+list.map(p=>'<option value="'+p.id+'" '+(p.id===id?'selected':'')+'>'+p.id+' · '+esc(p.title)+'</option>').join('')+'</select><div class="pickList">'+list.map(p=>'<button aria-pressed="'+(p.id===id)+'" onclick="pickPaths(\''+p.id+'\',true)"><small>'+p.id+' · '+esc(p.topic)+'</small><strong>'+esc(p.title)+'</strong></button>').join('')+'</div>'
+ $('#studyPicker').innerHTML='<button class="askBio" data-explain-path>Explain with ANNE ↗</button><div class="pickCount">'+list.length+' of '+db.pathways.length+' diagrams</div><select id="mobilePick" aria-label="Diagram">'+list.map(p=>'<option value="'+p.id+'" '+(p.id===id?'selected':'')+'>'+p.id+' · '+esc(p.title)+'</option>').join('')+'</select><div class="pickList">'+list.map(p=>'<button aria-pressed="'+(p.id===id)+'" onclick="pickPaths(\''+p.id+'\',true)"><small>'+p.id+' · '+esc(p.topic)+'</small><strong>'+esc(p.title)+'</strong></button>').join('')+'</div>'
  $('#mobilePick').onchange=e=>pickPaths(e.target.value,true)
  $('#bioView').innerHTML=id?pathBody(id)+safeguard07():'<h3>No diagrams found</h3><p>Try a broader search or clear the filters.</p>'
  const active=$('.pickList button[aria-pressed="true"]')

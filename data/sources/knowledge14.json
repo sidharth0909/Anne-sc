@@ -1,0 +1,641 @@
+[
+  [
+    "Markers",
+    "All cells/Cell filter/Cell type filter",
+    "Restricts records to a broad cell label. A gene can occur in several lineages. Select Keratinocyte and search KRT14."
+  ],
+  [
+    "Markers",
+    "All studies/Study filter/Source filter",
+    "Limits observations to one paper. Check whether the association depends on a single cohort. Compare one paper with All studies."
+  ],
+  [
+    "Markers",
+    "Identity/Identity markers",
+    "Shows evidence for broad cell labels. These records contribute to broad marker panels. Check several epithelial genes before calling a keratinocyte."
+  ],
+  [
+    "Markers",
+    "Subtype/Subtype markers",
+    "Shows evidence for narrower populations within a lineage. It refines an established parent identity. Compare basal and spinous keratinocytes."
+  ],
+  [
+    "Markers",
+    "State/Cell state",
+    "Highlights activity such as stress or inflammation. Different lineages can share the same response. Check lineage markers separately from a shared interferon response."
+  ],
+  [
+    "Markers",
+    "Caution",
+    "Flags observations that need extra interpretation. They can warn you about misleading labels. Open the gene and read the cross-check before using it."
+  ],
+  [
+    "Markers",
+    "Atlas",
+    "Shows observations from atlas resources. This separates reference context from the identity panel. Compare the atlas observation with primary studies."
+  ],
+  [
+    "Markers",
+    "All/All roles/Evidence types",
+    "Combines all evidence roles under your current filters. Counts are observations. A gene can appear several times. Choose Identity for the broad scoring panel alone."
+  ],
+  [
+    "Markers",
+    "Export CSV/Export",
+    "Downloads filtered evidence rows across pages. Keep the source and interpretation alongside each gene. Filter a lineage first to make a focused file."
+  ],
+  [
+    "Markers",
+    "Gene details/Evidence/Records/Gene row",
+    "Opens all source records for a selected gene. A gene may have different roles outside the current filters. Select KRT5 and compare populations. Export in the dialog saves the active evidence table."
+  ],
+  [
+    "Markers",
+    "Previous/Next page/Pagination",
+    "Moves through matching genes. Browse without losing filters. Select Next to see more genes."
+  ],
+  [
+    "Cells",
+    "Compare broad panels/Left/Right/Compare cells/Dropdowns",
+    "Selects two broad identity panels for comparison. It separates distinguishing genes from shared markers. Choose B cell and T cell, then inspect the middle column."
+  ],
+  [
+    "Cells",
+    "Shared/Common markers/Overlap",
+    "Shows genes present in both selected identity panels. A shared marker alone cannot separate the two labels. Look for additional genes in the outer columns."
+  ],
+  [
+    "Cells",
+    "Only/Unique markers/Exclusive",
+    "Shows genes in one selected panel but absent from the other panel. These genes may help distinguish the pair. Panel absence does not imply zero expression. Check both panels and verify the gene in your data."
+  ],
+  [
+    "Cells",
+    "Browse subtypes by lineage/Subtype panels",
+    "Opens narrower groups under a parent lineage. Resolve the broad cell type first. After identifying keratinocytes, compare basal and spinous panels."
+  ],
+  [
+    "Cells",
+    "View evidence/Gene chips",
+    "View evidence filters the marker explorer by cell label. Gene chips open the individual record. Inspect original observations before accepting a label. Open a cell card and check more than one marker."
+  ],
+  [
+    "Studies",
+    "Read source/PMID/DOI",
+    "Opens a linked paper or citation record. Check the original tissue, assay and cohort. Use Read source to verify a reported population."
+  ],
+  [
+    "Studies",
+    "Context only/Records/Shared with",
+    "Context only means no imported marker observations. Records lists imported evidence. Shared with flags reused dataset accessions. Two papers can reuse cells. Compare the sample accessions before counting independent support."
+  ],
+  [
+    "Sources",
+    "HPA skin/Human Protein Atlas export",
+    "Downloads skin protein staining observations. RNA and tissue staining provide complementary evidence. Check tissue layer and staining reliability."
+  ],
+  [
+    "Sources",
+    "CellTypist export/CellTypist button",
+    "Downloads ranked marker weights from the adult skin model. A weight describes the classifier, not a prediction for your cells. Compare the rank across cell classes."
+  ],
+  [
+    "Sources",
+    "PanglaoDB export/PanglaoDB button",
+    "Downloads the saved marker comparison. Cross-check published panels against another resource. Inspect species and tissue before transferring labels."
+  ],
+  [
+    "Sources",
+    "Bibliography/References",
+    "Exports the indexed paper list and citation metadata. Use it to trace conclusions to publications. Search the downloaded CSV by PMID."
+  ],
+  [
+    "Sources",
+    "Figure checks",
+    "Exports recorded figure locations and notes. Check which observations were visually reviewed. Open the original figure and compare its legend."
+  ],
+  [
+    "Sources",
+    "Visit resource/Further reading/Tutorials",
+    "Opens an external database, paper or tutorial. Tutorials explain workflows. They are separate from scored evidence. Use a tutorial to understand analysis choices and cite primary data for biological claims."
+  ],
+  [
+    "Sources",
+    "Methods and limitations/How to read the atlas",
+    "Explains coverage, inclusion and possible overlap. Evidence counts do not measure accuracy. Check study reuse and preprint status."
+  ],
+  [
+    "Subtypes",
+    "All lineages/Lineage/Parent label",
+    "Selects the broad family whose panels you want to see. Some subtype names have different meanings across lineages. Use the Fibroblast shortcut, then compare papillary and reticular panels."
+  ],
+  [
+    "Subtypes",
+    "All papers/Evidence scope",
+    "Includes all eligible subtype evidence before other filters. Start here for coverage, then check how much support remains under stricter criteria. Switch to Articles only for comparison."
+  ],
+  [
+    "Subtypes",
+    "Multiple papers",
+    "Keeps populations reported by more than one paper. Papers can support a population using different genes or shared cohorts. Compare with Recurring markers to look for repeated genes."
+  ],
+  [
+    "Subtypes",
+    "Recurring markers/Repeated markers/Multiplier",
+    "Keeps panels with at least one gene reported more than once for that population. It tests agreement at gene level. Other genes remain visible for context. A ×2 badge means two reports, not twice the expression."
+  ],
+  [
+    "Subtypes",
+    "Exclude project sources",
+    "Drops observations from the flagged project studies. Check how dependent a panel is on local sources. Compare panel coverage before and after exclusion."
+  ],
+  [
+    "Subtypes",
+    "Articles only",
+    "Keeps article records and excludes preprint records. Check whether the panel depends on preliminary evidence. Compare the remaining genes with All papers."
+  ],
+  [
+    "Subtypes",
+    "New in 0.6/100+ citations",
+    "New in 0.6 limits evidence to that release. 100+ selects papers with at least 100 recorded citations. These filters describe publications, not marker accuracy. Use Multiple papers for repeat support instead."
+  ],
+  [
+    "Subtypes",
+    "Export panels",
+    "Downloads the evidence behind matching subtype panels. Preserve gene and study provenance for review. Select a lineage and evidence scope first."
+  ],
+  [
+    "Subtypes",
+    "Check source panels/Open paper/Source panels",
+    "Expands the sources behind each population and links to the papers. Similar names can hide different definitions. Compare individual marker lists before merging subtypes."
+  ],
+  [
+    "Subtypes",
+    "Related biology/Cell connections",
+    "Opens linked biological explanations or the full diagram collection. Investigate what a cell might do after resolving identity. Compare the disease and experimental model to your sample."
+  ],
+  [
+    "Subtypes",
+    "References/Figure checks",
+    "Downloads the bibliography or figure review notes. Check primary evidence and figure locations. Use Export panels for filtered marker rows."
+  ],
+  [
+    "Annotate",
+    "FindAllMarkers/Marker CSV/CSV or TSV/Upload data/Paste or inspect markers",
+    "Loads a table with cluster and gene columns. You can paste it or select a file. A ranked list supports marker review without loading individual cells. Include avg_log2FC and p_val_adj when available. A top list cannot recover cell-level expression."
+  ],
+  [
+    "Annotate",
+    "Seurat RDS/Query/RNA counts",
+    "Uses a clustered Seurat object containing raw RNA counts. Per-cell classifiers need profiles that a DEG table cannot reconstruct. Select your query and check the cluster metadata column before running locally."
+  ],
+  [
+    "Annotate",
+    "Cluster settings/Cluster metadata column/idents",
+    "Identifies the field that groups cells into clusters. The wrong column summarizes different groups. Use seurat_clusters or @idents for the active identities."
+  ],
+  [
+    "Annotate",
+    "Independent reference/Reference label column/Reference RDS",
+    "Loads a separate labeled dataset and identifies its cell-type column. Transfer and SVM need examples with known labels. Match tissue, species, assay and label depth. Avoid training on the query itself."
+  ],
+  [
+    "Annotate",
+    "Trust/Trusted files",
+    "Confirms that you trust the origin of the serialized R objects. Reading an untrusted RDS can be unsafe. Only confirm after verifying the source of both objects."
+  ],
+  [
+    "Annotate",
+    "Try sample data/Mixed markers/Demo/Load synthetic query",
+    "Loads example inputs. Mixed markers demonstrates ambiguous evidence. Practice the workflow without using patient data. Compare the ordinary example with the mixed one. Mixed markers do not prove communication."
+  ],
+  [
+    "Annotate",
+    "Complete positive DEG list/Full positive DEG table",
+    "Declares that you supplied all qualifying positive markers. Enrichment requires more than a truncated ranking. Leave it off for top 20 or top 25 lists."
+  ],
+  [
+    "Annotate",
+    "Tested genes for enrichment/Background/Gene universe",
+    "Supplies all genes tested in the comparison, including nonsignificant ones. Enrichment compares the observed overlap against this pool. Use the tested gene list for the same contrast, never just the significant hits."
+  ],
+  [
+    "Annotate",
+    "Recommended",
+    "Selects compatible methods for the current setup. Start with a smaller set fitted to your data. Review the checked methods before running."
+  ],
+  [
+    "Annotate",
+    "Custom",
+    "Lets you choose compatible methods by checkbox. Control which workflows contribute results. Select one method to isolate its predictions."
+  ],
+  [
+    "Annotate",
+    "All/All methods",
+    "Selects every compatible local method. Compare results without enabling methods missing required inputs. Check whether methods share evidence before interpreting agreement."
+  ],
+  [
+    "Annotate",
+    "Unavailable methods/Disabled methods",
+    "Shows why a method cannot currently run. Missing files, an incompatible input or an unavailable worker can block execution. Expand the list to read each reason."
+  ],
+  [
+    "Annotate",
+    "Top 20/Top 25/All markers/Marker limit",
+    "Sets how many ranked positives the ANNE-sc marker review uses per cluster. All markers uses the supplied positives. A shorter list emphasizes leading hits. A longer list can recover weaker markers or add noise. Compare labels at 20 and 25. This setting does not truncate enrichment."
+  ],
+  [
+    "Annotate",
+    "Run annotation/Run method/Run button",
+    "Starts the checked methods on your current inputs. Review their outputs together before assigning labels. Check unavailable methods first and keep this tab open."
+  ],
+  [
+    "Annotate",
+    "Clear analysis/Clear plan/Open Advisor/Edit in Advisor",
+    "Clear analysis removes data and results but keeps the plan. Clear plan also removes Advisor settings. Open Advisor lets you review choices. Separate a fresh dataset from a change of strategy. Download results before clearing or applying a replacement plan."
+  ],
+  [
+    "Annotate",
+    "Consensus/Agreement/Single source/Shared evidence/Conflict/Unresolved/Need review",
+    "Agreement requires matching labels from independent evidence families without conflict. Single source means one method supported a label. Shared evidence means overlapping sources. Conflict indicates disagreement and unresolved means no consensus. Counting correlated methods as independent can inflate confidence. Open Review evidence to compare the candidate, individual calls and reasons."
+  ],
+  [
+    "Annotate",
+    "Candidate/Review evidence/Cluster number/Methods and references",
+    "A candidate is a tentative label. Select a cluster number to open its evidence and check the method references. A plausible candidate may still lack consensus. Check competing labels and the markers supporting each."
+  ],
+  [
+    "Annotate",
+    "Cluster CSV/Cells CSV/Annotated RDS/Run report",
+    "Cluster CSV gives one row per cluster. Cells CSV lists individual predictions. Annotated RDS adds results to a copy. Run report saves settings, versions and results as JSON. Use the output that fits your next analysis. Keep the run report for reproducibility. Cell and RDS exports require an RDS run."
+  ],
+  [
+    "Biology",
+    "All topics/Topic filter/Topics",
+    "Filters diagrams by disease or biological process. A mechanism can depend on context. Compare wound repair with psoriasis."
+  ],
+  [
+    "Biology",
+    "All models/Model filter/Models",
+    "Filters by experimental system, such as mouse or human tissue. Animal perturbations and human observations answer different questions. Check the study design before applying a mechanism to human skin."
+  ],
+  [
+    "Biology",
+    "Diagram picker/Study diagrams/Arrows/Dotted lines/Connections",
+    "Select a study to see the proposed sequence and its evidence. Dotted lines indicate associations or review steps. Even solid arrows summarize experiments and do not prove direct binding in your sample. Check the model, limitations and linked paper."
+  ],
+  [
+    "Biology",
+    "Save SVG/Download diagram/Save decision tree",
+    "Downloads an editable vector figure or the mixed-marker review tree. Keep the study context with a figure you can enlarge. Retain the PMID and model when sharing the diagram."
+  ],
+  [
+    "Biology",
+    "Diagrams as data/New references",
+    "Exports diagram records or the context review table. Trace each summary back to its paper. Use the reference IDs to join the exports."
+  ],
+  [
+    "Biology",
+    "Subtype markers/Related panels",
+    "Links the biology view back to cell identity panels. Signaling and identity require separate evidence. Check a lineage before interpreting a pathway."
+  ],
+  [
+    "Advisor",
+    "Sample details/Presets/Examples",
+    "Examples load study scenarios. Sample details lets you edit the assumptions. The same method may not fit another tissue or input. Compare the lupus DEG and psoriasis Seurat examples before choosing your own settings."
+  ],
+  [
+    "Advisor",
+    "View methods/Show more methods/Steps, limitations and research",
+    "Opens compatible workflows and their assumptions. The first choice is not a measured accuracy estimate. Compare input requirements, failure modes and original studies."
+  ],
+  [
+    "Advisor",
+    "Exclusions/How the advisor decides/Sample context",
+    "Shows selection rules and why methods were ruled out. A missing input is different from poor benchmark performance. Inspect the exclusion reason before changing settings."
+  ],
+  [
+    "Advisor",
+    "Benchmarks/Benchmark settings",
+    "Shows or downloads evaluations and their limitations. Accuracy depends on datasets, label depth and test design. Look for independent donors and similar tissues."
+  ],
+  [
+    "Advisor",
+    "Method library/Save report/Save script/Starter",
+    "Downloads the catalog, your recommendation report or an example script. Preserve the rationale and review code before using it. A starter script still needs your paths, data and checks."
+  ],
+  [
+    "Advisor",
+    "Compare with local AI/Local evidence ranking/Qwen/Related reading",
+    "Ranks relevant evidence and can use the local model to highlight a check. Check the cited studies for applicability. The model does not measure accuracy on your cells. Compare the stated limitation with your biopsy and inputs."
+  ],
+  [
+    "Advisor",
+    "Run methods in Annotate/Use selected/Automatic",
+    "Sends your chosen local methods or an automatic plan to Annotate. Advisor can discuss more methods than the local worker can run. Confirm the compatible methods in Annotate before pressing Run."
+  ],
+  [
+    "App",
+    "Search/Search bar",
+    "Narrows the current page using the text you enter. Filter first to reduce unrelated results. Clear the text to see all records in the selected scope."
+  ],
+  [
+    "App",
+    "Reset",
+    "Restores this page’s default selections. It removes filter choices that might hide matches. Check your current settings before resetting."
+  ],
+  [
+    "App",
+    "Theme/Dark mode/Light mode",
+    "Switches between light and dark display. Choose the contrast you find easier to read. The theme does not change your data."
+  ],
+  [
+    "App",
+    "Explain with ANNE/Ask ANNE",
+    "Sends the selected gene, panel, diagram or cluster to chat. It keeps the explanation tied to the item you chose. Check the linked evidence before accepting an interpretation."
+  ],
+  [
+    "App",
+    "History/Resume/Read saved chat/Export chat/Delete chat/New chat",
+    "History lists saved chats. Resume continues a matching context, Read shows an archive, Export saves JSON, and Delete removes a saved chat. Keeping run histories separate prevents results from different analyses being mixed. New chat resets the conversation without clearing your analysis."
+  ],
+  [
+    "App",
+    "Settings/Research interest/Save conversations/Explanation depth/Simple/Critical review",
+    "Choose reading depth, research interest and workflow. Saved chats stay in this browser and may contain result summaries. Leave saving off for sensitive discussions and omit identifiers."
+  ],
+  [
+    "Concept",
+    "RNA sequencing/RNA-seq",
+    "RNA sequencing estimates the abundance of RNA molecules by sequencing fragments from a sample. Bulk RNA-seq summarizes a mixture of cells. Single-cell RNA-seq retains cell barcodes or separate cell measurements. For a tissue with two cell types, bulk changes can reflect changing proportions or changing expression within cells.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Count matrix/Expression matrix/Raw counts",
+    "An expression matrix organizes genes and cells. A raw count is the number of captured molecules or reads assigned to a feature in a cell, depending on the assay. Cell-level variation is lost when you reduce a matrix to a list of top markers. In Seurat, check the RNA assay and counts layer before choosing a count-based method.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Spatial spots/Spot composition/Spatial transcriptomics",
+    "Spatial assays retain location. A capture spot may contain RNA from multiple cells. Assigning one cell label to a mixed spot can hide other populations. Use a composition method such as RCTD for suitable spot counts and a matched reference. Segmented cells require a different analysis.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Seurat/Seurat object",
+    "Seurat is an R toolkit for single-cell data. A Seurat object can contain expression matrices, metadata and analysis results. Keeping cell identifiers aligned lets you relate clusters to expression and sample information. Check that the RNA assay, cluster labels and counts are present before using an RDS file here.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Dropout/Zero counts",
+    "A zero in the matrix means no molecules were recorded for that gene in that cell. Limited sampling can miss transcripts, especially at low abundance. Compare detection across many cells and multiple supporting genes before concluding absence.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Quality control/QC/QC filtering/Filtering cells/QC thresholds/QC metrics/Filter cells",
+    "Quality control checks whether each cell profile is reliable enough for analysis. Inspect counts, detected genes, mitochondrial fraction, doublets and contamination before clustering. Extremes can reflect damaged cells, but real populations also differ. Compare distributions within samples rather than copying a universal cutoff. In Seurat, inspect nCount_RNA, nFeature_RNA and percent.mt by sample. Flag outliers, compare retained populations and record exclusions. FindAllMarkers alone cannot recover per-cell QC.",
+    "https://bioconductor.org/books/3.12/OSCA/quality-control.html"
+  ],
+  [
+    "Concept",
+    "Mitochondrial fraction/Mitochondrial genes/Mitochondrial percentage/Mitochondrial RNA/Percent.mt/MT percent/Mitochondrial cutoff/Mitochondrial/mt genes",
+    "The percentage of counts assigned to mitochondrial genes is a per-cell QC measure. A high fraction can accompany RNA loss or reflect normal tissue metabolism. A universal percentage can remove valid cells. Inspect percent.mt against detected genes for each sample. Check gene naming and compare which populations would be lost before filtering.",
+    "https://bioconductor.org/books/3.12/OSCA/quality-control.html"
+  ],
+  [
+    "Concept",
+    "nFeature_RNA/Detected genes/Gene complexity",
+    "Counts the different genes detected in each cell. Low complexity may indicate poor capture. High values can flag multiple cells or genuinely complex cells. Compare with total counts and mitochondrial fraction within each sample before excluding outliers.",
+    "https://bioconductor.org/books/3.12/OSCA/quality-control.html"
+  ],
+  [
+    "Concept",
+    "nCount_RNA/Library size/UMI/UMIs",
+    "Total RNA assay counts per cell. In a UMI assay, unique molecular identifiers help distinguish captured molecules from amplification copies. Low counts can reflect limited capture. Very high counts may reflect large cells or doublets. Plot nCount_RNA against nFeature_RNA by sample. Repeated counts of one gene raise the total without adding detected genes.",
+    "https://bioconductor.org/books/3.12/OSCA/quality-control.html"
+  ],
+  [
+    "Concept",
+    "Doublet/Doublets/Multiplet/Multiplets",
+    "Two or more cells can be recorded under one barcode. Their combined profile may look like a new subtype or a mixed lineage. Check individual barcodes, counts, doublet scores and incompatible markers together. A cluster-level list is insufficient.",
+    "https://www.sc-best-practices.org/preprocessing-visualization/quality-control/"
+  ],
+  [
+    "Concept",
+    "Ambient RNA/Contamination/Soup",
+    "RNA released into the suspension can appear in unrelated droplets. A low signal from an abundant neighboring cell type can mislead annotation. Compare empty droplets and background profiles, if available, with coordinated expression of several lineage markers.",
+    "https://www.sc-best-practices.org/preprocessing-visualization/quality-control/"
+  ],
+  [
+    "Concept",
+    "Outlier/Outliers/MAD/Thresholds/Cutoffs",
+    "The median absolute deviation measures how far values typically fall from their median. Outlier rules flag unusual cells relative to comparable samples. They can fail when most cells are poor quality. Inspect distributions per batch and evaluate how candidate thresholds change cell-type recovery.",
+    "https://www.sc-best-practices.org/preprocessing-visualization/quality-control/"
+  ],
+  [
+    "Concept",
+    "Single cell RNA sequencing/Single cell RNA/scRNA-seq/scRNA/scRNAseq/Single cell sequencing",
+    "Single-cell RNA sequencing measures captured RNA molecules separately for individual cells. It reveals cell populations and activity that a tissue average can hide. Start with a gene-by-cell matrix, check quality, normalize, cluster and annotate using several markers.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Normalization/Normalize/Log normalization/Log normalized expression",
+    "Normalization adjusts expression for differences such as total captured counts. A log transform compresses the range. Raw count differences may reflect sequencing depth as well as biology. Keep the raw counts for methods that require them. Do not supply log values to a count model.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Variable genes/Highly variable features/HVGs",
+    "These features vary across cells more than expected for their abundance. They help focus dimension reduction on differences between cells. Check whether technical or stress genes dominate the chosen features.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "PCA/Principal components",
+    "Principal component analysis summarizes correlated expression patterns along axes of variation. It reduces the dimensionality used to find similar cells. Check genes driving each component to see whether it reflects lineage or a technical effect.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "UMAP/Embedding",
+    "UMAP places cells on a low-dimensional map using a neighborhood graph. It helps explore local similarity. Distance on the plot alone cannot establish lineage or signaling. Use cell-level data or stored coordinates. A ranked cluster marker table cannot reconstruct a cell UMAP.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Clustering/Clusters/Resolution/Subclustering",
+    "Clustering groups cells with similar expression. Subclustering repeats the analysis within a selected population. A higher graph resolution often gives more groups. A cluster can reflect a state or a batch rather than a distinct type. Compare markers and donor representation across several resolutions before naming a subtype.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "DEGs/DEG/Differential expression/Differentially expressed genes/FindMarkers",
+    "Differential expression asks which genes differ between groups. A DEG is a differentially expressed gene. A cluster marker is relative to the comparison group. Disease effects and identity are different questions. Check direction, effect size, detection fractions and adjusted P values. Compare donors for condition-level claims.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "avg_log2FC/Log fold change/Log2FC/Upregulated/Downregulated",
+    "A log2 fold change describes relative expression between groups. Positive values favor the first group and negative values favor the comparison group. The direction depends on the contrast. An effect size alone cannot establish specificity. A log2 ratio of 1 represents roughly twice the expression on the original scale. Check the method and comparison.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "pct.1/pct.2/Detection fraction",
+    "These columns report the fractions of cells with detectable expression in the compared groups. A marker detected in both groups may be less discriminating. Compare 0.8 versus 0.1 with 0.8 versus 0.75. Check the effect size as well.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "p_val_adj/Adjusted p value/Adjusted p values/Multiple testing/FDR",
+    "An adjusted P value accounts for testing many genes. The correction depends on the method. Statistical significance cannot tell you whether the difference identifies a cell type. Read it with fold change and detection fractions. Check the correction before calling it an FDR.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "FindAllMarkers",
+    "Seurat compares each identity group with other cells to find distinguishing genes. The result summarizes clusters and lacks individual cell profiles. Check cluster and gene columns. Record whether the export contains only positive markers and whether it was truncated.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Gene markers/Marker genes/Marker gene/Gene marker/Cell markers/Canonical markers",
+    "A marker is a gene whose expression helps recognize a population or biological state. Few genes uniquely identify one population in every tissue. Check several positive markers and competing lineage markers within the same cells. Use a tissue-matched reference.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Cell annotation/Cell type annotation/Annotation methods/Annotate cells",
+    "Annotation assigns a biological label using markers, labeled references or a trained classifier. Cluster numbers describe groups but do not explain their identity. Start with broad labels, check uncertainty, then refine within a supported parent lineage.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Cell type/Cell identity/Cell state/Subtype/Lineage",
+    "Identity describes what a cell is, subtype refines that identity, and state describes current activity. Inflammation can change genes across many lineages without creating a new cell type. A keratinocyte can have a basal identity and an inflammatory state at the same time.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Batch effect/Batch effects/Integration",
+    "Technical differences between samples can separate otherwise similar cells. Integration tries to align shared structure. Overcorrection can hide a genuine disease effect. Compare cell composition and markers by donor and condition before and after alignment.",
+    "https://satijalab.org/seurat/articles/pbmc3k_tutorial"
+  ],
+  [
+    "Concept",
+    "Gene expression/Genes/Gene/DNA/RNA/mRNA/Proteins/Transcription/Translation",
+    "DNA stores genetic information. Transcription makes RNA. Translation uses messenger RNA to produce a protein. RNA abundance cannot establish protein abundance, location or activity. Check protein staining when a claim depends on where a receptor is located.",
+    "https://openstax.org/books/biology-2e/pages/16-chapter-summary"
+  ],
+  [
+    "Concept",
+    "Ligand/Receptor/Ligand receptor/Cell communication/Cell cell communication/Signaling",
+    "A ligand can bind a receptor on a responding cell. Expression can suggest a possible sender and receiver. RNA alone does not establish binding, proximity or a functional response. Check separate populations, spatial evidence and experiments that perturb the proposed pathway.",
+    "https://www.sc-best-practices.org/mechanisms/cell-cell-communication/"
+  ],
+  [
+    "Studies",
+    "Included",
+    "All sources accepted into the library, including studies used only for background. Only some contribute markers to annotation."
+  ],
+  [
+    "Studies",
+    "Screened only",
+    "Papers checked at the abstract stage and kept separate from Included. Each entry explains the screening decision. No markers were imported from these papers."
+  ],
+  [
+    "Studies",
+    "New in 0.6",
+    "Studies added in ANNE-sc version 0.6. The number refers to the app release, not the publication year."
+  ],
+  [
+    "Studies",
+    "100+ citations",
+    "Studies with at least 100 citations when the counts were collected. A high count does not tell you whether a marker is specific to your cell type."
+  ],
+  [
+    "Studies",
+    "0.7 biology",
+    "The version 0.7 collection on cell communication and biological mechanisms. Use it to investigate how two cell types might interact."
+  ],
+  [
+    "Studies",
+    "0.8 methods",
+    "The version 0.8 collection on annotation methods, benchmarks and sample preparation. Use it to check why Advisor recommends a method."
+  ],
+  [
+    "Studies",
+    "Research updates",
+    "Papers added through ongoing reviews. Local AI resources are displayed separately and do not count as papers."
+  ],
+  [
+    "Advisor",
+    "Disease or context",
+    "Inflammation can change expression across lineages. Use the disease context to check misleading state markers."
+  ],
+  [
+    "Advisor",
+    "Tissue",
+    "Skin and blood contain different populations. A blood atlas may miss resident skin cell types."
+  ],
+  [
+    "Advisor",
+    "Organism and age",
+    "Organism and age affect reference coverage. A human adult panel may not transfer to mouse or developing tissue."
+  ],
+  [
+    "Advisor",
+    "Biopsy",
+    "Sampling depth changes which tissue compartments are represented. A superficial biopsy may underrepresent deep dermal cells."
+  ],
+  [
+    "Advisor",
+    "Sample status",
+    "Lesional, matched and control samples help distinguish disease responses from lineage markers."
+  ],
+  [
+    "Advisor",
+    "Available data",
+    "A DEG table, a count matrix and spatial spots retain different information. Choose the data you actually have."
+  ],
+  [
+    "Advisor",
+    "Technology",
+    "Droplet, full-length and nuclear assays capture different features. Match the reference assay when possible."
+  ],
+  [
+    "Advisor",
+    "Annotation goal",
+    "Broad labels, within-lineage subtypes, rare populations and mixed spots need different validation. Start broad when the parent lineage is uncertain."
+  ],
+  [
+    "Advisor",
+    "Labeled reference",
+    "A matched reference has relevant cells and labels at the target depth. Broad labels alone cannot teach a fine subtype."
+  ],
+  [
+    "Advisor",
+    "Preferred workflow",
+    "Choose R or Python to favor methods you can reproduce. Language preference is not evidence of higher accuracy."
+  ],
+  [
+    "Advisor",
+    "Marker resources",
+    "Curated positive and exclusion markers help distinguish related populations when labeled cells are unavailable."
+  ],
+  [
+    "Advisor",
+    "DE test background",
+    "Enrichment needs the gene universe tested in the contrast, including nonsignificant genes."
+  ],
+  [
+    "App",
+    "ANNE-sc name, abbreviation and project",
+    "Automated Annotation using Networks and Evidence for Single Cells. Human single-cell research platform for evidence-based annotation."
+  ]
+]

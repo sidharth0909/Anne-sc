@@ -20,3 +20,4 @@ scratch/
 .openai/
 
 /web/dist/
+/local/.model-cache/

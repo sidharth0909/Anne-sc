@@ -1,18 +1,54 @@
+let plan09=null
 // Keep the current form and its results when switching atlas sections.
 let analysis09=null
-function clearAnalysis09(){
+function replaceAnalysis09(plan){
  const root=analysis09?.root
  if(root&&(root.querySelector('#markerTable').value||root.querySelector('#bg09').value||
     [...root.querySelectorAll('input[type=file]')].some(input=>input.files.length))){
   if(!confirm('Clear current inputs and results? Download any results you want to keep first.'))return
  }
  analysis09=null
+ plan09=plan
  go(5)
 }
 const live09=location.protocol==='http:'&&location.hostname==='127.0.0.1'
 function supported09(q,ok){
  if(!['top','full','counts'].includes(q.input)||!['broad','subtype'].includes(q.goal))return []
  return ok.filter(m=>Object.hasOwn(engines09,m.id)&&(m.id!=='ora'||q.tissue==='skin'&&q.species!=='mouse'&&q.goal==='broad'))
+}
+function panel09(ok){
+ const methods=supported09(case08,ok),rds=case08.input==='counts'
+ $('#adOutput').insertAdjacentHTML('beforeend',`<article class="runner09">
+ <div class="adEyebrow">LOCAL EXECUTION</div><h3>Send to Annotate</h3>
+ ${methods.length?`<p>${rds?'Seurat RDS with raw RNA counts':'FindAllMarkers CSV or TSV'} · ${esc(text08('goal'))}. Select one or more workflows, or let Annotate use all compatible methods.</p>
+ <div class="choose09">${methods.map(({id})=>`<label><input type="checkbox" value="${id}" ${id==="anne"?"":"checked"}>${engines09[id].name}</label>`).join('')}</div>
+ <div class="row"><button class="primary" id="adSend">Use selected →</button><button class="secondary" onclick="pass09(null)">Automatic →</button></div>`:
+ '<p>This setup is guidance only. Local runs support broad or within-lineage annotation from marker tables and raw RNA counts in Seurat RDS objects. Check the input, reference and goal.</p>'}
+ <small>${ok.length-methods.length} eligible workflows available as guidance only. ${rds&&!live09?'Run python local/server.py to enable the local R worker.':''}</small></article>`)
+ if($('#adSend')){
+  const ids=()=>[...document.querySelectorAll('.choose09 input:checked')].map(x=>x.value)
+  $('.choose09').onchange=()=>$('#adSend').disabled=!ids().length
+  $('.choose09').onchange()
+  $('#adSend').onclick=()=>pass09(ids())
+ }
+}
+function pass09(ids){
+ if(!ids||ids.every(k=>supported09(case08,advice08.available || advice08.ok).some(m=>m.id===k))){
+  replaceAnalysis09({q:{...case08},ids})
+ }
+}
+function restorePlan09(){
+ if(!live09||!location.hash.startsWith('#plan='))return
+ try{
+  const {q,ids}=JSON.parse(decodeURIComponent(location.hash.slice(6)))
+  if(!Object.keys(initial08).every(k=>typeof q[k]==='string'&&Object.hasOwn(fields08[k],q[k])))return
+  const verified=Object.fromEntries(Object.keys(initial08).map(k=>[k,q[k]]))
+  const eligible=supported09(verified,evaluate08(verified,db).ok)
+  if(!eligible.length||ids!==null&&(!Array.isArray(ids)||!ids.every(k=>eligible.some(m=>m.id===k))))return
+  case08=verified
+  plan09={q:verified,ids}
+  history.replaceState(null,'',location.pathname)
+ }catch{}
 }
 function file09(blob,name){
  const a=document.createElement('a')
@@ -32,21 +68,21 @@ function annotate(){
   app.replaceChildren(analysis09.root)
   return
  }
- const goal='broad'
- const localLink='http://127.0.0.1:8770/Annotate.html'
+ const q=plan09?.q,goal=q?.goal||'broad',rds=q?.input==='counts'
+ const localLink='http://127.0.0.1:8770/Annotate.html'+(plan09?'#plan='+encodeURIComponent(JSON.stringify(plan09)):'')
  app.innerHTML=`<div id="run09">
  <div class="adTop"><div><div class="caption">ANNE-sc &nbsp; / &nbsp; 1.4 &nbsp; · &nbsp; LOCAL ANALYSIS</div><h2>Annotate clusters</h2><p>Upload a file, choose methods and run your analysis locally.</p></div>
  <svg aria-hidden="true" class="signature09" viewBox="0 0 290 152"><g stroke="#80e5ef" fill="none" stroke-width="1.6">${[28,74,120].map((y,i)=>`<path d="M40 ${y} C130 ${y} 121 74 219 74" opacity=".75"/><circle fill="${['#81efd8','#fff','#8cc4ff'][i]}" cx="40" cy="${y}" r="7"/>`).join('')}<circle cx="219" cy="74" r="42" stroke-dasharray="2 6"/><circle cx="219" cy="74" r="30" fill="#154685"/><path d="M205 74l10 10 18-21" stroke-linecap="round" stroke-width="5"/></g></svg></div>
- <div class="item setup09"><span>Adult human skin · Droplet RNA · Broad labels</span>
- <button id="clearRun09">Clear analysis</button></div>
+ <div class="item setup09"><span>${q?`Advisor · ${esc(q.tissue==='skin'?fields08.disease[q.disease]:fields08.tissue[q.tissue])} · ${esc(fields08.species[q.species])} · ${esc(fields08.platform[q.platform])} · ${esc(fields08.goal[goal])}`:'Default · Adult human skin · Droplet RNA · Broad labels'}</span>
+ <div class="row"><button id="clearRun09">Clear analysis</button>${q?'<button id="reset09">Clear plan</button>':''}<button onclick="go(7)">${q?'Edit in':'Open'} Advisor →</button></div></div>
  <div class="pair09">
  <article class="data09"><div class="adEyebrow">01 &nbsp; / &nbsp; DATA</div><h3>Upload data</h3>
- <div class="seg"><button id="csv09">FindAllMarkers</button><button id="rds09">Seurat RDS</button></div>
+ <div class="seg"><button id="csv09" ${q&&rds?'disabled':''}>FindAllMarkers</button><button id="rds09" ${q&&!rds?'disabled':''}>Seurat RDS</button></div>
  <div id="csvPane"><p>Use a CSV or TSV with <b>cluster</b> and <b>gene</b> columns. Optional columns include avg_log2FC and p_val_adj.</p>
  <input id="upload" type="file" accept=".csv,.tsv,.txt" aria-label="Marker file">
  <details id="paste12"><summary>Paste or inspect markers</summary><textarea aria-label="Marker table" id="markerTable" spellcheck="false" placeholder="cluster,gene,avg_log2FC,p_val_adj&#10;0,KRT14,2.8,0.0001"></textarea></details>
  <div class="row"><button class="secondary" id="example">Try sample data</button><button id="mixedExample">Mixed markers</button></div>
- <label class="check09"><input type="checkbox" id="full09">Complete positive DEG list</label>
+ <label class="check09"><input type="checkbox" id="full09" ${q?.input==='full'?'checked':''} ${q?'disabled':''}>Complete positive DEG list</label>
  <div id="bgPane"><label>Tested genes for enrichment<textarea id="bg09" placeholder="One symbol per line for a shared universe, or cluster,gene rows with a header"></textarea></label>
  <small>Include nonsignificant genes for each contrast. A top list cannot be used as the background.</small></div></div>
  <div id="rdsPane"><div class="notice09" id="local09">${live09?'Checking local installation…':`Run <code>python local/server.py</code> from the repository root. Keep the window open, then <a href="${esc(localLink)}">continue in the local app →</a>`}</div>
@@ -56,7 +92,7 @@ function annotate(){
  <label>Cluster metadata column<input id="cluster09" value="seurat_clusters" maxlength="120"></label>
  <small>Enter @idents for active identities. Use clustered, raw RNA counts.</small></details>
  <div id="refPane"><label>Independent reference · Optional<input type="file" id="reference09" accept=".rds"></label>
- <label>Reference label column<input id="label09" value="cell_type" maxlength="120"></label><small>Match tissue, assay, species and label depth. Use consistent label names. </small></div>
+ <label>Reference label column<input id="label09" value="cell_type" maxlength="120"></label><small>Match tissue, assay, species and label depth. Use consistent label names. ${goal==='subtype'?'Restrict both objects to the same verified parent lineage.':''}</small></div>
  <label class="check09"><input id="trust09" type="checkbox">I trust the source of these RDS files.</label><small>R deserializes the files locally. Only use trusted objects. Combined limit 4 GiB.</small></div>
  </article>
  <article><div class="adEyebrow">02 &nbsp; / &nbsp; WORKFLOWS</div><h3>Select methods</h3>
@@ -76,13 +112,14 @@ function annotate(){
  // Worker callbacks can finish while the form is detached.
  const $=selector=>root.querySelector(selector)
  const table=$('#markerTable'),feedback=$('#feedback'),out=$('#out')
- let isRDS=false,best=true,automatic=false,chosen=new Set(Object.keys(engines09)),missing={r:live09?'Checking local worker…':'Start the local worker to run RDS files.'}
+ let isRDS=!!rds,best=!plan09,automatic=!!plan09&&!plan09.ids,chosen=new Set(plan09?.ids||Object.keys(engines09)),missing={r:live09?'Checking local worker…':'Start the local worker to run RDS files.'}
  let synthetic=false
  const file=k=>$('#'+k+'09').files?.[0]
- const clear=()=>{feedback.textContent='';out.innerHTML=''}
+ const clear=()=>{feedback.textContent='';out.chatRows=null;out.research13=null;out.innerHTML=''}
  const runKeys=()=>[...root.querySelectorAll('#methods09 input:checked')].map(x=>x.value)
- const all=Object.keys(engines09)
+ const all=q?supported09(q,evaluate08(q,db).ok).map(m=>m.id):Object.keys(engines09)
  function reason(k){
+  if(!all.includes(k))return 'Outside the current Advisor plan.'
   if(!isRDS&&k!=='anne'&&k!=='ora')return 'Needs per-cell RNA counts in a Seurat RDS.'
   if(!isRDS&&k==='ora'&&(!$('#full09').checked||!$('#bg09').value.trim()))return 'Provide a complete DEG list and tested gene background.'
   if(isRDS){
@@ -96,11 +133,11 @@ function annotate(){
   for(const [id,on] of [['csv09',!isRDS],['rds09',isRDS],['best12',best],['auto09',automatic],['pick09',!automatic&&!best]]){
    $('#'+id).classList.toggle('on',on);$('#'+id).setAttribute('aria-pressed',on)
   }
-  $('#demo09').hidden=!live09||!!file('query')||!!file('reference')||!!missing.r
+  $('#demo09').hidden=!live09||!!q||!!file('query')||!!file('reference')||!!missing.r
   $('#csvPane').hidden=isRDS;$('#rdsPane').hidden=!isRDS
   $('#bgPane').hidden=!$('#full09').checked||!all.includes('ora')
   $('#refPane').hidden=!all.some(k=>k==='seurat'||k==='svm')
-  const setup={...initial08,disease:'other',input:isRDS?'counts':$('#full09').checked?'full':'top',ref:isRDS&&file('reference')?'match':'none',tested:isRDS||$('#bg09').value.trim()?'yes':'no'}
+  const setup=q||{...initial08,disease:'other',input:isRDS?'counts':$('#full09').checked?'full':'top',ref:isRDS&&file('reference')?'match':'none',tested:isRDS||$('#bg09').value.trim()?'yes':'no'}
   const ranked=supported09(setup,evaluate08(setup,db).ok).map(m=>m.id).filter(k=>!reason(k))
   const picks=ranked.filter(k=>k!=='anne').slice(0,3)
   if(best)chosen=new Set(picks.length?picks:ranked)
@@ -122,7 +159,9 @@ function annotate(){
   $('#run').textContent=keys.length?'Run '+keys.length+' method'+(keys.length===1?'':'s')+' →':'No compatible method selected'
   $('#run').disabled=!keys.length
  }
- $('#clearRun09').onclick=clearAnalysis09
+ if(q?.input==='full')$('#size').selectedIndex=2
+ $('#clearRun09').onclick=()=>replaceAnalysis09(plan09)
+ if(q)$('#reset09').onclick=()=>replaceAnalysis09(null)
  $('#methods09').onchange=e=>{chosen[e.target.checked?'add':'delete'](e.target.value);best=false;refresh()}
  $('#csv09').onclick=()=>{isRDS=false;refresh()}
  $('#rds09').onclick=()=>{isRDS=true;refresh()}
@@ -213,14 +252,14 @@ function annotate(){
    const failed=keys.filter(k=>rows.every(r=>r.calls[k].error))
    if(failed.length===keys.length)throw Error(failed.map(k=>engines09[k].name+' · '+rows[0].calls[k].detail).join(' / '))
    feedback.textContent=rows.length+' clusters · '+input.info
-   showResults09(root,rows,keys,{input,raw,query,cfg,limit,goal,automatic,filters:input.info})
+   showResults09(root,rows,keys,{input,raw,query,cfg,limit,goal,automatic,q,filters:input.info})
   }catch(e){feedback.textContent=e.message||'Run failed.'}
   finally{root.querySelector('.pair09').inert=false}
  }
 }
 function showResults09(root,rows,keys,opts){
  const $=selector=>root.querySelector(selector)
- const {raw,query,cfg,goal,limit,automatic,filters}=opts
+ const {raw,query,cfg,goal,limit,automatic,q,filters}=opts
  const count=rows.filter(r=>r.status==='Agreement').length
  const errors=uniq(rows.flatMap(r=>keys.filter(k=>r.calls[k].error).map(k=>engines09[k].name+' · '+r.calls[k].detail)))
  const summary=rows.map(r=>({cluster:r.cluster,consensus:r.consensus,status:r.status,candidate:r.candidate,
@@ -229,6 +268,9 @@ function showResults09(root,rows,keys,opts){
   subtype:r.marker?.subtype||'',broad_evidence:r.marker?.broad_candidates||'',subtype_evidence:r.marker?.subtype_candidates||'',state:r.marker?.state_hits||'',
   goal,marker_limit:keys.includes('anne')?limit||'All':'',filters,version:'1.4'}))
  const el=$('#out')
+ el.chatRows=summary
+ const datasetKey=raw?.hashes?.query||$('#markerTable').value
+ el.research13={markers:opts.input.data,hash:globalThis.crypto?.subtle?crypto.subtle.digest('SHA-256',new TextEncoder().encode(datasetKey+'\n'+JSON.stringify([keys,goal,limit,raw?.hashes,summary]))).then(bytes=>Array.from(new Uint8Array(bytes),x=>x.toString(16).padStart(2,'0')).join('')):Promise.resolve('temporary-'+Math.random())}
  const colorOf=s=>s==='Agreement'?'identity':s==='Conflict'||s==='Review'?'caution':s==='Unresolved'?'state':'atlas'
  const note=raw?.celltypist?`CellTypist matched ${raw.celltypist.features} of ${raw.celltypist.model_features} model genes. Verify coverage before interpreting labels.`:''
  const links=keys.map(k=>db.advisor_methods.find(m=>m.id===k))
@@ -243,7 +285,7 @@ function showResults09(root,rows,keys,opts){
  <div class="scroll09"><table><thead><tr><th>Cluster</th>${keys.map(k=>'<th>'+engines09[k].name+'</th>').join('')}<th>Candidate</th><th>Consensus</th><th>Evidence</th></tr></thead>
  <tbody>${rows.map((r,i)=>`<tr><td><button data-review="${i}">${esc(r.cluster)} ↘</button></td>${keys.map(k=>'<td>'+esc(r.calls[k].error?'Failed':r.calls[k].label)+'</td>').join('')}<td>${esc(r.candidate)}</td><td><b>${esc(r.consensus)}</b></td><td>${pill(r.status,colorOf(r.status))}</td></tr>`).join('')}</tbody></table></div>
  <p id="exportStatus" role="status"></p>
- <details><summary>Methods and references</summary>${links.map(m=>`<p><b>${engines09[m.id].name}</b> · ${esc(m.rationale)} ${esc(m.caveat)}</p><div class="adRefs">${m.sources.split(' ').map(id=>link(bib07[id].url,bib07[id].title)).join(' ')}</div>`).join('')}</details></article>
+ <details><summary>Methods and references</summary>${links.map(m=>`<p><b>${engines09[m.id].name}</b> · ${esc(m.rationale)} ${esc(m.caveat)}</p><div class="adRefs">${cite08(m.sources)}</div>`).join('')}</details></article>
  <div class="grid">${rows.map((r,i)=>{
  const m=r.marker
  return `<article id="detail09-${i}"><div class="item"><strong>Cluster ${esc(r.cluster)}</strong>${pill(r.status,colorOf(r.status))}</div>
@@ -251,7 +293,7 @@ function showResults09(root,rows,keys,opts){
  ${m&&goal==='broad'&&m.subtype!==no09?'<small>ANNE-sc subtype candidate · '+esc(m.subtype)+'</small>':''}
  ${m?.state_hits?'<p>'+esc(m.state_hits)+'</p>':''}
  ${r.mixed?'<div class="mix07"><b>'+esc(r.mixed)+'</b><p>Inspect individual cells. This combination cannot demonstrate communication.</p><button class="pathChoice" onclick="showReview07()">Check the wound example →</button></div>':''}
- <details><summary>Review evidence</summary>
+ <button class="askBio" data-explain-cluster="${i}">Explain with ANNE ↗</button><details><summary>Review evidence</summary>
  ${keys.map(k=>`<p><strong>${engines09[k].name} · ${esc(r.calls[k].label)}</strong><br>${esc(r.calls[k].detail)}</p>`).join('')}
  ${m?'<p>'+esc(m.broad_candidates||'No broad marker match')+'</p><p>'+esc(m.subtype_candidates||'No subtype ranking')+'</p>':''}
  </details></article>`}).join('')}</div>`
@@ -260,7 +302,7 @@ function showResults09(root,rows,keys,opts){
   target.querySelector('details').open=true;target.scrollIntoView({block:'center'})
  }
  $('#download').onclick=()=>save(safe09(summary),'clusters')
- $('#report09').onclick=()=>file09(new Blob([JSON.stringify({version:'1.4',mode:automatic?'Automatic':'Selected',goal,assumption:'Adult human skin, droplet RNA',filters,limit,methods:links.map(m=>({id:m.id,why:engines09[m.id].why,source:engines09[m.id].family,limits:m.caveat,validation:m.validation,publications:m.sources.split(' ').map(k=>bib07[k].url)})),settings:cfg,versions:raw?.versions,hashes:raw?.hashes,issues:errors,results:rows},null,2)],{type:'application/json'}),'ANNE-run.json')
+ $('#report09').onclick=()=>download08('ANNE-run.json',JSON.stringify({version:'1.4',mode:automatic?'Automatic':'Selected',goal,advisor:q||null,assumption:q?undefined:'Adult human skin, droplet RNA',filters,limit,methods:links.map(m=>({id:m.id,why:engines09[m.id].why,source:engines09[m.id].family,limits:m.caveat,validation:m.validation,publications:m.sources.split(' ').map(k=>bib07[k].url)})),settings:cfg,versions:raw?.versions,hashes:raw?.hashes,issues:errors,results:rows},null,2))
  if(raw){
   const lookup=new Map(rows.map(r=>[r.cluster,r]))
   $('#cells09').onclick=()=>save(safe09(raw.cells.map((cell,i)=>{

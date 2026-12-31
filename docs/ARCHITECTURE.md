@@ -13,4 +13,6 @@
 
 The browser parses marker tables and ranks atlas evidence without a server. For RDS inputs, [`local/server.py`](../local/server.py) serves the built pages on loopback and passes each request to an isolated temporary directory. The R worker extracts features, computes marker contrasts, and runs Seurat transfer when selected. The Python adapters run SVM or CellTypist locally when their dependencies are present. The browser combines the returned calls and produces the cluster and cell reports. RDS export verifies the query hash and writes annotation fields into a copy.
 
-Chat and the advisor will use separately installed model weights. Browser visualization will export plots and coordinates from the analysis results.
+Ask ANNE retrieves marker, publication, and workflow evidence from the SQLite export and the curated interface notes in `data/sources/knowledge14.json`. TF-IDF and the optional local MiniLM encoder rank records. A Qwen GGUF model runs through llama.cpp on CPU. The server builds citation links from the retrieved records. The advisor applies deterministic workflow eligibility rules in the browser and calls the local model for an evidence priority or a second opinion on eligible methods.
+
+The local server shares one inference model between chat and advisor. Model assets live in an ignored cache or an external directory selected by `ANNE_MODEL_DIR`. Chat history is session memory by default. Users can opt into browser storage. Browser visualization will export plots and coordinates from the analysis results.
