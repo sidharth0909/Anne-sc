@@ -8,7 +8,7 @@ from classifiers import has_model
 
 WORKER_DIR = Path(__file__).resolve().parent
 PROJECT = WORKER_DIR.parent
-PAGES = ('Annotate.html', 'Explore.html', 'Studies.html', 'Subtypes.html', 'Biology.html', 'Advisor.html')
+PAGES = ('Annotate.html', 'Explore.html', 'Studies.html', 'Subtypes.html', 'Biology.html', 'Advisor.html', 'Visualize.html')
 DEMOS = ('synthetic-query.rds', 'synthetic-reference.rds')
 MODEL_ROUTES = {'/api/advisor': 16000, '/api/chat': 256000}
 LIMIT = 4*1024**3
@@ -48,7 +48,8 @@ def execute(folder,cfg):
     """File-based analysis interface, independent of HTTP request handling."""
     (folder/'config.json').write_text(json.dumps(cfg),encoding='utf8')
     def run(cmd):
-        env=dict(ENV,TMPDIR=str(folder),TEMP=str(folder),TMP=str(folder),PYTHONIOENCODING='utf-8')
+        env=dict(ENV,TMPDIR=str(folder),TEMP=str(folder),TMP=str(folder),PYTHONIOENCODING='utf-8',
+                 ANNE_EMBEDDING=str(WORKER_DIR/'embedding.R'))
         proc=subprocess.run(cmd,env=env,cwd=folder,capture_output=True,timeout=3600)
         if proc.returncode:
             message=proc.stderr.decode('utf8','replace').replace(str(folder),'[temporary folder]')
@@ -96,7 +97,7 @@ class Handler(BaseHTTPRequestHandler):
         if page in PAGES:
             file = PROJECT / 'web' / 'dist' / page
             kind = 'text/html; charset=utf-8'
-        elif page in ('METHODS.md', 'RUN.md', 'ADVISOR.md'):
+        elif page in ('METHODS.md', 'RUN.md', 'ADVISOR.md', 'VISUALIZE.md'):
             file = PROJECT / 'docs' / page
             kind = 'text/plain; charset=utf-8'
         elif page.startswith('examples/') and page.removeprefix('examples/') in DEMOS:
@@ -151,7 +152,11 @@ class Handler(BaseHTTPRequestHandler):
     def handle_job(self,folder):
         cfg=json.loads(unquote(self.headers['X-Setup']))
         cfg['export']=self.path=='/api/export'
-        if cfg.get('viewOnly'):raise ValueError('Use Annotate to run a method.')
+        view = cfg.get('view')
+        if view is not None and (cfg['export'] or view not in ('auto','saved','new')):
+            raise ValueError('Choose a supported reduction mode.')
+        if cfg.get('viewOnly') and (not view or cfg.get('methods') != ['anne']):
+            raise ValueError('Use Visualize to open a cell map.')
         if cfg.get('trusted') is not True:raise ValueError('Confirm that you trust these RDS files.')
         if not isinstance(cfg['methods'],list) or not cfg['methods'] or set(cfg['methods'])-ROUTES:raise ValueError('Unknown workflow')
         for key in ('cluster','label'):

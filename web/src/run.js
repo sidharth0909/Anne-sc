@@ -277,7 +277,7 @@ function showResults09(root,rows,keys,opts){
  el.innerHTML=`<article class="results09"><div class="adEyebrow">03 &nbsp; / &nbsp; RESULTS</div>
  <div class="item"><h2>ANNE-Consensus</h2><div class="row"><button id="download" class="primary">Cluster CSV ↓</button>
  ${raw?'<button id="cells09" class="secondary">Cells CSV ↓</button><button id="object09" class="secondary">Annotated RDS ↓</button>':''}
- <button id="report09" class="secondary">Run report ↓</button></div></div>
+ <button id="report09" class="secondary">Run report ↓</button><button id="visualize09" class="secondary">Visualize marker profiles</button></div></div>
  <div class="counts09">${[[rows.length,'Clusters'],[count,'Agreement'],[rows.length-count,'Need review'],[keys.length,'Methods requested']].map(([v,k])=>`<div><b>${v}</b>${k}</div>`).join('')}</div>
  <p>${esc(fields08.goal[goal])} · ${esc(filters)}. A candidate becomes a consensus label only with support from two evidence sources and no conflict.</p>
  ${note?'<p>'+esc(note)+'</p>':''}
@@ -302,6 +302,7 @@ function showResults09(root,rows,keys,opts){
   target.querySelector('details').open=true;target.scrollIntoView({block:'center'})
  }
  $('#download').onclick=()=>save(safe09(summary),'clusters')
+ $('#visualize09').onclick=()=>{fromRun10(opts,rows,keys);go(8)}
  $('#report09').onclick=()=>download08('ANNE-run.json',JSON.stringify({version:'1.4',mode:automatic?'Automatic':'Selected',goal,advisor:q||null,assumption:q?undefined:'Adult human skin, droplet RNA',filters,limit,methods:links.map(m=>({id:m.id,why:engines09[m.id].why,source:engines09[m.id].family,limits:m.caveat,validation:m.validation,publications:m.sources.split(' ').map(k=>bib07[k].url)})),settings:cfg,versions:raw?.versions,hashes:raw?.hashes,issues:errors,results:rows},null,2))
  if(raw){
   const lookup=new Map(rows.map(r=>[r.cluster,r]))

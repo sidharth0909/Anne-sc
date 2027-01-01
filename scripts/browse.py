@@ -18,6 +18,7 @@ ENTRY_POINTS = {
     'Biology.html': ('Cell connections', '6'),
     'Annotate.html': ('Annotate clusters', '5'),
     'Advisor.html': ('Workflow advisor', '7'),
+    'Visualize.html': ('Cell and marker maps', '8'),
 }
 
 
@@ -27,7 +28,10 @@ def render(db, source, output):
         table: [dict(row) for row in db.execute('SELECT * FROM ' + table)]
         for table in ATLAS_TABLES
     }
-    recipes = source.parents[1] / 'examples' / 'recipes'
+    examples = source.parents[1] / 'examples'
+    recipes = examples / 'recipes'
+    data['mapdemo'] = json.loads((examples / 'demo-map.json').read_text(encoding='utf-8'))
+    data['profiledemo'] = (examples / 'demo-profiles.csv').read_text(encoding='utf-8')
     data['advisor_code'] = {
         file.stem: [file.suffix[1:], file.read_text(encoding='utf-8')]
         for file in sorted(recipes.iterdir())
@@ -36,12 +40,15 @@ def render(db, source, output):
     # Prevent text from the database from closing the inline script element.
     embedded_data = json.dumps(data, ensure_ascii=False).replace('<', r'\u003c')
     styles = '\n'.join((source / name).read_text(encoding='utf-8') for name in (
-        'style.css', 'biology.css', 'advisor.css', 'run.css', 'chat.css',
+        'style.css', 'biology.css', 'advisor.css', 'run.css', 'chat.css', 'visual.css',
     ))
     scripts = '\n;\n'.join((source / name).read_text(encoding='utf-8') for name in (
         'art.js', 'biology.js', 'subtypes.js', 'decision.js', 'annotate.js',
-        'consensus.js', 'run.js', 'hybrid.js', 'advisor.js', 'app.js', 'chat.js',
+        'consensus.js', 'run.js', 'hybrid.js', 'advisor.js', 'styles11.js',
+        'paint11.js', 'visual.js', 'app.js', 'chat.js',
     ))
+    umap = source.parent / 'vendor' / 'umap-js' / 'umap-js.min.js'
+    scripts = umap.read_text(encoding='utf-8') + '\n;\n' + scripts
     template = (source / 'template.html').read_text(encoding='utf-8')
     output.mkdir(parents=True, exist_ok=True)
 

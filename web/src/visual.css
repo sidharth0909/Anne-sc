@@ -1,0 +1,55 @@
+#run09 .field10,#run09 #view10,.field10 select{display:block;width:100%;margin:10px 0}
+.space10,.space10 [id=spacePlot10]{display:grid;gap:18px;grid-template-columns:100%}
+.space10{padding:30px 0}
+.space10 [hidden],.map10 [hidden]{display:none!important}
+.top10,.mapHead10,.mapTools10,.check10,.mapTools10 label,.mapNav10,.legend10 button{display:flex;align-items:center;gap:12px}
+.top10,.mapHead10,.mapTools10{justify-content:space-between;flex-wrap:wrap}
+.top10 h2{font-size:clamp(31px,4vw,43px);letter-spacing:-1.7px;line-height:1.12;margin:6px 0}
+.top10 .caption,.eyebrow10{color:var(--blue);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
+.map10,#run09 .map10{padding:24px;min-width:0}
+.mapHead10 h3,#run09 .mapHead10 h3{margin:3px 0 0;font-size:24px;letter-spacing:-.8px}
+.mapHead10 .row button{padding:0 13px;font-size:14px;font-weight:600;background:var(--tint);border-radius:22px}
+.mapTools10{margin:18px 0;justify-content:flex-start;gap:18px}
+.mapTools10 label{font-size:14px;color:var(--hint);font-weight:500;gap:8px}
+.mapTools10 .seg,#run09 .mapTools10 .seg{margin:0;width:auto;min-width:100px}
+.mapTools10 select{min-height:38px;max-width:250px;color:var(--ink)}
+.mapTools10 .check10{margin-left:0}
+.mapTools10 label:has(.style11){order:-3}
+.mapTools10 label:has(.color10){order:-2}
+.mapTools10 .style11{background:var(--tint);font-weight:600;color:var(--blue);max-width:202px}
+.info10 details{margin-top:6px}.info10 details summary{font-size:13px;color:var(--blue)}
+@media(max-width:530px){
+ .mapTools10 label:has(select){width:100%;justify-content:space-between}
+ .mapTools10 label select.style11,.mapTools10 label select.color10{width:70%;max-width:none;font-size:13px}
+ .mapTools10 .check10{min-height:34px}
+}
+.check10 input{width:16px;min-height:16px;accent-color:#0075ed}
+.grid10{display:grid;grid-template-columns:minmax(0,1fr) 275px;gap:20px}
+.plot10{position:relative;overflow:hidden;border-radius:20px;isolation:isolate;min-width:0;height:clamp(380px,52vh,620px);border:1px solid var(--line)}
+.plot10 canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.mapNav10{position:absolute;top:12px;right:12px;padding:3px;gap:0;background:var(--glass);box-shadow:0 2px 9px #1c30621a;border:1px solid var(--line);border-radius:22px}
+.mapNav10 button{padding:0 10px;min-height:32px;font-weight:600}
+.mapNav10 .reset10{font-size:12px;border-left:1px solid var(--line)}
+.tip10{position:absolute;background:#132139ed;color:white;border-radius:12px;padding:8px 12px;font-size:13px;max-width:200px;overflow-wrap:anywhere;pointer-events:none}
+.aside10{overflow:auto;max-height:clamp(380px,52vh,620px);min-width:0;padding:4px 4px 0 2px;overflow-wrap:anywhere}
+.mapCount10{color:var(--hint);font-size:13px}.mapCount10 b{color:var(--ink);font-size:16px}
+.legend10{margin:12px 0;max-height:206px;overflow:auto}
+.legend10 button{font-size:14px;width:100%;text-align:left;min-height:35px;padding:4px 10px;color:var(--ink);border-radius:10px;overflow-wrap:anywhere}
+.legend10 button i{width:11px;height:11px;flex:none;border-radius:50%}
+.legend10 button:hover,.legend10 [aria-pressed=true]{background:var(--tint)}
+.legend10 b{margin-left:auto;color:var(--hint);font-variant-numeric:tabular-nums}
+.map10 .field10{font-size:13px;font-weight:600;border-top:1px solid var(--line);padding-top:16px;display:block}
+.inspect10 p,.info10,#load10 small{color:var(--hint);line-height:1.55;font-size:13px}
+.inspect10 summary{font-size:13px;padding:6px 0}
+.inspect10 h3,#run09 .inspect10 h3{font-size:20px;margin:3px 0}
+.info10{margin:13px 0 0;overflow-wrap:anywhere}
+.loadGrid10{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin:12px 0}
+.loadGrid10 label{font-size:13px;font-weight:600}
+.loadGrid10 input,.loadGrid10 select{width:100%;margin-top:6px;display:block;font-weight:400}
+.loadGrid10 input[type=file]{padding:12px;font-size:13px}
+.loadButtons10{margin-top:14px}
+#msg10:empty{display:none}
+@media(min-width:761px) and (max-width:1200px){nav button{padding:0 8px;font-size:13px}}
+@media(min-width:761px) and (max-width:1070px){nav button{padding:0 6px;font-size:12px}nav button svg{display:none}}
+@media(max-width:840px){.grid10{grid-template-columns:minmax(0,1fr);gap:13px}.aside10{max-height:none}.plot10{height:365px}.legend10{display:flex;flex-wrap:wrap;gap:3px;max-height:125px}.legend10 button{width:auto;font-size:12px;padding:3px 6px;gap:6px}.map10,#run09 .map10{padding:15px}.mapTools10{gap:9px}.mapTools10 label{font-size:12px}.mapTools10 select{max-width:170px;font-size:13px}.mapTools10 .seg{order:1}.mapTools10 .check10{order:2;margin-left:0}.mapHead10 .row button{font-size:12px;padding:0 10px}.top10 h2{font-size:28px}.space10{padding:10px 0}.top10 .row button{min-height:36px;font-size:13px}}
+@media(max-width:760px){nav{width:98vw;gap:1px;padding:4px}nav button{font-size:clamp(7px,2.24vw,10px);padding:0;min-width:0}}

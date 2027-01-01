@@ -1,5 +1,5 @@
 ;(()=>{
- const pages=['Markers','Cell types','Studies','Sources','Subtypes','Annotate','Biology','Advisor']
+ const pages=['Markers','Cell types','Studies','Sources','Subtypes','Annotate','Biology','Advisor','Visualize']
  const box=document.createElement('aside')
  box.id='ask12'
  box.innerHTML=[

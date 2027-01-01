@@ -16,6 +16,7 @@ metadata <- function(x,key) {
 }
 original <- read_object("query.rds")
 clusters <- metadata(original,cfg$cluster)
+geometry <- NULL
 if(cfg$export) {
   map <- jsonlite::read_json("labels.json",simplifyVector=TRUE)
   if(!is.null(map$annotations)){
@@ -30,6 +31,19 @@ if(cfg$export) {
   }
   saveRDS(original,"annotated.rds")
   quit(save="no",status=0)
+}
+if(!is.null(cfg$view)) {
+  source(Sys.getenv("ANNE_EMBEDDING"))
+  geometry <- tryCatch({
+    g <- if(cfg$view != "new") saved_geometry(original,cfg$reduction) else NULL
+    if(is.null(g) && cfg$view == "saved") stop("No saved UMAP found.")
+    g
+  },error=function(e)list(error=conditionMessage(e)))
+  if(isTRUE(cfg$viewOnly) && !is.null(geometry)) {
+    jsonlite::write_json(list(cells=I(colnames(original)),clusters=I(clusters),markers=list(),geometry=geometry,errors=list(),versions=list()),
+      "results.json",auto_unbox=TRUE,digits=NA,na="null",null="null")
+    quit(save="no",status=0)
+  }
 }
 suppressPackageStartupMessages(library(Seurat))
 prepare <- function(x) {
@@ -63,8 +77,11 @@ if(length(unique(clusters))>2000)stop("Over 2,000 groups. Select a cluster field
 if(any(c("celltypist","svm") %in% cfg$methods)) write_matrix(q,"query")
 q <- NormalizeData(q,verbose=FALSE)
 Idents(q) <- factor(clusters,levels=unique(clusters))
+if(!is.null(cfg$view) && is.null(geometry)) {
+  geometry <- tryCatch(new_geometry(q),error=function(e)list(error=conditionMessage(e)))
+}
 markers <- list()
-run_step(c("anne","ora"),{
+if(!isTRUE(cfg$viewOnly)) run_step(c("anne","ora"),{
   if(length(unique(clusters))<2)stop("Marker discovery requires at least two clusters")
   # Separate contrasts retain the exact background, including nonsignificant genes.
   for(k in unique(clusters)) {
@@ -106,6 +123,6 @@ run_step(c("seurat","svm"),{
     pred <- list(label=I(as.character(p$predicted.id)),score=I(p$prediction.score.max))
   })
 })
-jsonlite::write_json(list(cells=I(colnames(q)),clusters=I(clusters),markers=markers,seurat=pred,
+jsonlite::write_json(list(cells=I(colnames(q)),clusters=I(clusters),markers=markers,seurat=pred,geometry=geometry,
     errors=errors,versions=list(R=R.version.string,Seurat=as.character(packageVersion("Seurat")),SeuratObject=as.character(packageVersion("SeuratObject")))),
     "results.json",auto_unbox=TRUE,digits=NA,na="null",null="null")

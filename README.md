@@ -23,7 +23,7 @@ Start with [markers.csv](data/exports/markers.csv) for broad labels, [subtype_gu
 | [`scripts/`](scripts/) | Atlas renderer and data maintenance commands |
 | [`docs/`](docs/) | [Architecture](docs/ARCHITECTURE.md) and [review methods](docs/METHODS.md) |
 | [`local/`](local/) | Loopback service, R worker, Python classifiers, and local model setup |
-| [`examples/`](examples/) | Synthetic marker table and Seurat objects |
+| [`examples/`](examples/) | Synthetic marker tables, cell coordinates, and Seurat objects |
 
 Marker rankings are research guidance. Check the original studies, tissue context, and independent samples before assigning labels. A gene missing from a truncated marker list supplies no negative evidence.
 
@@ -34,6 +34,10 @@ After building, open `web/dist/Explore.html` in a browser. Search by gene name o
 ## Annotate local data
 
 Open `web/dist/Annotate.html` for CSV or TSV marker tables. To analyze a trusted Seurat RDS, run `python local/server.py` from the repository root, then open `http://127.0.0.1:8770/Annotate.html`. The [local workflow guide](docs/RUN.md) covers dependencies, synthetic examples, classifier configuration, and outputs.
+
+## Visualize and export
+
+Open `web/dist/Visualize.html` for cell coordinates or marker profiles. Try the synthetic demos, or use the loopback server to load or compute a Seurat UMAP from a trusted RDS. Export the plot as PNG and download the coordinates or marker evidence as CSV. See the [visualization guide](docs/VISUALIZE.md) for supported inputs and interpretation.
 
 ## Configure the optional local model
 
